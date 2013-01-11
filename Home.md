@@ -1,5 +1,31 @@
 ## Change Log
 
+#### Version 1.2.48 (1/10/2013)
+
+* Fixed selected/non-selected tab styling - fixes [issue #14](https://github.com/Mottie/Github-Dark/issues/14).
+* Added styling for http://github.github.com/github-flavored-markdown/ (including embedded gist).
+* Fixed clone urls &amp; clipboard button styling.
+
+#### Version 1.2.47 (1/9/2013)
+
+* Styled the updated branch modal window, which now includes tags.
+* Styled invalid pull request page.
+* Log in popup styling.
+
+#### Version 1.2.46 (1/8/2013)
+
+* Added styling to new contributions tab; Firefox doesn't seem to want to select the white rects in the graph =(
+* Updated styling changes on help.github.com.
+
+#### Version 1.2.45 (1/3/2013)
+
+* Added styling to clipboard button.
+* Added styling to recently touched branches - fixes [issue #11](https://github.com/Mottie/Github-Dark/issues/11).
+* Removed wiki editor image icons.
+* The repo list's forked repo links are no longer behind the activity graph.
+* Clone in Windows button icon is now always white.
+* Rounded corners all changed from 5px to 3px.
+
 #### Version 1.2.44 (12/18/2012)
 
 * Style for empty pull request added. See [issue #9](https://github.com/Mottie/Github-Dark/issues/9).
