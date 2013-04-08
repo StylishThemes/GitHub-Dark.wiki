@@ -1,5 +1,23 @@
 ## Change Log
 
+#### Version 1.2.54 (4/8/2013)
+
+* Fixed repo message styling - fixes [issue #18](https://github.com/Mottie/Github-Dark/issues/18).
+* Fixed advanced search input border styling (again o.O).
+* Made placeholder text darker.
+* Cleaned up pagination styling.
+* Made unread issues more obvious.
+
+#### Version 1.2.53 (4/5/2013)
+
+* Oops, forgot to add Gist ACE editor cursor style - fixes [issue #16](https://github.com/Mottie/Github-Dark/issues/16).
+
+#### Version 1.2.52 (4/5/2013)
+
+* Added new issue styles - fixed [issue #17](https://github.com/Mottie/Github-Dark/issues/17).
+* Fixed advanced search styling.
+* Darkened the "Repositories you contribute to" background.
+
 #### Version 1.2.51 (1/30/2013)
 
 * Updated style for repo clone buttons.
