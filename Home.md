@@ -1,5 +1,15 @@
 ## Change Log
 
+#### Version 1.2.56 (4/11/2013)
+
+* Added styling of the [file diffs](https://github.com/Mottie/Github-Dark/commit/85e3342f61e916d72dd0ef5c7642fe35b0c59749).
+
+#### Version 1.2.55 (4/11/2013)
+
+* Updated code line numbering styling
+* Changed the color of pull requests blocks. Mergeable are green, while non-mergeable pull requests are now red.
+* Updated navigation focus (hover) styling of pull requests.
+
 #### Version 1.2.54 (4/8/2013)
 
 * Fixed repo message styling - fixes [issue #18](https://github.com/Mottie/Github-Dark/issues/18).
