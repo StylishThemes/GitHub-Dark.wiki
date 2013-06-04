@@ -1,5 +1,10 @@
 ## Change Log
 
+#### Version 1.2.62 (6/4/2013)
+
+* Updated to work with new github style changes
+* Thanks to [mihawk90](https://github.com/mihawk90) for all the help!
+
 #### Version 1.2.61 (5/28/2013)
 
 * Fixed annoying link highlighting of all files when hovering over a single file on the code page.
