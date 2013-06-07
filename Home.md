@@ -1,5 +1,9 @@
 ## Change Log
 
+#### Version 1.2.63 (6/7/2013)
+
+* Fixed bright-colored commit range on merges etc.
+
 #### Version 1.2.62 (6/4/2013)
 
 * Updated to work with new github style changes
