@@ -1,5 +1,19 @@
 ## Change Log
 
+#### Version 1.2.65.2 (6/12/2013)
+
+* Merge icon panel background blue as well
+
+#### Version 1.2.65 (6/12/2013)
+
+* Markdown Cheatsheet Popover Background darkened
+* Merge State is now Dark Blue, Grey should be reserved for General Purpose Buttons
+* Fixed Travis CI Branch status colored accordingly (failure/error - red, success - green)
+
+#### Version 1.2.64 (6/10/2013)
+
+* Make Avatar backgrounds transparent, as they had the dark background anyway
+
 #### Version 1.2.63 (6/7/2013)
 
 * Fixed bright-colored commit range on merges etc.
