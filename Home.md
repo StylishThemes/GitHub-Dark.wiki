@@ -1,5 +1,9 @@
 ## Change Log
 
+#### Version 1.2.65.3 (6/13/2013)
+
+* open state indicator on issue references now green as well
+
 #### Version 1.2.65.2 (6/12/2013)
 
 * Merge icon panel background blue as well
