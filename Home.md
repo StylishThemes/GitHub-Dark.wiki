@@ -1,5 +1,39 @@
 ## Change Log
 
+#### Version 1.3.5 (6/27/2013)
+
+* Embedded Gists borders fixed
+* Code blocks in Wikis normalized to fit other parts of GitHub
+* GitHub Help Tip/Alert box background-color fixed
+* Repository Reference on Network Graph page colored (probably needs work, color is meh)
+
+#### Version 1.3.4 (6/24/2013)
+
+* Lightened Language Statistic (Background & Font-Color)
+* ReadMe Header styled
+
+#### Version 1.3.3 (6/24/2013)
+
+* Dashboard Notices styled
+* Right Repo Menu styles
+
+#### Version 1.3.2 (6/21/2013)
+
+* Various Firefox specific fixes
+
+#### Version 1.3 (6/18/2013)
+
+* "Repository Next" styles
+
+#### Version 1.2.66 (6/14/2013)
+
+* closed state indicator on issue references now red as well
+* HR tags ( ```----``` in Comments) colored a little darker to be more distinguished from background
+
+#### Version 1.2.65.4 (6/13/2013)
+
+* Pending Branch Status Panel colored
+
 #### Version 1.2.65.3 (6/13/2013)
 
 * open state indicator on issue references now green as well
