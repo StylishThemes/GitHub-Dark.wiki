@@ -1,5 +1,17 @@
 ## Change Log
 
+#### Version 1.3.9 (9/29/2013)
+
+* Added contrast to commit history "go" buttons. Fixes [issue #47](https://github.com/Mottie/Github-Dark/issues/47).
+* Added style to commit meta (pull request).
+* Fixed right side nav bar styling.
+* Removed top &amp; bottom padding in code editor ([pull #48](https://github.com/Mottie/Github-Dark/pull/48)) - thanks Silverwind!
+* Tweaks to search result page.
+
+#### Version 1.3.8 (9/28/2013)
+
+* Oops, restored github:help logo transparent background.
+
 #### Version 1.3.7 (9/28/2013)
 
 * Fixed the dashboard tabs to use the correct "selected" class.
