@@ -1,5 +1,16 @@
 ## Change Log
 
+#### Version 1.3.10 (10/2/2013)
+
+* Added [developer.github.com](http://developer.github.com/) to the list of styled pages & needed images
+* Jenkins build failure alert box is now red. Fixes [issue #49](https://github.com/Mottie/Github-Dark/issues/49).
+* Gist pages:
+  * Styled revision page code headers.
+  * Gist search autocomplete styling.
+  * Gist search result page key word hilighting 
+  * Gist user page labels (# files # forks # comments # stars) hover style.
+* Added a wiki page of [Github-Dark Tested Pages](https://github.com/Mottie/Github-Dark/wiki/Pages)
+
 #### Version 1.3.9 (9/29/2013)
 
 * Added contrast to commit history "go" buttons. Fixes [issue #47](https://github.com/Mottie/Github-Dark/issues/47).
