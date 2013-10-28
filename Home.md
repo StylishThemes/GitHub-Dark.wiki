@@ -1,5 +1,17 @@
 ## Change Log
 
+#### Version 1.3.14 (10/28/2013)
+
+* Fix rss icon in user activity log.
+* Fix gist line numbers. Actually fix [issue #51](https://github.com/Mottie/Github-Dark/issues/51).
+* Remove white background from commit log avatars.
+* Improve "view file" button on commit pages.
+* Thanks silverwind!
+
+#### Version 1.3.13 (10/26/2013)
+
+* Avatar &amp; line numbering fixes - thanks [silverwind](https://github.com/silverwind)!
+
 #### Version 1.3.12 (10/22/2013)
 
 * Updated right navigation menu (now called sunken menu) styling.
