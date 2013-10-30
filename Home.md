@@ -1,5 +1,27 @@
 ## Change Log
 
+#### Version 1.3.17 (10/30/2013)
+
+* Fixed contribution square styling for Firefox!
+* Added [Fruity syntax highlighting](http://blog.favrik.com/2011/02/22/preview-all-pygments-styles-for-your-code-highlighting-needs/#stylesheetNavigator) theme.
+* Updated Github-Dark on [userstyles.org](http://userstyles.org/styles/37035) to now allow choosing a syntax highlighting theme.
+
+#### Version 1.3.16 (10/30/2013)
+
+* Fix diff hovering &amp; "view file" button on commit pages
+* Avoid unnecessary horizontal scrolling on commit diffs.
+* Improve row highlights in code editor &amp; gists.
+* Correct color for clone help icon.
+* Fix code indentation by using correct selector.
+* Commits page updates:
+  * Darken &amp; narrow go button with comments divider
+  * Fixed add comment form styling (including inline comments)
+  * Added "browse code" button styling
+
+#### Version 1.3.15 (10/28/2013)
+
+* Dark inline code background color.
+
 #### Version 1.3.14 (10/28/2013)
 
 * Fix rss icon in user activity log.
