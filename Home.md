@@ -1,5 +1,9 @@
 ## Change Log
 
+#### Version 1.4.3 (11/5/2013)
+
+* Modified all themes to include `pre` tags within the highlight class to target gists and code in issues.
+
 #### Version 1.4.2 (11/5/2013)
 
 * Fixed gist tab color.
