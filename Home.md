@@ -1,5 +1,10 @@
 ## Change Log
 
+#### Version 1.4.7 (11/14/2013)
+
+* Contributions calendar: reverse color scheme.
+* Removed diff specific syntax highlighting from the solarized dark min theme.
+
 #### Version 1.4.6 (11/14/2013)
 
 * Add missing important flag to zenburn theme.
