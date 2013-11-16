@@ -1,5 +1,17 @@
 ## Change Log
 
+#### Version 1.5 (11/15/2013)
+
+* Add style to proposed tags
+* Add links to contributor names
+* Added a new base-color variable
+  * This allows setting a base-link color to change the overall look of this style
+  * The color also applies to some selector backgrounds.
+  * Sadly, userstyles does not yet allow use of LESS or SCSS, so instead of adding a bunch of offset colors, I just left it as one color setting.
+* Removed gradient styling from red, green, yellow and blue panels/tags.
+* Light blue panels/buttons are now incorporated into the base-color variable.
+* A bunch of other tweaks to the style that I didn't keep track of, sorry.
+
 #### Version 1.4.7 (11/14/2013)
 
 * Contributions calendar: reverse color scheme.
