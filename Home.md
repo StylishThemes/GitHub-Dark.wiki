@@ -1,5 +1,38 @@
 ## Change Log
 
+#### Version 1.5.6 (11/20/2013)
+
+* Search issues: Add missing `:before` selector for octicons.
+* Fix Private repo label
+
+#### Version 1.5.5 (11/20/2013)
+
+* Fix readme width, match repo summary color to other headers
+* Wiki: fix clone URL button (hover doesn't work since it's flash)
+* Add better solarized dark code screenshot.
+* Search issues: Restore open/close octicon color
+
+#### Version 1.5.4 (11/18/2013)
+
+* Added solarized dark screen shot.
+* Fix selection menu highlighted text.
+
+#### Version 1.5.3 (11/17/2013)
+
+* Removed default truncate styling
+* Added new screenshots!
+* More panels now match the color scheme
+
+#### Version 1.5.2 (11/17/2013)
+
+* Lots of updates, summarizing it as:
+  * Fix button hover states
+  * Octicon color corrections
+  * Gist page updates
+  * Darken text &amp; some gradients, including alerts &amp; activity
+  * Notification indicator changes
+  * Remove 100% max-width from truncated text. Fixes #63.
+
 #### Version 1.5.1 (11/17/2013)
 
 * Added base color to all octicon &amp; links - still need to revert some special styles
