@@ -1,5 +1,18 @@
 ## Change Log
 
+#### Version 1.6.3 (11/../2013)
+
+* Add twilight syntax hilighting theme.
+* Global Warning: darker style (seen after activating two factor authentication)
+* Issues: email quote reply left border styling (same as blockquote styling)
+* Change all orange indicators to white (#eee). Fixes [issue #70](https://github.com/Mottie/Github-Dark/issues/70).
+* Restore project page link colors
+* Re-center octocat, brighten activity feed icons
+* Lots of tweaks to news page
+* Fix input focus &amp; lots of improvments to the comment box
+* Session history: Fix white background
+* Help page: fix border issues and such
+
 #### Version 1.6.2 (11/20/2013)
 
 * Themes
