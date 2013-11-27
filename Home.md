@@ -1,5 +1,10 @@
 ## Change Log
 
+#### Version 1.6.6 (11/27/2013)
+
+* Fix `svg|.link` format - userstyles.org prevented saving the style.
+* Help page: Adjusted formatted code line numbering. Fixes #71.
+
 #### Version 1.6.5 (11/27/2013)
 
 * Fix colors of the language summary bar
