@@ -1,5 +1,11 @@
 ## Change Log
 
+#### Version 1.6.7 (11/29/2013)
+
+* Graph previews in Firefox:
+  * Darken & desaturate.
+  * Hovering over graphs now properly highlights (not working by default).
+
 #### Version 1.6.6 (11/27/2013)
 
 * Fix `svg|.link` format - userstyles.org prevented saving the style.
