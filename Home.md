@@ -1,5 +1,23 @@
 ## Change Log
 
+#### Version 1.6.8 (12/5/2013)
+
+* Various improvements:
+  * Network page
+  * Commit list & fix browser arrow hover
+  * Signup page
+* Issues
+  * Fix issue action background
+  * Fix label hover for new issues
+* Milestone selector: fix border
+* Restore footer logo hover effect
+* Slightly brighten red tone; fix pulse page
+* Match the Compare & review button to the branch button.
+* Enforce geometric precision on all SVGs
+* Pulse page: Fix header background & borders
+* Simplify & fix repo labels
+* Diff page: New styling for code expanders
+
 #### Version 1.6.7 (11/29/2013)
 
 * Graph previews in Firefox:
