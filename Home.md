@@ -1,5 +1,9 @@
 ## Change Log
 
+#### Version 1.6.9 (12/9/2013)
+
+* moved repo to https://github.com/StylishThemes/Github-Dark
+
 #### Version 1.6.8 (12/5/2013)
 
 * Various improvements:
