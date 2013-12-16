@@ -1,5 +1,50 @@
 ## Change Log
 
+#### Version 1.6.11 (12/15/2013)
+
+* Improved loading images. See [issue #79](https://github.com/StylishThemes/Github-Dark/issues/79)
+* Diff page
+  * Update/fix dif page styling
+  * Inline comment editor styling
+  * Diff color tweaks
+* Blame page: Styling for heat map
+* Issues: Darken in-issue commit comments
+* Fix keyboard mappings popup
+* Remove `pre` padding
+* Release page - fix uploaded file background
+* Clean up of css file to make it more readable (minimal horizontal scrolling when viewing the file)
+* Fix steps in sign-in page
+* Contributor graph page styling (new classes introduced)
+* Fix bright blue merge/merged status icons
+* Restore pull request header border
+* Fix repo menu hover color
+* Fix featured label
+* Removed Opera specific selectors (userstyles throws an error)
+
+#### Version 1.6.10 (12/12/2013)
+
+* Graphs
+  * Slightly darken network canvas graph. See [issue #73](https://github.com/StylishThemes/Github-Dark/issues/73)
+  * Color graph labels for additions/deletions
+  * More SVG styling, improved punchcard
+* Text selection styling
+  * Now matches the base color (bad idea?)
+  * Gist ace editor selection color now matches the base color
+* Code
+  * Add padding to inline code
+  * pre & code base background colors now match (non-syntax highlighted code)
+* Issue list
+  * Fix icon hover color
+  * Fix border-radii
+* Fix loading spinner on settings page (it uses an img & not a background spinner)
+* Gist
+  * Add slow loading search overlay styling
+  * Select item coloring (Gist advanced options)
+* Fix new release page & edit boxes
+* Darken comment content
+* Fix repo sidebar selection
+* Restore whitespace
+
 #### Version 1.6.9 (12/9/2013)
 
 * moved repo to https://github.com/StylishThemes/Github-Dark
