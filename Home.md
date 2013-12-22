@@ -1,5 +1,35 @@
 ## Change Log
 
+#### Version 1.7.3 (12/22/2013)
+
+* File tree header styling
+* Added screenshot with background image
+
+#### Version 1.7.2 (12/22/2013)
+
+* More cleanup to allow some of the body background image to show through
+* Darkened some borders to make them more subtle.
+
+#### Version 1.7.1 (12/21/2013)
+
+* Body background tweaks to get it working again.
+* Give page head some transparency, allowing background image to show through.
+* Removed dev page image - repeated definition.
+
+#### Version 1.7 (12/21/2013)
+
+* Added new syntax highlighting themes:
+  * 3024 Dark theme by [idleberg](http://github.com/idleberg)
+  * Tomorrow Night, Tomorrow Night Blue, Tomorrow Night Bright &amp; Tomorrow Night Eighties theme by [chriskempson](https://github.com/chriskempson/tomorrow-theme); converted to Pygments by [MozMorris](https://github.com/MozMorris/tomorrow-pygments).
+* Added the ability to add a background image to the body via userstyles.org only. Fixes issue [#84](https://github.com/StylishThemes/Github-Dark/issues/84] &amp; [#85](https://github.com/StylishThemes/Github-Dark/issues/85).
+* Fix development page styling.
+* Add SVG spinner image (not yet implemented)
+* Tweak comment header colors. Fixes [issue #83](https://github.com/StylishThemes/Github-Dark/issues/83).
+* Set up organization page styling.
+* Set selection text color. Fixes [issue #82](https://github.com/StylishThemes/Github-Dark/issues/82).
+* Fixed plain text readmes.
+* Added new screenshot images.
+
 #### Version 1.6.11 (12/15/2013)
 
 * Improved loading images. See [issue #79](https://github.com/StylishThemes/Github-Dark/issues/79)
