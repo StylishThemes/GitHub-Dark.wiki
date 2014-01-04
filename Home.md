@@ -1,5 +1,21 @@
 ## Change Log
 
+#### Version 1.7.4 (1/4/2014)
+
+* Fix date truncation
+* Fix gist styles:
+  * Secret gist coloring
+  * Hover effect &amp; white border
+  * Creator line color
+  * Font size fix for gist diff stats
+* Fix button &amp; header hovers
+* Fix popup menu colors
+* Various front page tweaks
+* Added OSX font rendering tweaks. Fixes [issue #86](https://github.com/StylishThemes/Github-Dark/issues/86)
+* Darken borders to #333333
+* Add more contrast to readme headings &amp; bold text
+* Tweak to option pages
+
 #### Version 1.7.3 (12/22/2013)
 
 * File tree header styling
