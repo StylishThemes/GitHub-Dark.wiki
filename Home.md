@@ -1,5 +1,46 @@
 ## Change Log
 
+#### Version 1.7.6 (1/9/2014)
+
+* Added background image properties
+  * Fixes [issue #88]() to now allow using a tiled background image versus a full background image
+  * Background-repeat: repeat or no-repeat
+  * Background-size: cover, container, auto or 50% 50%
+  * Background-attachment: fixed or scroll
+
+#### Version 1.7.5 (1/9/2014)
+
+* "New" dropdown styling
+  * fix dropdown arrows
+  * remove underline from `+` in header
+* Status page
+  * Hide loading icon image, add dark background image
+  * Fix tab loading style. See [issue #87](https://github.com/StylishThemes/Github-Dark/issues/87)
+  * Graph tweaks. Fixes [issue #87](https://github.com/StylishThemes/Github-Dark/issues/87)
+  * Style svg tooltips
+  * Fix graph preview hover offsets
+  * Restore status history colors & repo list border
+  * Remove diff text-shadow
+  * Tweaks to traffic stats
+* Tweaks to inline comments
+* Repo sidebar tweaks
+* Center octocat on frontpage message boxes
+* Fix repo-editing text color
+* Fix commit activity graph line color
+* Fix markdown base text color
+* Fix ellipsis color on truncated text
+* Remove text shadow on flash boxes
+* Improve merge messages in issues
+* Add more background properties.
+  * Please note that this doesn't work properly for tiled background images
+  * Thanks [Pmmlabs](https://github.com/Pmmlabs)!
+* Fix text colors in file boxes & user page
+* SSH keys text colors
+* Removed background color from
+  * Issue milestone meta data
+  * status page footer background
+  * These changes allow background image to show through
+
 #### Version 1.7.4 (1/4/2014)
 
 * Fix date truncation
