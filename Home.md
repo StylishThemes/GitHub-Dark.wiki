@@ -1,9 +1,25 @@
 ## Change Log
 
+#### Version 1.7.8 (1/13/2014)
+
+* Remove avatar background; to see background image
+* Pull request (issues) - fix clean merge arrow color.
+* Add padding instead of margin to code view. Fixes [issue #89]()
+* Fix minibutton text color
+
+#### Version 1.7.7 (1/10/2014)
+
+* Remove side menu backgroud to allow image to show through
+* Another fix to graph colors
+* Pull request: fix dirty merge arrow color
+* Clean up background image options; reduced to two options:
+  * Image type: Fit window size versus Tiled
+  * Image attachment: scroll versus fixed
+
 #### Version 1.7.6 (1/9/2014)
 
 * Added background image properties
-  * Fixes [issue #88]() to now allow using a tiled background image versus a full background image
+  * Fixes [issue #88](https://github.com/StylishThemes/Github-Dark/issues/88) to now allow using a tiled background image versus a full background image
   * Background-repeat: repeat or no-repeat
   * Background-size: cover, container, auto or 50% 50%
   * Background-attachment: fixed or scroll
