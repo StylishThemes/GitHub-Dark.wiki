@@ -1,5 +1,25 @@
 ## Change Log
 
+#### Version 1.7.9 (1/15/2014)
+
+* Checkboxes &amp; radios
+  * Style checkboxes and radios, and add the applied svg's to the project
+  * Add radio button checked background
+  * Include indeterminate checkbox and radio states in styling
+* Readme tweaks - now using a single preview image
+* Fix gist footer
+* Removed
+  * Remove unneeded whitespace
+  * Remove graph hover hack as Github fixed it on their side
+  * Remove header text-shadow
+  * Remove box shadow on vertical separators in the file headers
+  * Remove a few unneeded form styles
+  * Remove bottom border from modal menus
+* Slightly darken the command-bar border
+* Improve contributor boxes on the contributor graph page
+* Narrow down the selector for contributor boxes
+* Aligned code blockes. Fixes [issue #90](https://github.com/StylishThemes/Github-Dark/issues/90)
+
 #### Version 1.7.8 (1/13/2014)
 
 * Remove avatar background; to see background image
