@@ -1,5 +1,36 @@
 ## Change Log
 
+#### Version 1.7.10 (1/19/2014)
+
+* Fix comment text being wrongly colored in some cases
+* Darker:
+  * Gist search box
+  * Added subtle color variation in markdown tables
+  * vcard icons
+  * Common issues border
+* Brighter
+  * markdown text
+  * PR/issue counter
+* Tweaks
+  * Few text colors (including issues page)
+  * Better frontpage "more" and tweaked inline info boxes
+  * Explore page
+  * Repo octicon
+  * Box borders
+  * Header logo color & blog link colors
+* Update README - replaced screenshot thumbnails with one image
+* Fix commit list comment hover
+* Fix diff stats alignment
+* Fix up blog feedback box
+* Fix gist description colors
+* Fix commit title color text
+* Fix color input field
+* Restore syntax highlighting on help pages, clean up text color selectors
+* Restore original language stats height, fix commit comment count color
+* Fix issue list colors
+* Fix repo search button hover
+* Improve issues/milestone pages
+
 #### Version 1.7.9 (1/15/2014)
 
 * Checkboxes &amp; radios
