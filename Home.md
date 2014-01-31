@@ -1,5 +1,19 @@
 ## Change Log
 
+#### Version 1.7.15 (1/31/2014)
+
+* Network-Members page:
+  * Encode network connection images
+  * remove css invert on an already modified image
+* Commit diff: image comparison footer styling
+* Reorganize css to put body background at the top
+* Apply background to raw URLs too
+* Lots of tweaks/fixes on the logged out frontpage
+* Network members: transparent background &amp; brighter guidelines
+* Various tweaks to repo options
+* Brighten markdown text
+* Add a default background image - updated at userstyles as well. Fixes [issue #105](https://github.com/StylishThemes/Github-Dark/issues/105)
+
 #### Version 1.7.14 (1/30/2014)
 
 * Issue page:
