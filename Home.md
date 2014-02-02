@@ -1,5 +1,26 @@
 ## Change Log
 
+#### Version 1.7.16 (1/31/2014)
+
+* Fix diff statistics colors
+* Add text-box shadow, fix zen mode, comment box tweaks
+* Exclude compare button from green coloring
+* Fix some timeline item colors &amp; diff text color
+* Some fixes to pull request code discussion
+* Timeline: darken a few more round icons
+* Fix branch switching tab color
+* Fix repo edit link, issue asingee color
+* Fix dropdown hover icon color
+* Add new syntax highlighting styles:
+  * Birds of Paradise
+  * Digerati
+  * Idle Fingers
+  * Neverland
+  * Pastels on Dark
+  * Up
+  * Vitamins
+  * Zenesque
+
 #### Version 1.7.15 (1/31/2014)
 
 * Network-Members page:

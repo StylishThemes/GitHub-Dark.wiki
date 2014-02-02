@@ -6,7 +6,7 @@ Please note that these pages (or similar ones) are targetted for styling. I don'
 * Root page (logged in/out): https://github.com/
 * Explore: https://github.com/explore
 * Features: https://github.com/features/projects
-* Blog: https://github.com/blog
+* Blog (with search): https://github.com/blog/search?q=github
 * Contact: https://github.com/contact
 * Status: https://status.github.com/
 * Api/Developer: http://developer.github.com/
@@ -26,10 +26,11 @@ Please note that these pages (or similar ones) are targetted for styling. I don'
 ## USER/ORGANIZATION
 * Main
   * User: https://github.com/Mottie
-  * Organization: https://github.com/CSS-Tricks
+  * Organization: https://github.com/StylishThemes
 * Repos: https://github.com/Mottie?tab=repositories
 * Activity: https://github.com/Mottie?tab=activity
-* Members: https://github.com/CSS-Tricks?tab=members
+* Members: https://github.com/orgs/StylishThemes/members
+* Teams: https://github.com/orgs/StylishThemes/teams
 * Settings: https://github.com/settings/profile
 
 ## REPO
