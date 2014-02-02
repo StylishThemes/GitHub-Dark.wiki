@@ -3,6 +3,7 @@
 1. Open github-dark.css in a text editor.
 
 2. Remove the block of syntax highlighting code from the bottom:
+
   a. Select the block of code.
 
      ![syntax highlight selected](http://stylishthemes.github.io/Github-Dark/images/wiki/syntax-highlight-selected.png)
