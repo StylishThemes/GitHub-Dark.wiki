@@ -1,5 +1,44 @@
 ## Change Log
 
+#### Version 1.7.17 (2/5/2014)
+
+* Add style
+  * Default background image
+  * Own &amp; commiter page labels, and message box
+  * Add guide subdomain styling: guides.github.com
+  * Match `tt` blocks to `code` blocks
+  * Blue styling to Octotips
+  * Contact page "Subject" input autocomplete
+* Update
+  * Developer page styling & remove footer background
+  * Projects page
+  * Search page: github main &amp; blog results highlighting
+  * Wiki sidebar, buttons &amp; merged some styles
+  * Options menu
+  * Help page logo custom image replaced by inverted original
+  * Consolidate `strong` tag styling
+  * Consolidate some `pre` and `code` tag styling
+  * Current user speed bubble color; brighter commit SHA
+  * Replaced hideous yellow panel background with more pleasant brown
+* Fix
+  * Discussion side bar borders
+  * Organization page link colors
+  * sort order of syntax highlight themes
+  * Job &amp; press info pages borders
+  * Checkbox styling in Firefox. Fixes [issue #99](https://github.com/StylishThemes/Github-Dark/issues/99)
+  * Pull request creation box & form borders/text color
+  * Issues: darken arrow border. Fixes [issue #109](https://github.com/StylishThemes/Github-Dark/issues/109)
+  * Own comment styling updated (it was removed, then replaced with different classes by Github)
+  * Code backgrounds (from consolidating `pre` and `code` styling)
+  * Gist editor header text, stats
+  * Graph loading text color
+* Removed
+  * Obsolete wiki page styling including specific Wiki save button styling
+  * Repo list participation graph background color
+* Made default base color more consistent.
+* Add userstyles installation instructions
+* New screenshot
+
 #### Version 1.7.16 (1/31/2014)
 
 * Fix diff statistics colors
