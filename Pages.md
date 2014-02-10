@@ -1,4 +1,4 @@
-# Github-Dark Tested Pages
+# GitHub-Dark Tested Pages
 
 Please note that these pages (or similar ones) are targetted for styling. I don't always check every single page when making changes to the repo, but it's a nice to have list. Also please feel free to add pages as necessary.
 

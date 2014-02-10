@@ -1,5 +1,28 @@
 ## Change Log
 
+#### Version 1.8 (2/9/2014)
+
+* Renamed Repo from "Github-Dark" to "GitHub-Dark".
+  * Adjusted links in the style, demo page, readme files and Userstyles.org site.
+  * Removed `http:` from urls to prevent insecure content warnings
+* Fix article `<code>` tags
+* Make commit status icons background transparent. Thanks [@Thann](https://github.com/Thann)!
+* Change manual installation link to raw url.
+* Remove notification avatar shadows
+* Wiki diff
+  * brighten text color
+  * tweaks, and editor tweaks
+* Help page
+  * fix headings color
+  * various tweaks. Restyle warnings
+* Fix pulse page comment links
+* Option menu: tweak border; minor fixes
+* Fix `<select>` styles in Firefox
+* Fix commit log author color
+* Remove a few color declarations & fixed issues that came up
+* Fix readme title color
+* Fix dropdown menu hover
+
 #### Version 1.7.17 (2/5/2014)
 
 * Add style
