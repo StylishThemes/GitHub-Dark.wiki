@@ -1,5 +1,28 @@
 ## Change Log
 
+#### Version 1.8.2 (2/15/2014)
+
+* Strong tag styling
+  * Repo page: SSH clone url style
+  * Pulse page: fix bold text
+* Tweak merable pull request box
+* File commit form: many improvements
+* Fix webhooks text colors
+* Fix team description colors
+* Made commit status icon background transparent, again
+* Tweak notifaction avatars
+* Fix breadcrumb final path
+* Fix a few text color issues in option boxes
+* Remove content padding. Fixes [issue #116]()
+* Fix timeline ending once more
+* Fix line number shadow when clicking "add comment"
+* Add rendered diff styling. Fixes [issue #117]()
+* Fix issue label hover
+* Fix thread subscription color
+* Fix merge tag, label and pulse bar color
+* Use single 64x64 spinner image &amp; inline it.
+* Fix selected filter label color
+
 #### Version 1.8.1 (2/14/2014)
 
 * Happy VD!
