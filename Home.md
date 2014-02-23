@@ -1,5 +1,59 @@
 ## Change Log
 
+#### Version 1.8.3 (2/22/2014)
+
+* Commits:
+  * Commit page: Use a blue box for the header box
+  * Fix file view commit box
+  * Commit log: fix anonymous author color
+* Tweak box colors on project pages slightly
+* Fix frontpage job ad text color and logo
+* OAuth
+  * OAuth panel fixes
+  * lots of tweaks/fixes on the OAuth page
+* Merge style colors, brighten some boxes slightly
+* Tweak menu backgrounds
+* Gist
+  * Fix hover backgrounds on truncated text
+  * Fix box borders
+  * Inline gists: tweak footer
+* Blame page: fix date color
+* Pricing page: fix big notice color
+* Issue list: border tweaks
+* Fix issue list double background on hover
+* Embed 128x128 spinner, language stats background
+* Fix double border on own comments
+* Slightly darken markdown tables
+* About page: icon color & border
+* Updated syntax highlighting visualization demo
+* Added 26 new syntax highlighting themes
+  * 256 Jungle
+  * Anotherdark
+  * Asmanian-Blood
+  * BlackSea
+  * Brookstream
+  * BusyBee
+  * Candycode
+  * Dark
+  * Dark2
+  * DarkBlue2
+  * DarkBone
+  * DarkBurn
+  * DarkDevel
+  * DarkOcean
+  * DarkRobot
+  * DarkSpectrum
+  * DarkZ
+  * DarkerDesert
+  * Deveiate
+  * Dim
+  * Dim2
+  * Herald
+  * Jellybeans
+  * Refactor
+  * Sahara
+  * Synic
+
 #### Version 1.8.2 (2/15/2014)
 
 * Strong tag styling
