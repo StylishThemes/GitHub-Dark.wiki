@@ -12,7 +12,7 @@
 
      ![syntax highlight removed](http://stylishthemes.github.io/GitHub-Dark/images/wiki/syntax-highlight-removed.png)
 
-3. Remove the default background iamge:
+3. Remove the default background image:
 
   a. Select the entire url (including the outer `url()`).
 
