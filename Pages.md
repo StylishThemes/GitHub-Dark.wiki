@@ -90,3 +90,7 @@ Please note that these pages (or similar ones) are targetted for styling. I don'
 
 ## DEVELOPER
 * Main: http://developer.github.com/
+
+## MISCELLANEOUS
+* Coupon: https://github.com/redeem
+* Integrations: https://github.com/integrations
