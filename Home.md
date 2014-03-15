@@ -1,5 +1,12 @@
 ## Change Log
 
+#### Version 1.8.6 (3/15/2014)
+
+* Flash (blue notices) use better contrast colors
+* Discussions: FIx header tag border, again
+* status.github.com: More color tweaks
+* Code tag now wraps. Fixes [issue #122](https://github.com/StylishThemes/GitHub-Dark/issues/122)
+
 #### Version 1.8.5 (3/7/2014)
 
 * Discussions:
