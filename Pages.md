@@ -32,6 +32,7 @@ Please note that these pages (or similar ones) are targetted for styling. I don'
 * Members: https://github.com/orgs/StylishThemes/members
 * Teams: https://github.com/orgs/StylishThemes/teams
 * Settings: https://github.com/settings/profile
+* RSS Feed: https://github.com/silverwind.atom (Firefox)
 
 ## REPO
 * Empty: https://github.com/exocet/RpgCharacterGenerator
