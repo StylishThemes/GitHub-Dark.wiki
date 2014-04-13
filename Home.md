@@ -1,5 +1,29 @@
 ## Change Log
 
+#### Version 1.8.11 (4/12/2014)
+
+* Discussion: Fix commit ref title
+* Label colors
+  * Fix attribute link selector
+  * Fix #139, and the issues that arose.
+* Issues: Fix filter list color
+* Repo view: Fix SHA text
+* Gist: Fix delete button
+
+#### Version 1.8.10 (4/11/2014)
+
+* PR status: Add background to hide timeline. Fixes [issue #136](https://github.com/StylishThemes/GitHub-Dark/issues/136).
+* Discussions:
+  * Fix white border between items
+  * Remove notification box background
+  * Fix info boxes below comment box
+  * Fix linkified code tag color
+* Releases: Fix top border
+* Add [CONTRIBUTING.md](https://github.com/StylishThemes/GitHub-Dark/blob/master/CONTRIBUTING.md) file.
+  * Readme: fix contributing links & remove list of contributors
+  * Fixes [issue #135](https://github.com/StylishThemes/GitHub-Dark/issues/135).
+* Icons: Add red color to octicon-x
+
 #### Version 1.8.9 (4/4/2014)
 
 * Discussion:
