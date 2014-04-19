@@ -1,5 +1,22 @@
 ## Change Log
 
+#### Version 1.8.12 (4/18/2014)
+
+* Discussions
+  * Slightly darker issue refs
+  * Fix a few hover colors
+  * Fix comment type icon
+* Gists
+  * Fix social counters
+  * Fix comment header colors
+  * Fix markdown background
+* Repo sidebars: fix currently selected item color
+* News
+  * Fix color of certain messages
+  * Fix branch link color
+* Issues: fix keyboard shortcuts link
+* Improve diff file highlighting in the native color scheme.
+
 #### Version 1.8.11 (4/12/2014)
 
 * Discussion: Fix commit ref title
