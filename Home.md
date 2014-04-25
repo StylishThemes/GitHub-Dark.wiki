@@ -1,5 +1,21 @@
 ## Change Log
 
+#### Version 1.8.13 (4/25/2014)
+
+* Releases: color fixes
+* Issues:
+  * Slightly darker clock icon in the issue list
+  * Fix icon color in milestone selector popup
+* Explore page:
+  * Fix icons in language selection popup
+  * Fix numbering labels
+* Options: Fox OAuth logo box
+* Developer pages: Various fixes
+* Pulse page:
+  * Fix summary color
+  * Restore icon colors
+* Gists: fix revision numbers
+
 #### Version 1.8.12 (4/18/2014)
 
 * Discussions
