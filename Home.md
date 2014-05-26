@@ -1,5 +1,18 @@
 ## Change Log
 
+#### Version 1.8.17 (5/26/2014)
+
+* Ace editor: Fix text color &amp; styled the selection background
+* Use page: remove useless border on contribution stats
+* Badges: fix contrasty number of repos badge
+* Info tip: use bright text color
+
+#### Version 1.8.16 (5/10/2014)
+
+* Remove outdated raw subdomain from site regex. Fixes [issue #143](https://github.com/StylishThemes/GitHub-Dark/issues/143).
+* Wiki: Edit link tweaks
+* Global: Darker heading borders
+
 #### Version 1.8.15 (5/3/2014)
 
 * Main repo page:
