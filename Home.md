@@ -1,5 +1,20 @@
 ## Change Log
 
+#### Version 1.8.25 (7/19/2014)
+
+* Code Editor: More padding tweaks
+* News feed: Add padding so top entry icons doesn't get cut off
+* Alert: fix brown panel text color
+* Text color:
+  * fix dark text against dark background
+  * fix bootcamp conflict
+* Dashboard: fix notice subtitle color
+* Version 2
+  * Fix whitespace error
+  * Convert indents to spaces per guidelines
+  * Minor whitespace/bracket cleanup
+  * Fix 500 error page text
+
 #### Version 1.8.24 (7/6/2014)
 
 * Teams:
