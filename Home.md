@@ -1,5 +1,37 @@
 ## Change Log
 
+#### Version 1.8.26 (7/30/2014)
+
+* Commits:
+  * Vertical timeline styling
+  * Lots of tweaks for the new design
+* Tree browser: restore navigation focus higlight
+* Header: Fix signout button hover
+* File view:
+  * Fix button hover
+  * Fix code block padding and backgrounds, #154
+* Discussions: Fix mentions colors to be in line with the default theme
+* Issues:
+  * Update for new timeline entries, #155
+  * Over 9000 Changes. #155
+  * Fix label color editor
+  * Fix label icons, removed global octicon style
+  * Another attempt at label text color
+  * Fix label selector
+  * Fix travis error icons
+* Dropdown menus:
+  * Selected check mark is now visible. Fixes #156
+  * Menu action icons now always visible. Fixes #156
+* Markdown:
+  * Invert copyright emoji
+  * Fix copyright emoji background
+* Milestones: Restyle date picker
+* Blog: Minor fixes to text/icon colors
+* Traffic Stats: Fix tables
+* Notifications: Unify table lists, fix hover highlight
+* Organizatons: Fix a border
+* Tags: Fix a few link colors
+
 #### Version 1.8.25 (7/19/2014)
 
 * Code Editor: More padding tweaks
