@@ -1,5 +1,16 @@
 ## Change Log
 
+#### Version 1.8.27 (8/6/2014)
+
+* Markdown: Fix bold text inside links
+* Options: Fix plans table
+* Commits: Tweak shadow for committer avatars
+* Global: Fix borders of modal dialogs
+* File view: Fix header buttons
+* Issues: Fix label editor background
+* Developer pages: Various fixes
+* Code: Add new diff class names. Fixes [issue #158](https://github.com/StylishThemes/GitHub-Dark/issues/158)
+
 #### Version 1.8.26 (7/30/2014)
 
 * Commits:
