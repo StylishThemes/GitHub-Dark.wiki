@@ -1,4 +1,0 @@
-* [[Home]]
-* [[Pages]]
-* [[Themes]]
-* [[Update]]

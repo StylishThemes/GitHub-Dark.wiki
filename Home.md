@@ -1,5 +1,23 @@
 ## Change Log
 
+#### Version 1.8.29 (8/9/2014)
+
+* Code view: Slightly brighten line numbers
+* Global: Change selection color to grey
+
+#### Version 1.8.28 (8/9/2014)
+
+* Code view:
+  * Fix plaintext color
+  * Update line number color & line number highlighting. Fixes [issue #158](https://github.com/StylishThemes/GitHub-Dark/issues/158)
+  * Change tab size to 4 when installing by hand. Fixes [issue #159](https://github.com/StylishThemes/GitHub-Dark/issues/159)
+  * Fix inline comment form
+* Ace Editor:
+  * Fix active row highlight
+  * Lots of tweaks
+* Global: Tweak borders on form elements
+* Header: Simplify styling rules
+
 #### Version 1.8.27 (8/6/2014)
 
 * Markdown: Fix bold text inside links
