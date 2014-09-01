@@ -1,5 +1,25 @@
 ## Change Log
 
+#### Version 1.8.34 (8/31/2014)
+
+* Wiki: Fix history table
+* Repo: Fix blank repo icon
+* User page: Fix boxes & repo list colors
+* Private repos: fixing repo item color
+* Branches: Restyle branch labels
+* Pulse: dark empty progress bar background
+* Markdown: remove background & tweak a few colors
+* Spinners
+  * Add SVG SMIL animated octocat spinners. Fixes [issue #164](https://github.com/StylishThemes/GitHub-Dark/issues/164)
+  * Graphs: fix loading spinners
+  * Add background spinners
+* Traffic
+  * Remove SVG path adjoining class. Fixes [issue #165](https://github.com/StylishThemes/GitHub-Dark/issues/165)
+  * Restore path color
+  * Add back axis coloring
+* Developer: Darken stripe so octicons are visible
+* Gist: Add dark background for readme.
+
 #### Version 1.8.33 (8/25/2014)
 
 * Notifications: Remove background from avatar stacks
