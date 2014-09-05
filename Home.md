@@ -1,5 +1,23 @@
 ## Change Log
 
+#### Version 1.8.36 (9/5/2014)
+
+* User page:
+  * Style new ProTip using flat blue background
+  * Update contribution calendar selectors
+* Blog: Change feedback background color
+
+#### Version 1.8.35 (9/3/2014)
+
+* Global
+  * Made semi-transparent backgrounds slightly darker
+  * Remove font-size hacks
+  * Remove three url() images
+* Private repo: Alter background color
+* Branches: Fix "More branches" button
+* Markdown: Fix plaintext readmes
+* Diffs: Fix empty cells for split diffs. Fixes [issue #170](https://github.com/StylishThemes/GitHub-Dark/issues/170)
+
 #### Version 1.8.34 (8/31/2014)
 
 * Wiki: Fix history table
