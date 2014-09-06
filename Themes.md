@@ -217,7 +217,7 @@ To modify this file to make it usable as a Stylish syntax highlighting theme, th
    needs to include additional selectors specific for GitHub. The line will end up looking like this:
 
     ```css
-    .highlight, .highlight pre:not(.diff-line-pre), .highlight table { background: #202020; color: #d0d0d0 }
+    .highlight, .highlight pre, .highlight table { background: #202020; color: #d0d0d0 }
     ```
 
 * After every definition, an `!important` flag needs to be added so that Stylish css overrides the default settings.
@@ -228,7 +228,7 @@ The following is an example of a completed, uncompressed Pygments css file ready
 
 ```css
 /* Native theme */
-.highlight, .highlight pre:not(.diff-line-pre), .highlight table { background: #202020 !important; color: #d0d0d0 !important; }
+.highlight, .highlight pre, .highlight table { background: #202020 !important; color: #d0d0d0 !important; }
 .highlight .hll { background-color: #404040 !important; }
 .highlight .c { color: #999999 !important; } /* Comment */
 .highlight .err { color: #a61717 !important; background-color: #e3d2d2 !important; } /* Error */
