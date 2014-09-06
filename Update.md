@@ -1,30 +1,89 @@
-##Step-by-step instructions for copying the GitHub Dark theme to userstyles.org:
+## Step-by-step instructions for copying the GitHub Dark theme to userstyles.org:
 
 1. Open github-dark.css in a text editor.
 
 2. Remove the block of syntax highlighting code from the bottom:
 
-  a. Select the block of code.
+  a. [Select the entire block of code](http://stylishthemes.github.io/GitHub-Dark/images/wiki/syntax-highlight-selected.png), starting before `/* GitHub-Dark syntax` and ending before the last closing bracket.
 
-     ![syntax highlight selected](http://stylishthemes.github.io/GitHub-Dark/images/wiki/syntax-highlight-selected.png)
+   ```css
+     /*[[pygments-theme]]*/
+     /* GitHub-Dark syntax highlighting */
+     .highlight, .highlight pre,
+     .highlight table { background-color:#111 !important; color:#d0d0d0 !important; }
+     .highlight .hll { background-color:#404040 !important; }
+     .highlight .err { color:#a61717 !important; background-color:#311 !important; }
+     .highlight .o { color:#777 !important; }
+     .highlight .p { color:#E9B96E !important; }
+     .highlight .cs { color:#e50808 !important; background-color:#520000 !important; }
+     .highlight .gp { color:#aaa !important; }
+     .highlight .nf { color:#098 !important; }
+     .highlight .w { color:#666 !important; }
+     .highlight .c, .highlight .cm, .highlight .c1 { color:#3677a9 !important; }
+     .highlight .g, .highlight .l, .highlight .ge, .highlight .gs, .highlight .ld, .highlight .ni,
+     .highlight .nl, .highlight .nx, .highlight .py { color:#d0d0d0 !important; }
+     .highlight .k, .highlight .n, .highlight .go { color:#ccc !important; }
+     .highlight .cp, .highlight .s, .highlight .sb, .highlight .sc, .highlight .sd, .highlight .s2, .highlight .se,
+     .highlight .sh, .highlight .si, .highlight .s1, .highlight .ss { color:#D2691E !important; }
+     .highlight .gr, .highlight .gt { color:#d22323 !important; }
+     .highlight .gh { color:#666 !important; }
+     .highlight .gu { color:#f81 !important; font-weight: normal !important }
+     .highlight .kc, .highlight .kd, .highlight .kn, .highlight .kp, .highlight .kr, .highlight .kt, .highlight .nt,
+     .highlight .ow { color:#6ab825 !important; }
+     .highlight .m, .highlight .mf, .highlight .mh, .highlight .mi, .highlight .mo, .highlight .sr,
+     .highlight .il { color:#cd2828 !important; }
+     .highlight .na, .highlight .ne { color:#bbb !important; }
+     .highlight .nb, .highlight .bp { color:#24909d !important; }
+     .highlight .nc, .highlight .nn { color:#447fcf !important; }
+     .highlight .no, .highlight .nv, .highlight .vc, .highlight .vg, .highlight .vi { color:#4ca !important; }
+     .highlight .nd, .highlight .sx { color:orange !important; }
 
-  b. The `/*[[pygments-theme]]*/` placeholder should now be at the bottom.
+   }
+   ```
 
-     ![syntax highlight removed](http://stylishthemes.github.io/GitHub-Dark/images/wiki/syntax-highlight-removed.png)
+  b. The `/*[[pygments-theme]]*/` placeholder should now be [at the bottom](http://stylishthemes.github.io/GitHub-Dark/images/wiki/syntax-highlight-removed.png).
+
+   ```css
+     /*[[pygments-theme]]*/
+
+    }
+   ```
 
 3. Remove the default background image:
 
-  a. Select the entire url (including the outer `url()`).
+  a. [Select the entire background-image url](http://stylishthemes.github.io/GitHub-Dark/images/wiki/background-image-select.png) (including the outer `url()`).
 
-    ![background image select](http://stylishthemes.github.io/GitHub-Dark/images/wiki/background-image-select.png)
+   ```css
+   body {
+     background-color: #222 !important;
+     background-image: /*[[bg-choice]]*/ url(https://stylishthemes.github.io/GitHub-Dark/images/backgrounds/bg-tile1.png) !important;
+     background-clip: border-box !important;
+     background-origin: padding-box !important;
+     /*[[bg-options]]*/
+     /*[[bg-options2]]*/
+   }
+   ```
 
-  b. The `background-image` property should only contain the placeholder.
+  b. The `background-image` property should [only contain the placeholder](http://stylishthemes.github.io/GitHub-Dark/images/wiki/background-image-removed.png).
 
-    ![background image removed](http://stylishthemes.github.io/GitHub-Dark/images/wiki/background-image-removed.png)
+   ```css
+   body {
+     background-color: #222 !important;
+     background-image: /*[[bg-choice]]*/ !important;
+     background-clip: border-box !important;
+     background-origin: padding-box !important;
+     /*[[bg-options]]*/
+     /*[[bg-options2]]*/
+   }
+   ```
 
 4. Remove the default base colors:
 
-  a. Use your text editor to find & replace `]]*/ #4183C4` (in upper case, if case-sensitive) with `]]*/`.
+  a. Use your text editor to [find & replace](http://stylishthemes.github.io/GitHub-Dark/images/wiki/find-and-replace-base-color2.png) `]]*/ #4183C4` (in upper case, if case-sensitive) with `]]*/`.
+
+   ```css
+   color: /*[[base-color]]*/ #4183C4 !important;
+   ```
 
     ![find and replace basecolor](http://stylishthemes.github.io/GitHub-Dark/images/wiki/find-and-replace-base-color.png)
 
@@ -38,23 +97,34 @@
     }
    ```
 
-5. Select all code (CTRL-A) and copy (CTRL-C).
+5. Remove the default tab size: Find and replace `/*[[tab-size]]*/ 4 !important;` with `/*[[tab-size]]*/ !important;`.
 
-6. Now you're ready to upload!
+   ```css
+   pre, .highlight {
+          tab-size: /*[[tab-size]]*/ !important;
+     -moz-tab-size: /*[[tab-size]]*/ !important;
+   }
+   ```
 
-7. Go to http://userstyles.org/styles/37035/github-dark
+6. Select all code (<kbd>CTRL</kbd>+<kbd>A</kbd>) and copy (<kbd>CTRL</kbd>+<kbd>C</kbd>).
 
-8. Log in to the "Fudgey" account (password was emailed to you).
+7. Now you're ready to upload!
 
-9. Open the editor
+8. Go to https://userstyles.org/styles/37035/github-dark
+
+9. Log in to the "StylishThemes" account (password was emailed to you).
+
+    ![open editor](http://stylishthemes.github.io/GitHub-Dark/images/wiki/login.png).
+
+10. Open the editor
 
     ![open editor](http://stylishthemes.github.io/GitHub-Dark/images/wiki/open-editor.png).
 
-10. Select all code (CTRL-A) in the css block, and paste in the updated code (CTRL-V).
+11. Select all code (<kbd>CTRL</kbd>+<kbd>A</kbd>) in the css block, and paste in the updated code (<kbd>CTRL</kbd>+<kbd>V</kbd>).
 
     ![select and paste code](http://stylishthemes.github.io/GitHub-Dark/images/wiki/select-and-paste-code.png)
 
-11. New Syntax highlighting theme
+12. To add a new syntax highlighting theme:
 
   a. If installing a new theme, click the "Add Option" button at the bottom of the Syntax Highlighting Theme block
 
@@ -68,6 +138,6 @@
 
     ![sort theme](http://stylishthemes.github.io/GitHub-Dark/images/wiki/sort-theme.png)
 
-12. Click the "Save" button at the bottom when done.
+13. Click the "Save" button at the bottom when done.
 
-13. The code should upload and usually takes about 1 minute to process before redirecting the browser back to the main userstyle page.
+14. The code should upload and usually takes about **1 minute** to process before redirecting the browser back to the main userstyle page.
