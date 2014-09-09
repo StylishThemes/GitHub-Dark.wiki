@@ -93,6 +93,8 @@
 | :clock130: | :clock10: | :clock1030: | :clock11: | :clock1130: | :clock12: | :clock1230: | :clock2: | :clock230: | :clock3: | :clock330: | :clock4: |
 | :clock430: | :clock5: | :clock530: | :clock6: | :clock630: | :clock7: | :clock730: | :clock8: | :clock830: | :clock9: | :clock930: | :heavy_dollar_sign: |
 | :copyright: | :registered: | :tm: | :x: | :heavy_exclamation_mark: | :bangbang: | :interrobang: | :o: | :heavy_multiplication_x: | :heavy_plus_sign: | :heavy_minus_sign: | :heavy_division_sign: |
-| :white_flower: | :100: | :heavy_check_mark: | :ballot_box_with_check: | :radio_button: | :link: | :curly_loop: | :wavy_dash: | :part_alternation_mark: | :trident: | :black_square: | :white_large_square: |
-| :white_check_mark: | :black_square_button: | :white_square_button: | :black_circle: | :white_circle: | :red_circle: | :large_blue_circle: | :large_blue_diamond: | :large_orange_diamond: | :small_blue_diamond: | :small_orange_diamond: | :small_red_triangle: |
-| :small_red_triangle_down: | :shipit: |
+| :white_flower: | :100: | :heavy_check_mark: | :ballot_box_with_check: | :radio_button: | :link: | :curly_loop: | :wavy_dash: | :part_alternation_mark: | :trident: | :white_large_square: | :white_check_mark: |
+| :black_square_button: | :white_square_button: | :black_circle: | :white_circle: | :red_circle: | :large_blue_circle: | :large_blue_diamond: | :large_orange_diamond: | :small_blue_diamond: | :small_orange_diamond: | :small_red_triangle: | :small_red_triangle_down: |
+| :shipit: |
+
+:black_square:
