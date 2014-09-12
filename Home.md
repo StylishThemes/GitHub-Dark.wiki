@@ -1,5 +1,31 @@
 ## Change Log
 
+#### Version 1.8.37 (9/12/2014)
+
+* Developer
+  * Inline code: fix style on developer.github.com
+  * fix header links
+  * Move table styling to header cells instead of entire table ([example](https://developer.github.com/webhooks/#ping-event-payload))
+* Wiki
+  * Update wiki documentation images
+  * Make "Add a custom..." background semi-transparent
+  * Added new [emoji reference page](https://github.com/StylishThemes/GitHub-Dark/wiki/Emoji)
+* Code
+  * Fix expand button hover color
+  * Fix background for help.github.com articles
+* Advanced search: Fix search box & borders
+* Issues: Fix label text color
+* Notifications: Color pull request icon again. See [issue #175](https://github.com/StylishThemes/GitHub-Dark/issues/175)
+* Prose diffs: Fix backgrounds, diff borders
+* Settings > GitHub pages: site published at box styling
+* Diffs: FIx deletion line numbers
+* Markdown: invert a few missing emoji
+* Main page: protip panel styling
+* Discussions: Color help icon
+* Compare page: Update styles
+* User page: Tweak borders, add dev program border
+* Commit: Better matching browse button
+
 #### Version 1.8.36 (9/5/2014)
 
 * User page:
