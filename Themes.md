@@ -29,7 +29,7 @@ The following sites, repositories and/or scripts will help with finding and/or c
   * Replace all <code>.codeblock</code> with <code>.highlight</code>.
   * Remove all <code>span</code>, and the lines containing <code>.selection</code>, <code>.caret</code> and <code>support_function</code> (they aren't used by GitHub) as far as I know.
   * Add an `!important` flag after each definition.
-  * Modify the first line (with the background color definition) to include `.highlight pre:not(.diff-line-pre), .highlight table` selectors
+  * Modify the first line (with the background color definition) to include `.highlight pre, .highlight table` selectors
   * See the <a href="#creating">Creating or Tweaking a Style</a> section for more details.
 
 * [SASS pygments theme base](https://github.com/MoOx/sass-pygments-theme-base)
