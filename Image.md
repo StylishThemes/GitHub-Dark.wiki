@@ -2,13 +2,13 @@
 
 ### Content Security Policy
 
-GitHub introduced a [Content Security Policy](https://github.com/blog/1477-content-security-policy) feature which is now causing issues when trying to include a custom background image.
+GitHub introduced a [Content Security Policy](https://github.com/blog/1477-content-security-policy) feature which is now causing issues when trying to include a custom background image, especially in Chrome.
 
 > Refused to load the image 'https://stylishthemes.github.io/GitHub-Dark/images/backgrounds/bg-tile1.png' because it violates the following Content Security Policy directive: "img-src 'self' data: assets-cdn.github.com identicons.github.com www.google-analytics.com collector.githubapp.com *.githubusercontent.com *.gravatar.com *.wp.com".
 
-Sometimes, that image hosted on the gh-pages loads, most most times it does not.
+Sometimes, that image hosted on the gh-pages loads, most times it does not.
 
-Images hosted at other sites are not applied. 
+Images hosted at other sites (e.g. Flickr, Photobucket) are not applied. 
 
 ### Adding a Custom Image
 
