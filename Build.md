@@ -2,8 +2,8 @@
 
 ### Getting Started
 
-* Download or fork or clone this repository locally
-* Run `npm install` within the directory (you'll need to have [node.js](http://nodejs.org/) installed)
+* Download or fork or clone this repository locally.
+* Run `npm install` within the directory (you'll need to have [node.js](http://nodejs.org/) installed).
 * Add build options:
   * Open up your editor, then copy and paste the following code into it:
 
@@ -33,18 +33,18 @@
 * The name is case insensitive & any spaces in the name will be replaced with a dash (`-`).
 
 #### color
-* Add your desired base color
-* This value can any value css color (hex, rgb, or hsl)
-* Any non-alphanumeric characters will be replaced when added to the build file name
+* Add your desired base color.
+* This value can any value css color (hex, rgb, or hsl).
+* Any non-alphanumeric characters will be replaced when added to the build file name.
 
 #### image
-* Add any image url, base64 encoding that must be wrapped within a `url()`
+* Add any image url or base64 encoded image; it must be wrapped within a `url()`.
 * Please refer to the [[Image]] wiki page for specifics on getting around the Content Security Policy.
-* Set this to `none` for no image
+* Set this to `none` for no image.
 
 #### tiled
-* When `true`, the background image is set to repeat `repeat auto left top`
-* When `false`, the background image is centered & resized `no-repeat cover center top`
+* When `true`, the background image is set to repeat `repeat auto left top`.
+* When `false`, the background image is centered & resized `no-repeat cover center top`.
 
 #### attach
 * When set to `"scroll"` the background image is set to scroll with the page.
