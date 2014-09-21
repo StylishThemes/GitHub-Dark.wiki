@@ -19,6 +19,7 @@
     }
     ```
 
+  * Make the desired modifications to these settings. See the Build Options section for more details.
   * Save that file into the GitHub-Dark root directory as `build.json`.
   * These options allow you to customize the github dark build.
 * Now run `grunt` to build your custom file.
@@ -56,3 +57,30 @@
 #### chrome
 * When `false`, the resulting css file will include the outer `@-moz-document ... { ... }` wrapper for Firefox.
 * When `true`, the resulting css file will not include the outer wrapper to make it easier to copy &amp; paste the style into the chrome Stylish editor.
+* Note: This option is ignored when building a style to be added to userstyles.org.
+
+### Grunt tasks
+* All tasks create a css file within the repository's root directory.
+
+#### Grunt (default)
+* Run `grunt` to build the custom theme using the `build.json` settings.
+* This is similar to the way that userstyles.org builds the style from your selections, except you'll need to manually copy &amp; paste the file contents into the browser's stylish editor.
+* This method simply removes the requirement of using the userstyles.org site.
+
+#### Grunt minify
+* Run `grunt minify` to build your custom theme using the `build.json` settings, then minify the css.
+* The main issues with doing this are:
+  * **Pasting this style into the Chrome editor will truncate the style, so this method is not useful**.
+  * In Firefox, you will be limited to not being able to easily find & edit the style to customize it even further, within the stylish editor.
+
+#### Grunt user
+* Run `grunt user` to create a style that can be directly copy & pasted into the http://userstyles.org/styles/37035 style.
+* Editing of the userstyles.org site styles is currently reserved for the [owners](https://github.com/orgs/StylishThemes/teams/owners) of the StylishThemes organization.
+
+#### Grunt usermin
+* Note: Un-tested method! We have yet to paste in minified code into the userstyles page, so use this that in mind.
+* Run `grunt usermin` to create a style that can be directly copy & pasted into the http://userstyles.org/styles/37035 style.
+* The minified version may not be optimal for use on userstyles as there is a "show code" toggle on the site that will show the processed code, and possibly be very difficult to read.
+
+#### Grunt watch
+* Adds a watch task to the github-dark.css file.

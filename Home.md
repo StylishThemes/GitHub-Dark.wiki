@@ -1,5 +1,14 @@
 ## Change Log
 
+#### Version 1.9.0 (9/21/2014)
+
+* Add a grunt build process. See the [Build wiki page](https://github.com/StylishThemes/GitHub-Dark/wiki/Build) for more information.
+* Updated dependencies
+* Fix organization page: Fix selected plan
+* Commit compare: Fix branch tags & backgrounds
+* Inline code: Restore background to
+* Branches: Fix state label color
+
 #### Version 1.8.41 (9/18/2014)
 
 * Developer: numbered list border
@@ -10,7 +19,7 @@
 * Dev pages: fix code styling
 * Commit page: add style to button text "x changed files"
 * Code highlighting: force dark red background on syntax highlighting errors
-* Octotree support added. See [issue #180]()
+* Octotree support added. See [issue #180](https://github.com/StylishThemes/GitHub-Dark/issues/180)
 * File view: match folder icons to base color
 * Remove build & unused files
 * Update package.json
@@ -504,7 +513,7 @@
 * Commit: fix modified icon
 * Add Emoji alignment
 * Fix dashboard notice color
-* Prose diffs: update styling. Fixes [issue #132]()
+* Prose diffs: update styling. Fixes [issue #132](https://github.com/StylishThemes/GitHub-Dark/issues/132)
 * Issues:
   * Color picker & filter tweaks
   * Tweak travis icon
@@ -656,10 +665,10 @@
 * Tweak notifaction avatars
 * Fix breadcrumb final path
 * Fix a few text color issues in option boxes
-* Remove content padding. Fixes [issue #116]()
+* Remove content padding. Fixes [issue #116](https://github.com/StylishThemes/GitHub-Dark/issues/116)
 * Fix timeline ending once more
 * Fix line number shadow when clicking "add comment"
-* Add rendered diff styling. Fixes [issue #117]()
+* Add rendered diff styling. Fixes [issue #117](https://github.com/StylishThemes/GitHub-Dark/issues/117)
 * Fix issue label hover
 * Fix thread subscription color
 * Fix merge tag, label and pulse bar color
@@ -942,7 +951,7 @@
 
 * Remove avatar background; to see background image
 * Pull request (issues) - fix clean merge arrow color.
-* Add padding instead of margin to code view. Fixes [issue #89]()
+* Add padding instead of margin to code view. Fixes [issue #89](https://github.com/StylishThemes/GitHub-Dark/issues/89)
 * Fix minibutton text color
 
 #### Version 1.7.7 (1/10/2014)
@@ -1292,7 +1301,7 @@
 * Strong text is now white
 * Timeline dots: fix border
 * Tages page: various fixes
-* Merged in styling for private repos. Thanks [ddavison]()
+* Merged in styling for private repos. Thanks [ddavison](https://github.com/ddavison)
 * Removed `pygments-github-dark.min.css` file from themes folder as it is already contained within `github-dark.css`. No need for duplicates.
 
 #### Version 1.4.4 (11/11/2013)

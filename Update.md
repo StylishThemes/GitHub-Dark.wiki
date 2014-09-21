@@ -1,6 +1,8 @@
 ## Step-by-step instructions for copying the GitHub Dark theme to userstyles.org:
 
-1. Open github-dark.css in a text editor.
+* Note: As of v1.9.0, you can just use `grunt user` to complete steps 2 through 5.
+
+1. Open github-dark.css in a text editor; Open `github-dark-userstyle.build.css` if you used `grunt user` first. 
 
 2. Remove the block of syntax highlighting code from the bottom:
 
