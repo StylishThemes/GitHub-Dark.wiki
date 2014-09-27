@@ -1,5 +1,20 @@
 ## Change Log
 
+#### Version 1.9.1 (9/27/2014)
+
+* Readme: Adding back star/fork badges.
+* Pull request:
+  * Add unknown Travis build status yellow border.
+  * Tweak inline comment boxes.
+* User page: update styling for contribution counters.
+* Discussions: Fix 'assign self' link.
+* Inline default tile background. Fixes [issues #166](https://github.com/StylishThemes/GitHub-Dark/issues/166).
+* Notifications: Fix icon and header colors.
+* Gist:
+  * Fix dropdown menus.
+  * Fix image backgrounds.
+* Diffs: Fix inline comments border.
+
 #### Version 1.9.0 (9/21/2014)
 
 * Add a grunt build process. See the [Build wiki page](https://github.com/StylishThemes/GitHub-Dark/wiki/Build) for more information.
