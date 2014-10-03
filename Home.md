@@ -1,5 +1,20 @@
 ## Change Log
 
+#### Version 1.9.2 (10/2/2014)
+
+* Fullscreen editor: Remove border.
+* Auth form: Various improvements.
+* Gist:
+  * Fix comment field border.
+  * Fix comment form preview tab.
+* Notifications: read notifications are dimmer. Fixes [issue #183](https://github.com/StylishThemes/GitHub-Dark/issues/183).
+* Organization page: various tweaks.
+* Blame:
+  * Fix line number background.
+  * Fix highlight and author text color.
+* Commit log: Fix child avatar border.
+* Discussions: fix expander colors.
+
 #### Version 1.9.1 (9/27/2014)
 
 * Readme: Adding back star/fork badges.
