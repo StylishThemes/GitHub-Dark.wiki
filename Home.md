@@ -1,5 +1,20 @@
 ## Change Log
 
+#### Version 1.9.3 (10/4/2014)
+
+* Fork: fix background fork target box.
+* Notifications: Fix PR icon color and age text.
+* Global:
+  * Make green panels more readable.
+  * Tweak green colors.
+  * Replace some yellow styles with brown. Fixes [issue #184](https://github.com/StylishThemes/GitHub-Dark/issues/184).
+  * Add missing important flag
+  * Fix alert (blue tips) text & link colors to make them more readable.
+* Code view: Make linked highlight more visible.
+* Main repo page: fix recently pushed branches notification
+* Compare: Match button text color to links
+* Fix readme & comment unstyled links
+
 #### Version 1.9.2 (10/2/2014)
 
 * Fullscreen editor: Remove border.
