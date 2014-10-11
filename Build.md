@@ -79,7 +79,7 @@
 
 #### Grunt usermin
 * Run `grunt usermin` to create a style that can be directly copy & pasted into the http://userstyles.org/styles/37035 style.
-* Note: This minified css appears to work on userstyles.org without any issues, but when the user tries to view the css there ("show code" toggle), it gets truncated (horizontally).
+* Note: This minified css appears to work on userstyles.org without any issues, but when the user tries to view the css there ("Show CSS" toggle), it gets truncated (horizontally).
 
 #### Grunt watch
 * Adds a watch task to the github-dark.css file.
