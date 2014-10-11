@@ -1,5 +1,19 @@
 ## Change Log
 
+#### Version 1.10.0 (10/11/2014)
+
+* Add Firefox Mobile styles
+  * Fixes [issue #185](https://github.com/StylishThemes/GitHub-Dark/issues/185)
+  * Add link to Firefox Mobile in readme
+* Settings: fix sidebar
+* Contributor popup: Fix user color
+* Releases: Fix tag color
+* Images:
+  * preview: Update borders
+  * preview: Add darker background. Fixes [issue #186](https://github.com/StylishThemes/GitHub-Dark/issues/186)
+  * Rendering: Tweak borders & background
+* ProTip: Darken code & linked code
+
 #### Version 1.9.3 (10/4/2014)
 
 * Fork: fix background fork target box.

@@ -78,9 +78,8 @@
 * Editing of the userstyles.org site styles is currently reserved for the [owners](https://github.com/orgs/StylishThemes/teams/owners) of the StylishThemes organization.
 
 #### Grunt usermin
-* Note: Un-tested method! We have yet to paste in minified code into the userstyles page, so use this that in mind.
 * Run `grunt usermin` to create a style that can be directly copy & pasted into the http://userstyles.org/styles/37035 style.
-* The minified version may not be optimal for use on userstyles as there is a "show code" toggle on the site that will show the processed code, and possibly be very difficult to read.
+* Note: This minified css appears to work on userstyles.org without any issues, but when the user tries to view the css there ("show code" toggle), it gets truncated (horizontally).
 
 #### Grunt watch
 * Adds a watch task to the github-dark.css file.
