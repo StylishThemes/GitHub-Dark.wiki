@@ -1,5 +1,17 @@
 ## Change Log
 
+#### Version 1.10.1 (10/16/2014)
+
+* Loading icon:
+  * Optimized svg, removed white spaces updated encoding.
+  * Improved path symmetry.
+  * See [issue #166](https://github.com/StylishThemes/GitHub-Dark/issues/166).
+* Fixed progress barf
+* Commits: Remove inline comment border
+* Base color: change `background` to `background-color` to correctly minify the css ([ref](https://github.com/jakubpawlowicz/clean-css/issues/369))
+* User page: Restore stat count color
+* Issue search: Various fixes.
+
 #### Version 1.10.0 (10/11/2014)
 
 * Add Firefox Mobile styles
