@@ -1,5 +1,14 @@
 ## Change Log
 
+#### Version 1.10.2 (10/25/2014)
+
+* Repo view: remove breadcrumb background
+* Global: Change button hovers to grey, fix mute icons
+* Issues: Fix pagination buttons
+* Pull requests: Fix repo color in title
+* Commit: Improve browse button
+* Commit log: Improve outlined buttons a lot
+
 #### Version 1.10.1 (10/16/2014)
 
 * Loading icon:
