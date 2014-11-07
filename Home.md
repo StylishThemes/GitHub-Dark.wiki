@@ -1,5 +1,18 @@
 ## Change Log
 
+#### Version 1.10.5 (11/6/2014)
+
+* Blame: darken line numbers cell.
+* Diff: Fix expander colors.
+* Editor: Add trasnparency to top. Fixes [issue #193](https://github.com/StylishThemes/GitHub-Dark/issues/193).
+* Profile: Side menu headers & selected indicator style.
+* Popup: Dark popup footer style.
+* Global: Remove side menu selected border styling.
+* Image preview: Add dark grid background to all images.
+* Markdown: Slightly brighter horizontal rule.
+* Gist: Fix file icon.
+* Add .editorconfig file.
+
 #### Version 1.10.4 (10/29/2014)
 
 * Side navigation: add back sunken-menu-contents selector for gist pages. See [issue #191](https://github.com/StylishThemes/GitHub-Dark/issues/191)
@@ -426,7 +439,7 @@
   * Darken highlighted row so it doesn't match the background of any syntax theme
   * Diff styling updated to override diff styles set by the syntax highlighting themes
   * The biggest effect is modifing Gist diffs. Fixes [issue #151](https://github.com/StylishThemes/GitHub-Dark/issues/151).
-  * Updated the [syntax highlighting demo](http://stylishthemes.github.io/GitHub-Dark/) to include samples of commit &amp; gist diffs. 
+  * Updated the [syntax highlighting demo](http://stylishthemes.github.io/GitHub-Dark/) to include samples of commit &amp; gist diffs.
 
 #### Version 1.8.22 (6/27/2014)
 
@@ -1513,7 +1526,7 @@
 * Gist pages:
   * Styled revision page code headers.
   * Gist search autocomplete styling.
-  * Gist search result page key word hilighting 
+  * Gist search result page key word hilighting
   * Gist user page labels (# files # forks # comments # stars) hover style.
 * Added a wiki page of [Github-Dark Tested Pages](https://github.com/Mottie/Github-Dark/wiki/Pages)
 
@@ -1680,7 +1693,7 @@
 * Some contributor calendar tweaks - it's still not working in Firefox =(
 * Pygments themes:
   * Moved pugments themes into a new directory
-  * Modified the pygments "native" theme, renamed it as "pygments-native-mod.css" and merged it into the main css. 
+  * Modified the pygments "native" theme, renamed it as "pygments-native-mod.css" and merged it into the main css.
 
 #### Version 1.2.49 (1/12/2013)
 
@@ -1793,7 +1806,7 @@
 * Darkened watch & fork labels.
 * Added progress bar styling.
 * Fixed diff code coloring.
-* Removed go button arrow. 
+* Removed go button arrow.
 
 #### Version 1.2.32 (5/9/2012)
 
@@ -1850,7 +1863,7 @@
 
 #### Version 1.2.23 (1/30/2012)
 
-* Made the "Comment on this issue" button green and the "Close & comment" button red... people seem to push the wrong one all the time. 
+* Made the "Comment on this issue" button green and the "Close & comment" button red... people seem to push the wrong one all the time.
 
 #### Version 1.2.22 (1/30/2012)
 
@@ -1936,7 +1949,7 @@
 
 #### Version 1.2.6 (2/25/2011)
 
-* Wiki Editor styling with icons 
+* Wiki Editor styling with icons
 
 #### Version 1.2.5 (2/21/2011)
 
