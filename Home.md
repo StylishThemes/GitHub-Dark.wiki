@@ -1,5 +1,13 @@
 ## Change Log
 
+#### Version 1.10.6 (11/8/2014)
+
+* Themes
+  * Added missing style to all theme files. Fixes [issue #195](https://github.com/StylishThemes/GitHub-Dark/issues/195).
+  * Added grunt theme build to minify css & made comments permanent.
+  * Added 15 (dark only) themes from https://github.com/idleberg/base16-pygments.
+* Repo: Modify .editorconfig to set a root & only apply to css.
+
 #### Version 1.10.5 (11/6/2014)
 
 * Blame: darken line numbers cell.
