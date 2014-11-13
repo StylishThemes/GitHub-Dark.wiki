@@ -31,6 +31,7 @@
 #### theme
 * Add an available Ace editor syntax highlighting theme.
 * A full list can be [found here](http://ace.c9.io/tool/mode_creator.html) (only the dark themes were added).
+* Set this option to `"default"` or `""` (empty string) to keep the original Ace editor theme, but with a darker background.
 * The name is case insensitive & any spaces in the name will be replaced with a dash (`-`).
 
 #### color
