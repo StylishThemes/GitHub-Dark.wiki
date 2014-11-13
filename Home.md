@@ -1,5 +1,12 @@
 ## Change Log
 
+#### Version 1.11.1 (11/13/2014)
+
+* Userstyles has increased its size limit to 200k!
+  * Language colors: removed and restored to get it under 100k
+  * Shadow: text & box shadow selectors modified then restored.
+* Diffs: #181818 background.
+
 #### Version 1.11.0 (11/12/2014)
 
 * Themes
