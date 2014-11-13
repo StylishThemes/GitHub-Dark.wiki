@@ -1,5 +1,18 @@
 ## Change Log
 
+#### Version 1.11.0 (11/12/2014)
+
+* Themes
+  * Archived pygments themes as GitHub is no longer using Pygments.
+  * Add 19 dark Ace editor themes. Thanks [ThePenultimateOne](https://github.com/ThePenultimateOne)!
+  * Set Twilight as default.
+* Build:
+  * Preserve version number & agent sheet comments when minifying.
+  * Update grunt to only build ace themes.
+* Branches: Fix branch diff meter.
+* Ace Editor: Add, but later reverted update to background & keyword style in lieu of adding Ace theme support. See [issue #196](https://github.com/StylishThemes/GitHub-Dark/issues/196).
+* Filter lists: Fix count color on selected item.
+
 #### Version 1.10.6 (11/8/2014)
 
 * Themes

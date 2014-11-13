@@ -9,7 +9,7 @@
 
     ```js
     {
-      "theme"  : "GitHub-Dark",
+      "theme"  : "idle-fingers",
       "color"  : "#008080",
       "image"  : "url(https://raw.githubusercontent.com/StylishThemes/GitHub-Dark/master/images/backgrounds/bg-tile1.png)",
       "tiled"  : true,
@@ -29,8 +29,8 @@
 ### Build Options
 
 #### theme
-* Add an available syntax highlighting theme.
-* A full list can be [found here](http://stylishthemes.github.io/GitHub-Dark/).
+* Add an available Ace editor syntax highlighting theme.
+* A full list can be [found here](http://ace.c9.io/tool/mode_creator.html) (only the dark themes were added).
 * The name is case insensitive & any spaces in the name will be replaced with a dash (`-`).
 
 #### color
