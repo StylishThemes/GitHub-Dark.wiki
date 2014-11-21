@@ -1,5 +1,56 @@
 ## Change Log
 
+#### Version 1.11.3 (11/21/2014)
+
+* Global:
+  * Fix ellipsis button.
+  * Match all inline code blocks with the theme, using a split selector group.
+* Themes:
+  * Lots of adjustments made to Twilight & Solarized Dark themes as the syntax highlighting systems changed slightly. See [issue #197](https://github.com/StylishThemes/GitHub-Dark/issues/197).
+  * Removed most pygments references from this repo as GitHub no longer uses it, except maybe some in Enterprise.
+  * We will start work on other syntax themes once things have stablized.
+* Repo view: Slightly darker summaries.
+* Code:
+  * Remove overriding background color styling.
+  * Diff: fix text coloring of new/deleted content.
+  * In issue code now has a very slight border.
+  * Fix hover highlight in code blocks.
+* Ace editor:
+  * Fix find highlight.
+  * Move some styles out of the theme file.
+* Explore: Fix showcase borders.
+* File tree: Fix up navigation hover.
+* Readme:
+  * Flat buttons.
+  * Change demo link to updated version.
+* OAuth page: lots of tweaks/fixes.
+* Gists:
+  * Fix diff background.
+  * Diff expanded code background will match (slightly darker) selected theme.
+* Markdown:
+  * Fix code in unhighlighted inline code.
+  * Tweak inline code blocks.
+* Enterprise:
+  * Fix background colors on files & diffs.
+  * Fix background colors on code blocks in markdown.
+  * Thanks [chimericdream](https://github.com/chimericdream) for contributing!
+
+#### Version 1.11.2 (11/15/2014)
+
+* Themes
+  * Add full Twilight theme syntax highlighting support
+  * Add full Solarized Dark theme syntax highlighting support
+  * Removed unused pygments selectors (pygments selectors still remain in Gists, but GitHub will remove them soon)
+  * Renamed `ace-themes` directory to `src` as source files will contain a combination of syntax highlighting types.
+  * Add an empty template containing the new syntax highlighter selectors, with comments.
+  * Please note that due to the differences in how the syntax highlighter formats the HTML, there will be differences in the new syntax highlighting styles when compared to pygments - there is no way around it!
+* Demo
+  * Moved pygments demo file into archived folder - it still works with pygments only themes and can be accessed [from here](http://stylishthemes.github.io/GitHub-Dark/archived/).
+  * Modified demo to load in the new format themes
+  * The select contains all themes with syntax highlighting for Ace editor themes
+  * Not all syntax highlighting themes are supported for code views! So far only Twilight & Solarized Dark themes are fully supported.
+* Gist: Fix code view hover highlight
+
 #### Version 1.11.1 (11/13/2014)
 
 * Userstyles has increased its size limit to 200k!
