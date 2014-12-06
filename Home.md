@@ -1,5 +1,23 @@
 ## Change Log
 
+#### Version 1.11.6 (12/5/2014)
+
+* Themes
+  * Readme updated to show fully supported themes.
+  * All partially supported themes are now fully supported.
+  * Again, the colors are not a perfect match, and surely specific language styles will still need some tweaks to look better.
+* Developer
+  * Style blue info boxes
+  * Add json syntax styling to make the colors less harsh (temporary fix until GitHub updates the syntax highlighter in that subdomain)
+* Pull requests:
+  * Tweak Travis status, merge some styles for #222
+  * Style "Add more commits..." block ([ref](https://github.com/StylishThemes/GitHub-Dark/pull/200))
+* Issues
+  * Fix assignee dropdown background
+  * Fix inline comment color
+* Gist: Fix diff line counters
+* Releases: Fix upload file box
+
 #### Version 1.11.5 (11/28/2014)
 
 * Readme: fix plaintext readme background.
