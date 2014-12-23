@@ -1,5 +1,21 @@
 ## Change Log
 
+#### Version 1.11.8 (12/22/2014)
+
+* Contrib calendar
+  * Highlighted selected dates
+  * Fix & shorten styles
+* Readme
+  * Fix grammatical error
+  * Add tag badge
+  * Update screenshot
+
+#### Version 1.11.7 (12/17/2014)
+
+* Diffs: Change tab-size to user preference.
+* Contribution calendar & heat map colors now use the base color.
+* :christmas_tree: And Happy Holidays! :christmas_tree:
+
 #### Version 1.11.6 (12/5/2014)
 
 * Themes
