@@ -1,5 +1,12 @@
 ## Change Log
 
+#### Version 1.11.9 (12/31/2014)
+
+* Theme: Fix Twilight markdown heading text color
+* Diff: Remove forced border from suppressed diff
+* Organization: Add invitation banner styling
+* Notifications: Selected notification item styling color matches base color
+
 #### Version 1.11.8 (12/22/2014)
 
 * Contrib calendar
