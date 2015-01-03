@@ -1,5 +1,14 @@
 ## Change Log
 
+#### Version 1.11.10 (1/3/2015)
+
+* Releases:
+  * Fix big expander dots and tag dates
+  * Fix tag reference links
+* Fix commit hash links in markdown
+* Discussions: Fix travis status bubble border and icon background
+* Help: Fix search box icon
+
 #### Version 1.11.9 (12/31/2014)
 
 * Theme: Fix Twilight markdown heading text color
