@@ -6,7 +6,7 @@ To install the GitHub-Dark style, you will first need the Stylish browser extens
 * [Safari](http://sobolev.us/stylish/)
 * [Firefox Mobile](https://addons.mozilla.org/en-US/firefox/addon/2108/)
 
-The style can usually be installed automatically from userstyles.org, with Safari possibly being an exception, where you install the Style by using the 'S' button and searching for `Github Dark`. Manual installation is also possible, as described elow.
+The style can usually be installed automatically from userstyles.org, with Safari possibly being an exception, where you install the Style by using the 'S' button and searching for `Github Dark`. Manual installation is also possible, as described below.
 
 ## Automatic installation from userstyles.org
 
@@ -28,7 +28,9 @@ The style can usually be installed automatically from userstyles.org, with Safar
 
 ## Manual installation
 
-Manual installation varies between browsers as described below. To build a custom style package, refer to the [[Build]] section.
+* Manual installation varies between browsers as described below.
+* To build a custom style package, refer to the [[Build]] section.
+* To manually edit the style and add cusomizations, refer to the [[Editing]] page for detailed instructions.
 
 ### Firefox
 
@@ -40,7 +42,7 @@ Manual installation varies between browsers as described below. To build a custo
   * Enter `https://userstyles.org/styles/37035/github-dark`.
 * Or, use the "Write New Style" button to open a new window:
   * Name the Style, "GitHub-Dark" or whatever you desire.
-  * Copy (<kbd>Ctrl</kbd>+<kbd>A</kbd>) the default or (Grunt or manually) modified style, then paste (<kbd>Ctrl</kbd>+<kbd>V</kbd>) it into the space below the Style Name.
+  * Copy (<kbd>Ctrl</kbd>+<kbd>A</kbd> then <kbd>Ctrl</kbd>+<kbd>C</kbd>) the default or (Grunt or manually) modified style, then paste (<kbd>Ctrl</kbd>+<kbd>V</kbd>) it into the space below the Style Name.
   * Check for Errors, Preview or Save.
   * Finally, open your favorite GitHub page and enjoy happy retinas!
 
@@ -48,20 +50,20 @@ Manual installation varies between browsers as described below. To build a custo
 
 * Further style editing:
   * If you used Grunt, and set the `"webkit"` option to `true`, no further editing is needed.
-  * Because webkit does not use `@-moz-document`, you will need to remove the entire first line of css
+  * Because webkit does not use `@-moz-document`, if not already done in the editing step, you will need to remove the entire first line of css
 
       ```css
       @-moz-document regexp("^https?://((gist|guides|help|status|developer)\.)?github\.com((?!generated_pages\/preview).)*$"), domain("render.githubusercontent.com") {
       ```
 
-  * This will leave the comment at the top `/*! Github Dark Theme...`
-  * Then remove the closing bracket `}` from the end of the file.
+  * This will leave the comment at the top `/*! Github Dark Theme...` of the style.
+  * Now remove the closing bracket `}` from the end of the file.
 * In the browser, open the User Styles option page.
   * Click on the Stylish icon, then choose "Manage installed styles".
-  * Open the browser options, find the Extensions page ("More Tools" &gt; "Extensions" in Chrome) and choose Stylish options.
+  * Or, open the browser options, find the Extensions page ("More Tools" &gt; "Extensions" in Chrome) and choose Stylish options.
 * Click on the "Write new style" button:
   * Name the Style, "GitHub-Dark" or whatever you desire.
-  * Copy (<kbd>Ctrl</kbd>+<kbd>A</kbd>) the default or (Grunt or manually) modified style, then paste (<kbd>Ctrl</kbd>+<kbd>V</kbd>) it into the space next to the Style Name.
+  * Copy (<kbd>Ctrl</kbd>+<kbd>A</kbd> then <kbd>Ctrl</kbd>+<kbd>C</kbd>) the default or (Grunt or manually) modified style, then paste (<kbd>Ctrl</kbd>+<kbd>V</kbd>) it into the space next to the Style Name.
   * Now you'll need to update the "Applies to" section:
     * Select "URLs matching the regexp", then enter the following into the input next to it.
 
