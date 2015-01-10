@@ -1,5 +1,13 @@
 ## Change Log
 
+#### Version 1.11.11 (1/10/2015)
+
+* Pull request:
+  * Fix range editor background
+  * Fix build status details box
+* Merge dark borders to `#383838`, tweak build status
+* Add documentation on how to [manually install this style](https://github.com/StylishThemes/GitHub-Dark/wiki/Install). Fixes [issue #204](https://github.com/StylishThemes/GitHub-Dark/issues/204).
+
 #### Version 1.11.10 (1/3/2015)
 
 * Releases:
