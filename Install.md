@@ -1,3 +1,5 @@
+Sections: <a href="#installing-a-style">Stylish</a> | Installation: <a href="#automatic-installation-from-userstylesorg">Automatic</a> / <a href="#manual-installation">Manual</a> ( Set up Style: <a href="#grunt">Using Grunt</a> / <a href="#manual-editing">Manual Editing</a> | Installing in: <a href="#installing-in-firefox">Firefox</a> / <a href="#installing-in-a-webkit-browser">Webkit</a> )
+
 # Installing A Style
 
 To install the GitHub-Dark style, you will first need the Stylish browser extension/addon. It is available for:
