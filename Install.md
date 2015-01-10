@@ -7,6 +7,7 @@ To install the GitHub-Dark style, you will first need the Stylish browser extens
 * [Firefox](https://addons.mozilla.org/en-US/firefox/addon/2108/)
 * [Chrome](https://chrome.google.com/extensions/detail/fjnbnpbmkenffdnngjfgmeleoegfcffe)
 * [Opera](https://addons.opera.com/en/extensions/details/stylish/)
+* [Safari](http://sobolev.us/stylish/)
 * [Firefox Mobile](https://addons.mozilla.org/en-US/firefox/addon/2108/)
 
 The style can then be applied automatically from userstyles.org, or manually.
@@ -74,7 +75,7 @@ A little bit more detail is provided on the [[Update]] wiki page, see steps 2 th
 ### Installing in a Webkit browser
 
 * Further style editing:
-  * If you used Grunt, and set the `"chrome"` option to `true`, no further editing is needed.
+  * If you used Grunt, and set the `"webkit"` option to `true`, no further editing is needed.
   * Because webkit does not use `@-moz-document`, you will need to remove the entire first line of css
 
       ```css

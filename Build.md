@@ -15,7 +15,7 @@
       "tiled"  : true,
       "attach" : "scroll",
       "tab"    : 4,
-      "chrome" : false
+      "webkit" : false
     }
     ```
 
@@ -55,9 +55,9 @@
 #### tab
 * This value sets the code size tabs.
 
-#### chrome
+#### webkit (previously chrome)
 * When `false`, the resulting css file will include the outer `@-moz-document ... { ... }` wrapper for Firefox.
-* When `true`, the resulting css file will not include the outer wrapper to make it easier to copy &amp; paste the style into the chrome Stylish editor.
+* When `true`, the resulting css file will not include the outer wrapper to make it easier to copy &amp; paste the style into the webkit Stylish editor.
 * Note: This option is ignored when building a style to be added to userstyles.org.
 
 ### Grunt tasks
@@ -71,7 +71,7 @@
 #### Grunt minify
 * Run `grunt minify` to build your custom theme using the `build.json` settings, then minify the css.
 * The main issues with doing this are:
-  * **Pasting this style into the Chrome editor will truncate the style, so this method is not useful**.
+  * **Pasting this style into the Chrome editor (maybe all webkit editors) will truncate the style, so this method is not useful**.
   * In Firefox, you will be limited to not being able to easily find & edit the style to customize it even further, within the stylish editor.
 
 #### Grunt user
