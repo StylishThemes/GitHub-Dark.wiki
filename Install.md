@@ -10,7 +10,7 @@ To install the GitHub-Dark style, you will first need the Stylish browser extens
 * [Safari](http://sobolev.us/stylish/)
 * [Firefox Mobile](https://addons.mozilla.org/en-US/firefox/addon/2108/)
 
-The style can then be applied automatically from userstyles.org, or manually.
+The style can usually be installed automatically from userstyles.org, with Safari possibly being an exception, where you install the Style by using the 'S' button and searching for `Github Dark`. Manual installation is also possible, as described elow.
 
 ## Automatic installation from userstyles.org
 
@@ -32,33 +32,9 @@ The style can then be applied automatically from userstyles.org, or manually.
 
 ## Manual installation
 
-### Set up the Style
+Manual installation varies between browsers as described below. To build a custom style package, refer to the [[Build]] section.
 
-Before manually installing, you'll need to set up the style:
-
-#### Grunt
-
-Check out the [[Build]] wiki page for more details on how to use Grunt to build a style using your custom selections.
-
-#### Manual Editing
-
-Open the [GitHub-Dark.css](https://github.com/StylishThemes/GitHub-Dark/blob/master/github-dark.css) &amp; your desired minified syntax highlighting theme (found in the [themes folder](https://github.com/StylishThemes/GitHub-Dark/tree/master/themes)) files in your favorite editor, then:
-  * Start a search in your editor for `]]*/` (it's the end of the userstyles placeholder).
-  * When you find `/*[[bg-choice]]*/`, replace that entire line with
-
-      ```css
-      background-image: url() !important;
-      ```
-
-  then insert the URL of your selected background image (please see [[Image]] wiki page for more details).
-  * The `/*[[bg-options]]*/` and `/*[[bg-options2]]*/` can be replaced with the `background-size`, `background-repeat`, `background-position` and `background-attachment` settings, as desired.
-  * When encountering `/*[[base-color]]*/ #4183C4`, replace that entire selection with the desired base color which is essentially applied to all links and selected panels.
-  * Then the `/*[[tab-size]]*/ 4` placeholder can get replaced if you want to change the `pre` code tab size.
-  * Lastly, the `/*[[syntax-theme]]*/` will require you to remove everything from that placeholder to just before the closing bracket `}` at the end of the file, then replace it with the style from your selected syntax highlighting theme.
-
-A little bit more detail is provided on the [[Update]] wiki page, see steps 2 through 5. The rest of the steps are instructions for the other admins on how to update the style at userstyles.org.
-
-### Installing in Firefox
+### Firefox
 
 * In the browser, open the User Styles option page:
   * Either click on the Stylish icon.
@@ -72,7 +48,7 @@ A little bit more detail is provided on the [[Update]] wiki page, see steps 2 th
   * Check for Errors, Preview or Save.
   * Finally, open your favorite GitHub page and enjoy happy retinas!
 
-### Installing in a Webkit browser
+### Chrome and modern Opera
 
 * Further style editing:
   * If you used Grunt, and set the `"webkit"` option to `true`, no further editing is needed.
@@ -106,3 +82,21 @@ A little bit more detail is provided on the [[Update]] wiki page, see steps 2 th
 
     * If you are using an Enterprise version, then click "Add" again and enter the url of your site.
   * Finally, open your favorite GitHub page and enjoy happy retinas!
+
+## Manual Editing
+
+Open the [GitHub-Dark.css](https://github.com/StylishThemes/GitHub-Dark/blob/master/github-dark.css) &amp; your desired minified syntax highlighting theme (found in the [themes folder](https://github.com/StylishThemes/GitHub-Dark/tree/master/themes)) files in your favorite editor, then:
+  * Start a search in your editor for `]]*/` (it's the end of the userstyles placeholder).
+  * When you find `/*[[bg-choice]]*/`, replace that entire line with
+
+      ```css
+      background-image: url() !important;
+      ```
+
+  then insert the URL of your selected background image (please see [[Image]] wiki page for more details).
+  * The `/*[[bg-options]]*/` and `/*[[bg-options2]]*/` can be replaced with the `background-size`, `background-repeat`, `background-position` and `background-attachment` settings, as desired.
+  * When encountering `/*[[base-color]]*/ #4183C4`, replace that entire selection with the desired base color which is essentially applied to all links and selected panels.
+  * Then the `/*[[tab-size]]*/ 4` placeholder can get replaced if you want to change the `pre` code tab size.
+  * Lastly, the `/*[[syntax-theme]]*/` will require you to remove everything from that placeholder to just before the closing bracket `}` at the end of the file, then replace it with the style from your selected syntax highlighting theme.
+
+A little bit more detail is provided on the [[Update]] wiki page, see steps 2 through 5. The rest of the steps are instructions for the other admins on how to update the style at userstyles.org.
