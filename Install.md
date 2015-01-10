@@ -15,15 +15,15 @@ The style can then be applied automatically from userstyles.org, or manually.
 
 * Go to https://userstyles.org/styles/37035/ to find the GitHub-Dark style.
 * To the right of the screenshot, make your desired selections:
-  * Select a syntax highlighting theme. You can [preview the style using this demo](http://stylishthemes.github.io/GitHub-Dark/)
+  * Select a syntax highlighting theme. You can [preview the style using this demo](http://stylishthemes.github.io/GitHub-Dark/).
   * Pick a base color scheme. Essentially all the links and highlighted panels on GitHub will use this selected color.
   * Choose to include a background image
     * Use the default (this adds a base64 encoded image).
     * Provide a link to your own. Please see the [[Image]] wiki page for more details on how to do this to get around the Content Security Policy.
     * Or, upload an image (this converts the image into a base64 encoded code).
-  * Choose how to apply the background image
-    * Tiled, or to fit the window (uses `background: cover`)
-    * Attachment: fix or scrolled
+  * Choose how to apply the background image:
+    * Tiled, or to fit the window (uses `background: cover`).
+    * Attachment: fix or scrolled.
   * Pick a code tab size to be applied to all pre code blocks (only seen if tabs are used).
 * Click the "Install with Stylish" button.
 
@@ -39,7 +39,7 @@ Check out the [[Build]] wiki page for more details on how to use Grunt to build 
 
 #### Manual Editing
 
-Open the [GitHub-Dark.css](https://github.com/StylishThemes/GitHub-Dark/blob/master/github-dark.css) & desired syntax highlighting theme (in the [themes folder](https://github.com/StylishThemes/GitHub-Dark/tree/master/themes)) files on your favorite editor, then:
+Open the [GitHub-Dark.css](https://github.com/StylishThemes/GitHub-Dark/blob/master/github-dark.css) &amp; your desired minified syntax highlighting theme (found in the [themes folder](https://github.com/StylishThemes/GitHub-Dark/tree/master/themes)) files in your favorite editor, then:
   * Start a search in your editor for `]]*/` (it's the end of the userstyles placeholder).
   * When you find `/*[[bg-choice]]*/`, replace that entire line with `background-image: url() !important;` and include the URL of the selected background image (please see [[Image]] wiki page for more details).
   * The `/*[[bg-options]]*/` and `/*[[bg-options2]]*/` can be replaced with the `background-size`, `background-repeat`, `background-position` and `background-attachment` settings, as desired.
@@ -56,7 +56,7 @@ A little bit more detail is provided on the [[Update]] wiki page, see steps 2 th
   * Or, open the Firefox menu, click on Add-ons, then choose the "User Styles" tab.
 * The "Install From URLs..." button can be used:
   * It installs the style directly from userstyles.org (using default settings).
-  * Enter "https://userstyles.org/styles/37035/github-dark".
+  * Enter `https://userstyles.org/styles/37035/github-dark`.
 * Or, use the "Write New Style" button to open a new window:
   * Name the Style, "GitHub-Dark" or whatever you desire.
   * Copy (<kbd>Ctrl</kbd>+<kbd>A</kbd>) the default or (Grunt or manually) modified style, then paste (<kbd>Ctrl</kbd>+<kbd>V</kbd>) it into the space below the Style Name.
