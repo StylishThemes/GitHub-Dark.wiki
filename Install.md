@@ -41,7 +41,13 @@ Check out the [[Build]] wiki page for more details on how to use Grunt to build 
 
 Open the [GitHub-Dark.css](https://github.com/StylishThemes/GitHub-Dark/blob/master/github-dark.css) &amp; your desired minified syntax highlighting theme (found in the [themes folder](https://github.com/StylishThemes/GitHub-Dark/tree/master/themes)) files in your favorite editor, then:
   * Start a search in your editor for `]]*/` (it's the end of the userstyles placeholder).
-  * When you find `/*[[bg-choice]]*/`, replace that entire line with `background-image: url() !important;` and include the URL of the selected background image (please see [[Image]] wiki page for more details).
+  * When you find `/*[[bg-choice]]*/`, replace that entire line with
+
+      ```css
+      background-image: url() !important;
+      ```
+
+  then insert the URL of your selected background image (please see [[Image]] wiki page for more details).
   * The `/*[[bg-options]]*/` and `/*[[bg-options2]]*/` can be replaced with the `background-size`, `background-repeat`, `background-position` and `background-attachment` settings, as desired.
   * When encountering `/*[[base-color]]*/ #4183C4`, replace that entire selection with the desired base color which is essentially applied to all links and selected panels.
   * Then the `/*[[tab-size]]*/ 4` placeholder can get replaced if you want to change the `pre` code tab size.
