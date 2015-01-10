@@ -1,5 +1,3 @@
-# Installing
-
 To install the GitHub-Dark style, you will first need the Stylish browser extension/addon. It is available for:
 
 * [Firefox](https://addons.mozilla.org/en-US/firefox/addon/2108/)
