@@ -1,5 +1,15 @@
 ## Change Log
 
+#### Version 1.11.12 (1/13/2015)
+
+* Readme:
+  * Add link to Safari Stylish extension.
+  * Remove note about unavailable themes.
+* Wiki editor: Fix a few white highlights.
+* Fullscreen editor: Remove box shadows and fix icons.
+* Add [ZenHub](https://www.zenhub.io/) styling.
+* Fix background colors for GitHub enterprise. Fixes [issue #205](https://github.com/StylishThemes/GitHub-Dark/issues/205); thanks [chimericdream](https://github.com/chimericdream)!
+
 #### Version 1.11.11 (1/10/2015)
 
 * Pull request:
