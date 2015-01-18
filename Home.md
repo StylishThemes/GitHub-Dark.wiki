@@ -1,5 +1,14 @@
 ## Change Log
 
+#### Version 1.11.13 (1/18/2015)
+
+* Repo list: Participation graph changed from canvas to svg.
+* Pull requests: Remove background on branch message
+* Global: Search fixes & tweak text colors
+* ZebHub
+  * Update vote & upload target styling
+  * Style dragged issue placeholder.
+
 #### Version 1.11.12 (1/13/2015)
 
 * Readme:
