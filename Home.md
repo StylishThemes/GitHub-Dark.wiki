@@ -1,5 +1,21 @@
 ## Change Log
 
+#### Version 1.11.14 (1/23/2015)
+
+* Global: Unify branch tags.
+* ZenHub: vote button style applied to proper element.
+* Settings: Tweak 2-factor-auth page.
+* Wiki: Remove semi-transparent background.
+* Homepage (logged out) megaicon styling.
+* Rendering: remove marker background from geojson maps.
+* Markdown: Don't add padding to 'big' code blocks.
+* Keyboard shortcuts popup (press ?): darken box shadow.
+* Labels:
+  * Optimize selector. Fixes [issue #208](https://github.com/StylishThemes/GitHub-Dark/issues/208).
+  * Back slashes not needed in selector.
+* Issues: style unread issues indicator.
+* User page: Fix a border color.
+
 #### Version 1.11.13 (1/18/2015)
 
 * Repo list: Participation graph changed from canvas to svg.
