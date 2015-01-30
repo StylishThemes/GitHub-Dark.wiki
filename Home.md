@@ -1,5 +1,17 @@
 ## Change Log
 
+#### Version 1.11.15 (1/30/2015)
+
+* Markdown
+  * Remove extra line on inline code boxes.
+  * Experiment with inline code block.
+  * Remove vertical padding on inline code.
+* Search: Fix code search result highlight.
+* Organizations:
+  * Fix emphasized text.
+  * Fix "x" links.
+* Readme: Rename to ".md".
+
 #### Version 1.11.14 (1/23/2015)
 
 * Global: Unify branch tags.
