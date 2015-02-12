@@ -1,5 +1,20 @@
 ## Change Log
 
+#### Version 1.11.17 (2/12/2015)
+
+* Add custom code fonts. Fixes [issue #210](https://github.com/StylishThemes/GitHub-Dark/issues/210).
+* Markdown:
+  * Fix padding on `tt` elements.
+  * Fix nested code tags in `a` tags. Fixes [issue #209](https://github.com/StylishThemes/GitHub-Dark/issues/209).
+  * Fix underline on hover on things nested inside links.
+* Discussions:
+  * Fix yellow travis status triangle.
+  * Better background for speech triangle.
+  * Better background for own speech triangle.
+* Issues:
+  * Update travis checkmark success & failure.
+  * Update travis icon for error.
+
 #### Version 1.11.16 (2/8/2015)
 
 * Gist: fix row highlight background.
