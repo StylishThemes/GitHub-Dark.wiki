@@ -1,5 +1,29 @@
 ## Change Log
 
+#### Version 1.11.18 (2/17/2015)
+
+* Discussions
+  * Slightly brighter toggle buttons.
+  * Honor tab size preference in inline diffs.
+  * Slightly darken commit messages.
+  * Include conversation tab in fixes.
+  * Update label styling.
+* Frontpage
+  * Update protip.
+  * Fix 'show more repos' link.
+* Tree browser hover icon styling.
+* Branch comparison: various fixes.
+* Issues: Fix label styling. Fixes [issue #208](https://github.com/StylishThemes/GitHub-Dark/issues/208).
+* Branches: Fix pending travis icon.
+* Global: Tweak border colors, merge some selector groups.
+* Wiki: Add background for custom sidebar.
+* Repo: Fix branch selector color.
+* Diff:
+  * Fix file header
+  * Fix disabled buttons in file header.
+* File: More fixes for new headers.
+* Gist: Fix header.
+
 #### Version 1.11.17 (2/12/2015)
 
 * Add custom code fonts. Fixes [issue #210](https://github.com/StylishThemes/GitHub-Dark/issues/210).
