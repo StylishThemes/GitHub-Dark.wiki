@@ -1,5 +1,17 @@
 ## Change Log
 
+#### Version 1.11.19 (2/22/2015)
+
+* Blame: heat map update
+* Help
+  * Lots of tweaks & fixes
+  * Fix start page title
+* Removed unnecessary margin/paddings
+* Releases: Fix some borders
+* Diff
+  * Fix cutoff message
+  * Fix warning flash
+
 #### Version 1.11.18 (2/17/2015)
 
 * Discussions
