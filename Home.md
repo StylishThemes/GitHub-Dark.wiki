@@ -1,5 +1,14 @@
 ## Change Log
 
+#### Version 1.11.20 (3/5/2015)
+
+* Global: style raw urls - see [issue #214](https://github.com/StylishThemes/GitHub-Dark/issues/214).
+* File:
+  * Add csv/tsv table formatting.
+  * Fix csv header color.
+* Help: Fix search bottom border.
+* Repo: Use filters on language colors - see [issue #68](https://github.com/StylishThemes/GitHub-Dark/issues/68).
+
 #### Version 1.11.19 (2/22/2015)
 
 * Blame: heat map update
