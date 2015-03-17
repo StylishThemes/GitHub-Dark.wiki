@@ -1,5 +1,15 @@
 ## Change Log
 
+#### Version 1.11.21 (3/17/2015) :four_leaf_clover:
+
+* Labels: Tweak text colors, fix labels on pull request overview.
+* Add Monaco to font stack.
+* Global:
+  * Move Monaco before Consolas.
+  * Fix breadcrumb color.
+* Branches: Fix border on multiple recently touched branches.
+* Twilight: Remove bold from JS regexes.
+
 #### Version 1.11.20 (3/5/2015)
 
 * Global: style raw urls - see [issue #214](https://github.com/StylishThemes/GitHub-Dark/issues/214).
