@@ -1,5 +1,21 @@
 ## Change Log
 
+#### Version 1.11.24 (3/21/2015)
+
+* Commits:
+  * Remove box shadow from avatar childs.
+  * Fix 'Browse Files' button.
+* Issues:
+  * Fix comment header mail icon & color.
+  * Fix assign self sidebar link.
+  * Fix comment icons in issue list.
+  * Remove box shadow from inline labels.
+* Global:
+  * Fix outline buttons.
+  * Remove remaining cases of `.button`.
+* Gist: Fix buttons by re-adding `.button` [#220](https://github.com/StylishThemes/GitHub-Dark/issues/220).
+* Pull request: Add padding to bottom info box.
+
 #### Version 1.11.23 (3/20/2015)
 
 * Global:
