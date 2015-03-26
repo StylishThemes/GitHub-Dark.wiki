@@ -1,5 +1,22 @@
 ## Change Log
 
+#### Version 1.12.0 (3/26/2015)
+
+* Global
+  * Fix disabled buttons.
+  * Update header dropdown arrow hover.
+  * Remove a lot of gradients! See [issue #221]().
+  * More gradient work & related things.
+  * Graph fixes.
+  * Border color fixes.
+  * Style tweaks out-the-whazoo!
+* Issues:
+  * Table header and hover highlight more closely match GH's colors.
+  * Fix pagination.
+  * Fix new comment header.
+* Milestones: Date selector tweaks.
+* Front page: Tweak 'More' link.
+
 #### Version 1.11.24 (3/21/2015)
 
 * Commits:
