@@ -1,5 +1,15 @@
 ## Change Log
 
+#### Version 1.12.1 (4/3/2015)
+
+* Image preview: remove double border.
+* File history: fix breadcrumb color.
+* Global: Remove box shadow from keyboard shortcuts.
+* File finder: Remove input styles.
+* Gist: Fix delete gist button.
+* Discussions: Fix speech bubble arrow colors.
+* Darkened the 'private' label in the repo list ([pull #222](https://github.com/StylishThemes/GitHub-Dark/pull/222)); thanks [EvanDarwin](https://github.com/EvanDarwin)!
+
 #### Version 1.12.0 (3/26/2015)
 
 * Global
