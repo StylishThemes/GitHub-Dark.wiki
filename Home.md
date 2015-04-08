@@ -1,5 +1,16 @@
 ## Change Log
 
+#### Version 1.12.2 (4/8/2015)
+
+* Fix inline code in frontpage feed. Fixes [issue #223](https://github.com/StylishThemes/GitHub-Dark/issues/223).
+* Gist: Fix comment actions.
+* Options: Fix inactive ssh keys color.
+* Issues:
+  * Colored unread issue indicator.
+  * Tweak label text colors.
+* Global: Slightly brighter hover highlights.
+* Add missing selector on Repositories page. Thanks [iJunkie22](https://github.com/iJunkie22) ([pull request #224](https://github.com/StylishThemes/GitHub-Dark/pull/224))!
+
 #### Version 1.12.1 (4/3/2015)
 
 * Image preview: remove double border.
@@ -15,7 +26,7 @@
 * Global
   * Fix disabled buttons.
   * Update header dropdown arrow hover.
-  * Remove a lot of gradients! See [issue #221]().
+  * Remove a lot of gradients! See [issue #221](https://github.com/StylishThemes/GitHub-Dark/issues/221).
   * More gradient work & related things.
   * Graph fixes.
   * Border color fixes.
