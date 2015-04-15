@@ -1,5 +1,13 @@
 ## Change Log
 
+#### Version 1.12.3 (4/15/2015)
+
+* Organizations:
+  * Fix admin member label.
+  * Fix org title.
+* Network graph: minor fixes to keyboard shortcuts.
+* Gists: Fix some gist buttons that didn't receive styles. Fixes [issue #225](https://github.com/StylishThemes/GitHub-Dark/issues/225).
+
 #### Version 1.12.2 (4/8/2015)
 
 * Fix inline code in frontpage feed. Fixes [issue #223](https://github.com/StylishThemes/GitHub-Dark/issues/223).
