@@ -1,5 +1,12 @@
 ## Change Log
 
+#### Version 1.12.4 (4/18/2015)
+
+* Global:
+  * Unify rule color.
+  * Add background attachment fixed. Fixes [issue #226](https://github.com/StylishThemes/GitHub-Dark/issues/226).
+* Labels: fix editor background style & add box shadow.
+
 #### Version 1.12.3 (4/15/2015)
 
 * Organizations:
