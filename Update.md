@@ -2,7 +2,7 @@
 
 * Note: As of v1.9.0, you can just use `grunt user` to complete steps 2 through 5.
 
-1. Open github-dark.css in a text editor; Open `github-dark-userstyle.build.css` if you used `grunt user` first. 
+1. Open github-dark.css in a text editor; Open `github-dark-userstyle.build.css` if you used `grunt user` first.
 
 2. Remove the block of syntax highlighting code from the bottom:
 
@@ -53,7 +53,7 @@
 
 3. Remove the default background image:
 
-  a. [Select the entire background-image url](http://stylishthemes.github.io/GitHub-Dark/images/wiki/background-image-select.png) (including the outer `url()`).
+  a. [Select the entire background-image url](http://stylishthemes.github.io/GitHub-Dark/images/wiki/background-image-select.png) (including the outer `url()`); also remove the "fixed" setting for the background attachment.
 
    ```css
    body {
@@ -61,8 +61,8 @@
      background-image: /*[[bg-choice]]*/ url(https://stylishthemes.github.io/GitHub-Dark/images/backgrounds/bg-tile1.png) !important;
      background-clip: border-box !important;
      background-origin: padding-box !important;
+     background-attachment: /*[[bg-attachment]]*/ fixed !important;
      /*[[bg-options]]*/
-     /*[[bg-options2]]*/
    }
    ```
 
@@ -74,8 +74,8 @@
      background-image: /*[[bg-choice]]*/ !important;
      background-clip: border-box !important;
      background-origin: padding-box !important;
+     background-attachment: /*[[bg-attachment]]*/ !important;
      /*[[bg-options]]*/
-     /*[[bg-options2]]*/
    }
    ```
 
