@@ -1,5 +1,11 @@
 ## Change Log
 
+#### Version 1.12.5 (4/23/2015)
+
+* Markdown: Fix new `<a>` tags in content.
+* Fix some more gist buttons and 2-factor-auth page.
+* Code: Fix default text colors in some cases. Fixes [issue #228](https://github.com/StylishThemes/GitHub-Dark/issues/228).
+
 #### Version 1.12.4 (4/18/2015)
 
 * Global:
