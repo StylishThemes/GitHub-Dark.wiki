@@ -1,5 +1,10 @@
 ## Change Log
 
+#### Version 1.12.6 (4/26/2015)
+
+* Discussion: Fix merge PR form.
+* Themes: Add `!important` to chaos theme. Fixes [issue #](https://github.com/StylishThemes/GitHub-Dark/issues/229).
+
 #### Version 1.12.5 (4/23/2015)
 
 * Markdown: Fix new `<a>` tags in content.
