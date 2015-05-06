@@ -1,5 +1,15 @@
 ## Change Log
 
+#### Version 1.12.7 (5/5/2015)
+
+* Various tweaks to code blocks in markdown.
+* More tweaks to code block backgrounds.
+* Sticky sidebar
+  * Add `position: sticky` (only works in Firefox at the moment).
+  * Add z-index.
+  * Applied to repo, blog & gists.
+* Organizations: fix team member ellipsis.
+
 #### Version 1.12.6 (4/26/2015)
 
 * Discussion: Fix merge PR form.
