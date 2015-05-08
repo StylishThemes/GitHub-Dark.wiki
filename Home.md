@@ -1,5 +1,15 @@
 ## Change Log
 
+#### Version 1.12.8 (5/8/2015)
+
+* ZenHub: give card content some contrast.
+* Discussions
+  * Fix inline comment form.
+  * Update hack for the timeline line.
+* Renderers: add styling to jupyter pages. See [issue #230](https://github.com/StylishThemes/GitHub-Dark/issues/230).
+* Fix typo in class name for yellow flash message. Thanks [roblabla](https://github.com/roblabla)!
+* Gist: add search results styling. Fixes [issue #231]((https://github.com/StylishThemes/GitHub-Dark/issues/231).
+
 #### Version 1.12.7 (5/5/2015)
 
 * Various tweaks to code blocks in markdown.
