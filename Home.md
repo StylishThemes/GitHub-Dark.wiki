@@ -1,5 +1,24 @@
 ## Change Log
 
+#### Version 1.13.0 (5/15/2015)
+
+* Add Jupyter notebook support
+  * Style fixes
+  * Use same shade colors for I/O labels
+  * Fix inline code blocks
+  * Fix background color of graphs (using a filter invert style, so the original colors will not be seen).
+  * Add syntax highlighting (pygments) - see ["Available Syntax Highlight Themes"](https://github.com/StylishThemes/GitHub-Dark#available-syntax-highlighting-themes) to see which themes are supported.
+* File View: Fix delete button hover.
+* Global:
+  * Update filter rules.
+  * Fix "Search GitHub" focus box shadow.
+  * Various tweaks.
+* Organizations: Fix team names.
+* Gist: Fix comment box action hover.
+* ZenHub: Add burndown page styling.
+* Status page: use high-res spinner.
+* Markdown: Fix links in code tags.
+
 #### Version 1.12.8 (5/8/2015)
 
 * ZenHub: give card content some contrast.
