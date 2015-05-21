@@ -1,5 +1,17 @@
 ## Change Log
 
+#### Version 1.13.1 (5/21/2015)
+
+* Themes:
+  * Fix css error.
+  * Update min files.
+* Options:
+  * Remove gradient from dashboard notice.
+  * Tweak a few text colors.
+  * Fix payment tab.
+  * Tweak coupon form.
+* Global: Fix clone input test color.
+
 #### Version 1.13.0 (5/15/2015)
 
 * Add Jupyter notebook support
