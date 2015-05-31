@@ -1,5 +1,10 @@
 ## Change Log
 
+#### Version 1.13.2 (5/31/2015)
+
+* Fix pull request icon color.
+* Issues: fix a white border.
+
 #### Version 1.13.1 (5/21/2015)
 
 * Themes:
