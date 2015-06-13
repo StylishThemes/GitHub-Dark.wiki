@@ -1,5 +1,13 @@
 ## Change Log
 
+#### Version 1.13.3 (6/13/2015)
+
+* Repo View: Fix branch action icons.
+* Sidebar: Hide icons when loader is shown.
+* Global:
+  * Dropdown menu tweaks.
+  * Make dropdown shadow a bit more apparent.
+
 #### Version 1.13.2 (5/31/2015)
 
 * Fix pull request icon color.
