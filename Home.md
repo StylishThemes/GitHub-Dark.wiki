@@ -1,5 +1,10 @@
 ## Change Log
 
+#### Version 1.13.4 (6/20/2015)
+
+* Code: add custom hover color over diff lines.
+* ZenHub: style updates.
+
 #### Version 1.13.3 (6/13/2015)
 
 * Repo View: Fix branch action icons.
