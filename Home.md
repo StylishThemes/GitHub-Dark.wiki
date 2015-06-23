@@ -1,5 +1,14 @@
 ## Change Log
 
+#### Version 1.13.5 (6/22/2015)
+
+* ZenHub
+  * Add missing `!important` flag.
+  * Burndown style updates.
+  * Fix burndown chart styling.
+* Milestones: expand link style.
+* Top menu (create new & profile) hover styling.
+
 #### Version 1.13.4 (6/20/2015)
 
 * Code: add custom hover color over diff lines.
