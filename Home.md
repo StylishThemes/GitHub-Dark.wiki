@@ -1,5 +1,14 @@
 ## Change Log
 
+#### Version 1.14.1 (7/12/2015)
+
+* Issues: Fix sidebar tooltip z-index.
+* Diff:
+ * Fix another line number issue.
+ * Fix line number color.
+* Gist: Fix line number background on revisions.
+* ZenHub: Vote button highlighting.
+
 #### Version 1.14.0 (7/3/2015)
 
 * Readme: add links to Octotree & ZenHub.
