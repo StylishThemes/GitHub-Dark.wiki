@@ -1,5 +1,12 @@
 ## Change Log
 
+#### Version 1.14.2 (7/14/2015)
+
+* Change default tab size to `2` (this does not effect the userstyle).
+* Diff: Fix table change backgrounds. Fixes [issue #236](https://github.com/StylishThemes/GitHub-Dark/issues/236).
+* User page: Fix 'Block User' link.
+* Added new theme "Industrial Mono Clear" by [beefmaster](https://github.com/beefmaster).
+
 #### Version 1.14.1 (7/12/2015)
 
 * Issues: Fix sidebar tooltip z-index.
