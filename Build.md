@@ -11,6 +11,7 @@
     {
       "theme"  : "idle-fingers",
       "color"  : "#008080",
+      "font"   : "Menlo",
       "image"  : "url(https://raw.githubusercontent.com/StylishThemes/GitHub-Dark/master/images/backgrounds/bg-tile1.png)",
       "tiled"  : true,
       "attach" : "scroll",
@@ -38,6 +39,15 @@
 * Add your desired base color.
 * This value can any value css color (hex, rgb, or hsl).
 * Any non-alphanumeric characters will be replaced when added to the build file name.
+
+#### font
+* Add your desired monospaced font for code, spaces are allowed.
+* This font name is added to the beginning of a font stack, so if the font is not installed on your system it will attempt to use the next font in the stack.
+* The font stack definition is as follows:
+
+    ```css
+    font-family: "/*[[font-choice]]*/", Monaco, Consolas, "Liberation Mono", Menlo, Courier, monospace !important;
+    ```
 
 #### image
 * Add any image url or base64 encoded image; it must be wrapped within a `url()`.
