@@ -1,5 +1,12 @@
 ## Change Log
 
+#### Version 1.14.4 (7/20/2015)
+
+* Themes: Fix an issue with backgrounds in notebook renders.
+* Pull requests:
+ * Fix merge form on Windows.
+ * Fix border on pull request checks.
+
 #### Version 1.14.3 (7/15/2015)
 
 * Global search: word result highlight for code & users. Fixes [issue #238](https://github.com/StylishThemes/GitHub-Dark/issues/238).
