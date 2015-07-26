@@ -1,5 +1,11 @@
 ## Change Log
 
+#### Version 1.14.7 (7/26/2015)
+
+* Themes: make invalid code styling more readable.
+* Demo: update HTML in diff examples.
+* Grunt: fix tab-size string replacement
+
 #### Version 1.14.6 (7/26/2015)
 
 * Notifications: correct closed issue icon color. Fixes [issue #245](https://github.com/StylishThemes/GitHub-Dark/issues/245).
