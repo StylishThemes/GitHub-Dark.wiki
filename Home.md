@@ -1,5 +1,13 @@
 ## Change Log
 
+#### Version 1.14.9 (7/30/2015)
+
+* Organization:
+  * Darken selected tab top border. See [issue #247](https://github.com/StylishThemes/GitHub-Dark/issues/247).
+  * Numerous tweaks to the new headers. Fixes [issue #247](https://github.com/StylishThemes/GitHub-Dark/issues/247).
+* Diff: Fix GeoJSON diffs. See [issue #242](https://github.com/StylishThemes/GitHub-Dark/issues/242)
+* Pull requests: Update branch action class. Fixes [issue #249](https://github.com/StylishThemes/GitHub-Dark/issues/249).
+
 #### Version 1.14.8 (7/27/2015)
 
 * Comments: Fix commit SHA.
