@@ -1,5 +1,19 @@
 ## Change Log
 
+#### Version 1.14.10 (8/5/2015)
+
+* Readme: Better theme table.
+* Discussions: Fix triangle beside avatars.
+* Markdown:
+  * Make bold text slightly brighter. Fixes [issue #250](https://github.com/StylishThemes/GitHub-Dark/issues/250).
+  * Fix bold links.
+  * Make sure to not change header colors.
+  * Fix overflow on single line code blocks. Fixes [issue #239](https://github.com/StylishThemes/GitHub-Dark/issues/239).
+* Guides: Fix links in header.
+* Gist: Fix file icon background.
+* Branches: Flat footer background.
+* Build: include updated build option.
+
 #### Version 1.14.9 (7/30/2015)
 
 * Organization:
