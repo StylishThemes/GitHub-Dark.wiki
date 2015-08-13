@@ -79,7 +79,7 @@
 * This method simply removes the requirement of using the userstyles.org site.
 
 #### Grunt clean
-* Run `grunt clean` to run the [`perfectionist`]() script and reformat the css. The script will:
+* Run `grunt clean` to run the [`perfectionist`](https://github.com/ben-eb/perfectionist) script and reformat the css. The script will:
   * Wrap selectors at 80 characters.
   * Reindent the css.
   * Remove extra carriage returns.
