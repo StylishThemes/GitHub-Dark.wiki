@@ -78,6 +78,12 @@
 * This is similar to the way that userstyles.org builds the style from your selections, except you'll need to manually copy &amp; paste the file contents into the browser's stylish editor.
 * This method simply removes the requirement of using the userstyles.org site.
 
+#### Grunt clean
+* Run `grunt clean` to run the [`perfectionist`]() script and reformat the css. The script will:
+  * Wrap selectors at 80 characters.
+  * Reindent the css.
+  * Remove extra carriage returns.
+
 #### Grunt minify
 * Run `grunt minify` to build your custom theme using the `build.json` settings, then minify the css.
 * The main issues with doing this are:
