@@ -1,5 +1,14 @@
 ## Change Log
 
+#### Version 1.14.11 (8/19/2015)
+
+* Build:
+  * Add perfectionist to build to allow reformatting of selectors (use `grunt clean` to reformat).
+  * Reformat css to fit 80 columns. Fixes [issue #239](https://github.com/StylishThemes/GitHub-Dark/issues/239).
+* Update the timeline line hack.
+* Pull requests: fix a white border in teh checks box.
+* Discussions: Fix a multicolored header.
+
 #### Version 1.14.10 (8/5/2015)
 
 * Readme: Better theme table.
