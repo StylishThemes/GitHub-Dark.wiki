@@ -1,5 +1,26 @@
 ## Change Log
 
+#### Version 1.14.12 (8/22/2015)
+
+* Update support files:
+  * Add updated screenshot to readme.
+  * Update contributing content.
+  * Update `.editorconfig` file.
+* Timelines: flat branch backgrounds.
+* Global:
+  * Flash message (organizational page).
+  * Brown warning panels get light brown text.
+* Teams:
+  * Use base color on mega octicons.
+  * Team count styling.
+* Migration page: add styling.
+* Issues: Fix filter dropdown menu.
+* Releases:
+  * Darken "Latest Release" label.
+  * Fix "Show # other tags" hover style.
+* New repo: Fix clone buttons.
+* Grunt build: move perfectionist to devDeps, update deps
+
 #### Version 1.14.11 (8/19/2015)
 
 * Build:
