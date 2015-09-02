@@ -1,5 +1,10 @@
 ## Change Log
 
+#### Version 1.14.13 (9/2/2015)
+
+* Diff: Image slider..
+* Files: Style new hover highlight.
+
 #### Version 1.14.12 (8/22/2015)
 
 * Update support files:
