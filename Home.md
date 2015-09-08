@@ -1,5 +1,23 @@
 ## Change Log
 
+#### Version 1.14.14 (9/8/2015)
+
+* Code:
+  * Enable experimental wrapping.
+  * Ensure all long lines are wrapped.
+  * Make sure diff lines don't overflow. See [issue #253](https://github.com/StylishThemes/GitHub-Dark/issues/253).
+  * Black box borders on expanded lines. See [issue #253](https://github.com/StylishThemes/GitHub-Dark/issues/253).
+* Themes:
+  * Fix typo "repitition". See [pull #254](https://github.com/StylishThemes/GitHub-Dark/pull/254); thanks [TheTypoMaster](https://github.com/TheTypoMaster).
+  * Override tag styles inside comments. See [issue #255](https://github.com/StylishThemes/GitHub-Dark/issues/255).
+* Global: Fix bold colored text.
+* Diff:
+  * Enable syntax color in changed parts.
+  * Color tweaks.
+  * Reverted these changes due to readability issues.
+* Organizations: Some fixes for migration pages.
+* Demo: use protocol relative urls.
+
 #### Version 1.14.13 (9/2/2015)
 
 * Diff: Image slider..
