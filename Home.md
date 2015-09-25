@@ -1,5 +1,17 @@
 ## Change Log
 
+#### Version 1.14.15 (9/25/2015)
+
+* Discussions:
+  * Fix comment box error message.
+  * Style upload callout.
+* Code: Add experimental wrapping in discussions.
+* Demo:
+  * Update to match changed syntax highlight classes. See [issue #256](https://github.com/StylishThemes/GitHub-Dark/issues/256).
+  * Darken code expand row.
+* User page: Fix contribution calendar highlight.
+* Traffic graph: Fix GitHub favicon.
+
 #### Version 1.14.14 (9/8/2015)
 
 * Code:
