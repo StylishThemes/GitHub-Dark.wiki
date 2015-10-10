@@ -1,5 +1,12 @@
 ## Change Log
 
+#### Version 1.14.16 (10/10/2015)
+
+* Blame: Fix heat colors.
+* Gist: Various fixes to own gist list.
+* Code: Simplify tab-size selector.
+* ZenHub: Add & update styles for pipeline options.
+
 #### Version 1.14.15 (9/25/2015)
 
 * Discussions:
