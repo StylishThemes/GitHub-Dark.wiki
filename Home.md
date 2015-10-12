@@ -1,5 +1,11 @@
 ## Change Log
 
+#### Version 1.14.17 (10/12/2015)
+
+* Markdown:
+  * Force transparent background on emojis.
+  * Use transparent background on all img tags.
+
 #### Version 1.14.16 (10/10/2015)
 
 * Blame: Fix heat colors.
