@@ -1,5 +1,10 @@
 ## Change Log
 
+#### Version 1.14.18 (10/13/2015)
+
+* Markdown: Invert 'zzz' emoji.
+* Repo: style commit teaser. Fixes [issue #257](https://github.com/StylishThemes/GitHub-Dark/issues/257).
+
 #### Version 1.14.17 (10/12/2015)
 
 * Markdown:
