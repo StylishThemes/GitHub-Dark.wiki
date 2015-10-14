@@ -1,5 +1,12 @@
 ## Change Log
 
+#### Version 1.14.20 (10/14/2015)
+
+* Files:
+  * Clean up and tweak new commit tease.
+  * Fix file contributor panel (again).
+  * More tweaks to commit tease.
+
 #### Version 1.14.19 (10/13/2015)
 
 * File blob:
