@@ -1,5 +1,12 @@
 ## Change Log
 
+#### Version 1.14.21 (10/14/2015)
+
+* Files:
+  * Adapt to latest class name change.
+  * Fix non-anchor user names.
+* Build: update dependencies.
+
 #### Version 1.14.20 (10/14/2015)
 
 * Files:
