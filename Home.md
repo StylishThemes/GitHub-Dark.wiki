@@ -1,5 +1,11 @@
 ## Change Log
 
+#### Version 1.14.22 (10/19/2015)
+
+* Download: Fix backgrounds.
+* Frontpage: Fix jobs promotion text.
+* ZenHub: Add todo element & page styling.
+
 #### Version 1.14.21 (10/14/2015)
 
 * Files:
