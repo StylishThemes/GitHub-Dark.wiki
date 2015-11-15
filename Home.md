@@ -1,5 +1,13 @@
 ## Change Log
 
+#### Version 1.14.25 (11/15/2015)
+
+* Gist
+  * Tweak search box color for 'no result'.
+  * More search box tweaks.
+* Discussion: Fix 'Show outdated diff'.
+* Settings: Fixed Leave button. See [pull #258](https://github.com/StylishThemes/GitHub-Dark/pull/258).
+
 #### Version 1.14.24 (11/6/2015)
 
 * ZenHub: Style updates & icon changes.
