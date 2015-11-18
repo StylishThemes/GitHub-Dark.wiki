@@ -1,5 +1,11 @@
 ## Change Log
 
+#### Version 1.14.27 (11/18/2015)
+
+* New repos:
+  * Style feature panel.
+  * Various tweaks.
+
 #### Version 1.14.26 (11/17/2015)
 
 * Organizations: Fix secret teams label & tweak colors.
