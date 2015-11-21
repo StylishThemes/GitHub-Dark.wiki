@@ -1,5 +1,12 @@
 ## Change Log
 
+#### Version 1.14.28 (11/21/2015)
+
+* Frontpage:
+  * Style pagination button. Fixes [issue #265](https://github.com/StylishThemes/GitHub-Dark/issues/265).
+  * Fix pagination spinner. Fixes [issue #265](https://github.com/StylishThemes/GitHub-Dark/issues/265).
+* New repos: Fix repository meta/description.
+
 #### Version 1.14.27 (11/18/2015)
 
 * New repos:
