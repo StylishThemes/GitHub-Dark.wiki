@@ -1,5 +1,17 @@
 ## Change Log
 
+#### Version 1.14.29 (11/26/2015)
+
+* Frontpage: make pagination button match base color.
+* Options:
+  * Fix font colors, remove danger gradient.
+  * Fix add collaborator form.
+* Organizations:
+  * Minor fixes to member page.
+  * Style "Manage Access" page.
+* Gist: Fix meta links hover effect.
+* Markdown: Ensure links are always colored correctly. See [issue #268](https://github.com/StylishThemes/GitHub-Dark/issues/268).
+
 #### Version 1.14.28 (11/21/2015)
 
 * Frontpage:
