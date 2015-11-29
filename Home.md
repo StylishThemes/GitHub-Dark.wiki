@@ -1,5 +1,18 @@
 ## Change Log
 
+#### Version 1.14.30 (11/29/2015)
+
+* Readme: Update screenshot.
+* Global:
+  * Fix hover color on certain dropdowns.
+  * Cleanup some unused selectors.
+* Organizations:
+  * Fix member management dropdown. See [issue #269](https://github.com/StylishThemes/GitHub-Dark/issues/269).
+  * Fix white border.
+  * Fix border of dropdowns - Fixes [issue #269](https://github.com/StylishThemes/GitHub-Dark/issues/269).
+* Discussions: Fix timeline icons.
+* Issues: Restore background for issue list.
+
 #### Version 1.14.29 (11/26/2015)
 
 * Frontpage: make pagination button match base color.
