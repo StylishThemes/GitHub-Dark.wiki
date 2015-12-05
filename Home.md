@@ -1,5 +1,21 @@
 ## Change Log
 
+#### Version 1.14.31 (12/5/2015)
+
+* Organizations:
+  * Fix members table background.
+  * Tweaks & fixes to owner group popup.
+  * More fixes to button and input elements.
+* Global: Fix 'generic' label.
+* Options: Fix a border in billing.
+* Issues: Fix milestone name label.
+* Milestones: Fix title hover.
+* Wiki:
+  * Darken edit icon in sidebar.
+  * Fix date and commit color in history.
+* Pulse: Tweak summary box hover effect.
+* GitHub-Dark: Remove GitHub diff examples from [archived pygments demo](https://stylishthemes.github.io/GitHub-Dark/archived/).
+
 #### Version 1.14.30 (11/29/2015)
 
 * Readme: Update screenshot.
