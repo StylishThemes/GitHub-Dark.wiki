@@ -1,5 +1,10 @@
 ## Change Log
 
+#### Version 1.14.32 (12/13/2015)
+
+* Issues: Fix text color in travis status.
+* Global: Darken scrollbars & add hover style. Thanks [@mmizutani](https://github.com/mmizutani)!
+
 #### Version 1.14.31 (12/5/2015)
 
 * Organizations:
