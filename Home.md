@@ -1,5 +1,13 @@
 ## Change Log
 
+#### Version 1.14.33 (12/17/2015)
+
+* Diff: Fix edit button.
+* Discussions: Fix commit hash hover.
+* Readme: Add missing vibrant ink to themes.
+* Commit log: Make avatar child background transparent.
+* Code: disable code wrap with body.nowrap class.
+
 #### Version 1.14.32 (12/13/2015)
 
 * Issues: Fix text color in travis status.
