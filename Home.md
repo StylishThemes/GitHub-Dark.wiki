@@ -1,5 +1,11 @@
 ## Change Log
 
+#### Version 1.14.34 (12/20/2015)
+
+* Octotree: Update style.
+* Diff: Update colored diff blocks.
+* Repo: Make recently pushed box blue.
+
 #### Version 1.14.33 (12/17/2015)
 
 * Diff: Fix edit button.
