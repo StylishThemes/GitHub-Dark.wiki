@@ -1,6 +1,6 @@
 ## Change Log
 
-#### Version 1.14.34 (12/20/2015)
+#### Version 1.14.34 (12/20/2015) :christmas_tree:
 
 * Octotree: Update style.
 * Diff: Update colored diff blocks.
