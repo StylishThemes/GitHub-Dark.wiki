@@ -1,5 +1,9 @@
 ## Change Log
 
+#### Version 1.14.37 (12/31/2015)
+
+* ZenHub: Fix pipeline icon colors.
+
 #### Version 1.14.36 (12/27/2015)
 
 * Global: Make scrollbar thumb slightly transparent - allows search result lines to be seen (Chrome).
