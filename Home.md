@@ -1,5 +1,12 @@
 ## Change Log
 
+#### Version 1.14.40 (1/4/2016)
+
+* Wiki: Darken "Edit Mode" dropdown.
+* Global: Add missing disabled button styling.
+* Twilight theme: Fix overly bright `<pre>` contents.
+* Readme: Add link to [GitHub-Dark-Script](https://github.com/StylishThemes/GitHub-Dark-Script).
+
 #### Version 1.14.39 (1/1/2016)
 
 * Repo: Fix border of recently pushed branches, fixes [issue #280](https://github.com/StylishThemes/GitHub-Dark/issues/280).
