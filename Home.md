@@ -1,5 +1,12 @@
 ## Change Log
 
+#### Version 1.14.41 (1/13/2016)
+
+* Readme: move script to new line.
+* Discussions: Update timeline line hack.
+* Issues: Fix meta octicons.
+* Global: Fix octicon buttons.
+
 #### Version 1.14.40 (1/4/2016)
 
 * Wiki: Darken "Edit Mode" dropdown.
