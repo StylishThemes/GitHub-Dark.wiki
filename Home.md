@@ -1,5 +1,13 @@
 ## Change Log
 
+#### Version 1.14.42 (1/16/2016)
+
+* Global: Add table-list background.
+* Options: Fix authorized application color.
+* Markdown: darker quoted text.
+* Twilight: Darker base code color.
+* Issues: Fix milestone name hover.
+
 #### Version 1.14.41 (1/13/2016)
 
 * Readme: move script to new line.
