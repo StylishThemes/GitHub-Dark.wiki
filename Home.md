@@ -1,5 +1,18 @@
 ## Change Log
 
+#### Version 1.14.43 (1/20/2016)
+
+* Gist: Various fixes on 'Forks' tab.
+* News feed: Fix code blocks.
+* Grunt:
+  * Update dependencies.
+  * Add stylelint.
+  * Gruntfile tweaks.
+* Repo:
+  * Add missing hover effect on tabs.
+  * Tweak tab octicon color.
+* ZenHub: Darken issue popup header.
+
 #### Version 1.14.42 (1/16/2016)
 
 * Global: Add table-list background.
