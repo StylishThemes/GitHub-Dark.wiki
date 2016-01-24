@@ -1,5 +1,13 @@
 ## Change Log
 
+#### Version 1.14.44 (1/24/2016)
+
+* Grunt: Fix scripts.
+* Markdown: Fix quoted bold text color.
+* ZenHub: Board tweaks.
+* Pull requests: Fixes for the command line help.
+* Discussions: Fix reference colors.
+
 #### Version 1.14.43 (1/20/2016)
 
 * Gist: Various fixes on 'Forks' tab.
