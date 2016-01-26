@@ -1,5 +1,13 @@
 ## Change Log
 
+#### Version 1.14.45 (1/25/2016)
+
+* Grunt:
+  * Update dependencies.
+  * Disable code wrap by default.
+* Readme: Add note about GitHub Commit Limit style.
+* Code: Remove code wrap style.
+
 #### Version 1.14.44 (1/24/2016)
 
 * Grunt: Fix scripts.
