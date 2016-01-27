@@ -1,5 +1,21 @@
 ## Change Log
 
+#### Version 1.14.46 (1/27/2016)
+
+* Code: Make line highlight work better with themes.
+* Global:
+  * Tweak emoji centering.
+  * Remove all unnecessary icon font selectors.
+  * Numerous fixes for icons and text colors.
+* Notifications: Fix broadcast icon.
+* Discussions:
+  * Fixes for the new edit box buttons.
+  * Slightly darker markdown hint.
+* Options: Add missing selector for headers.
+* Frontpage:
+  * Fix broadcast icon.
+  * Match news box color to primary color.
+
 #### Version 1.14.45 (1/25/2016)
 
 * Grunt:
