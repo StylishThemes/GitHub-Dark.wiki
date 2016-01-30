@@ -1,5 +1,13 @@
 ## Change Log
 
+#### Version 1.14.47 (1/30/2016)
+
+* Stylelint: Add some rules and fix errors.
+* Build:
+  * Drop perfectionist, rebuild themes.
+  * Reformat dotfiles.
+* Global: Exclude hard-to-read unicode codepoints. Fixes [issue #283](https://github.com/StylishThemes/GitHub-Dark/issues/283).
+
 #### Version 1.14.46 (1/27/2016)
 
 * Code: Make line highlight work better with themes.
