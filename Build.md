@@ -9,14 +9,15 @@
 
     ```js
     {
-      "theme"  : "idle-fingers",
-      "color"  : "#008080",
-      "font"   : "Menlo",
-      "image"  : "url(https://raw.githubusercontent.com/StylishThemes/GitHub-Dark/master/images/backgrounds/bg-tile1.png)",
-      "tiled"  : true,
-      "attach" : "scroll",
-      "tab"    : 4,
-      "webkit" : false
+      "theme"    : "idle-fingers",
+      "color"    : "#008080",
+      "font"     : "Menlo",
+      "image"    : "url(https://raw.githubusercontent.com/StylishThemes/GitHub-Dark/master/images/backgrounds/bg-tile1.png)",
+      "tiled"    : true,
+      "codeWrap" : false,
+      "attach"   : "scroll",
+      "tab"      : 4,
+      "webkit"   : false
     }
     ```
 
@@ -57,6 +58,10 @@
 #### tiled
 * When `true`, the background image is set to repeat `repeat auto left top`.
 * When `false`, the background image is centered & resized `no-repeat cover center top`.
+
+#### codeWrap
+* When `true`, code on GitHub will word wrap.
+* When `false`, code on GitHub will not word wrap.
 
 #### attach
 * When set to `"scroll"` the background image is set to scroll with the page.
