@@ -1,5 +1,9 @@
 ## Change Log
 
+#### Version 1.14.49 (1/31/2016)
+
+* Global: Fix OS X emoji invert; see [issue #283](https://github.com/StylishThemes/GitHub-Dark/issues/283).
+
 #### Version 1.14.48 (1/31/2016)
 
 * Global (see [issue #283](https://github.com/StylishThemes/GitHub-Dark/issues/283)):
