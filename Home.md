@@ -1,5 +1,16 @@
 ## Change Log
 
+#### Version 1.14.48 (1/31/2016)
+
+* Global (see [issue #283](https://github.com/StylishThemes/GitHub-Dark/issues/283)):
+  * Exclude more hard-to-read unicode codepoints.
+  * Handle two more dark emoji.
+  * Fix all remaining unicode issues, add generator script.
+  * Slightly darken inverted unicode.
+  * Yet more unicode fixes, handle image fallback.
+  * Fix style, add comment.
+  * Apply invert only to unicode fallback images.
+
 #### Version 1.14.47 (1/30/2016)
 
 * Stylelint: Add some rules and fix errors.
