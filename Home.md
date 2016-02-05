@@ -1,5 +1,19 @@
 ## Change Log
 
+#### Version 1.14.50 (2/4/2016)
+
+* Global: Change default background.
+* ZenHub: Invert updated ZenHub icons.
+* Issues: Add collapsed timeline style. Fixes [issue #284](https://github.com/StylishThemes/GitHub-Dark/issues/284).
+* Discussions:
+  * Fix 'View More' button on collapsed sections.
+  * Fix commit refs in linked commits.
+* Organizations:
+  * Fix hover in member list.
+  * Add repo issues bug icon style (icon added by [Github-show-repo-issues](https://github.com/Mottie/Github-show-repo-issues).
+* Gist: Fix logo color.
+* Script: Add GHD Script class for styling (icon active matching base color).
+
 #### Version 1.14.49 (1/31/2016)
 
 * Global: Fix OS X emoji invert; see [issue #283](https://github.com/StylishThemes/GitHub-Dark/issues/283).
