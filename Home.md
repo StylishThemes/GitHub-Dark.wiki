@@ -1,5 +1,19 @@
 ## Change Log
 
+#### Version 1.14.51 (2/10/2016)
+
+* Global: Fix disabled outline buttons hover.
+* User Page: Better contrast on the calendar. Fixes [issue #286](https://github.com/StylishThemes/GitHub-Dark/issues/286).
+* Readme: update screenshot.
+* Pull requests: Style CI callout.
+* Integrations: General fixes.
+* Options: Fixes for the application tab.
+* Issues: Fix emoji &amp; @person suggestion highlight.
+* Tools:
+  * Removed contributors from package.json.
+  * Build `AUTHORS` file using shell script.
+  * Bump dependencies.
+
 #### Version 1.14.50 (2/4/2016)
 
 * Global: Change default background.
