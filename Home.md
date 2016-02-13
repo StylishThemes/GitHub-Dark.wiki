@@ -1,5 +1,18 @@
 ## Change Log
 
+#### Version 1.14.52 (2/13/2016)
+
+* ZenHub:
+  * Use base color on hover of pipeline options.
+  * Shift expanded boards toolbar if Octotree exists.
+* Octotree:
+  * Fix icon colors. Sorry we can't perfectly color background svg :(
+  * Remove double colon - lint was unhappy.
+* Fileview: Trash icon hover back to red.
+* Gist: Fix file icons.
+* Issues: Fix sidebar going off-screen in Firefox.
+* Blog: Use at-rule to scope position: sticky.
+
 #### Version 1.14.51 (2/10/2016)
 
 * Global: Fix disabled outline buttons hover.
