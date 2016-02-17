@@ -1,4 +1,4 @@
-Follow these steps if you don't plan on using the [[Build]] instructions to have grunt perform all the following edits automatically for you.
+**Follow these steps if you don't plan on using the [[Build]] instructions to have grunt perform all the following edits automatically for you.**
 
 Open the [GitHub-Dark.css](https://github.com/StylishThemes/GitHub-Dark/blob/master/github-dark.css) &amp; your desired minified syntax highlighting theme (found in the [themes folder](https://github.com/StylishThemes/GitHub-Dark/tree/master/themes)) files in your favorite editor, then:
   * Start a search in your editor for `]]*/` (it's the end of the userstyles placeholder).
