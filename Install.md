@@ -1,4 +1,16 @@
-To install the GitHub-Dark style, you will first need the Stylish browser extension/addon. It is available for:
+Sections: [User Script](#user-script) | [Stylish](#stylish) ([automatic](#automatic-installation-from-userstylesorg) or [manual](#manual-installation) installation - [Firefox](#firefox) & [webkit browsers](#chrome-and-modern-opera))
+
+# User script
+
+This user script has an advantage over the Stylish addon version in that you can *dynamically change all of the options*, like color, background image, syntax highlighting theme, etc. Additionally, the script adds a code wrap toggle button to all blocks of code.
+
+This method requires a user script extension/addon like [Greasemonkey](https://addons.mozilla.org/en-US/firefox/addon/greasemonkey/) (Firefox) or [Tampermonkey](https://tampermonkey.net/?ext=dhdg&browser=chrome) (most other browsers).
+
+Check out the [GitHub-Dark-Script](https://github.com/StylishThemes/GitHub-Dark-Script) repository for details on how to [install](https://github.com/StylishThemes/GitHub-Dark-Script/wiki/Install) and [use](https://github.com/StylishThemes/GitHub-Dark-Script/wiki/Home) the script.
+
+# Stylish
+
+For this method of applying the GitHub-Dark style, you will first need the Stylish browser extension/addon. It is available for:
 
 * [Firefox](https://addons.mozilla.org/en-US/firefox/addon/2108/)
 * [Chrome](https://chrome.google.com/extensions/detail/fjnbnpbmkenffdnngjfgmeleoegfcffe)
