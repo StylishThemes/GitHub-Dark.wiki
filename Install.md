@@ -4,7 +4,7 @@ Sections: [User Script](#user-script) | [Stylish](#stylish) ([automatic](#automa
 
 A user script has an advantage over the Stylish addon version in that you can *dynamically change all of the options*, like color, background image, syntax highlighting theme, etc. Additionally, the script adds a code wrap toggle button to all blocks of code.
 
-This method requires a user script extension/addon like [Greasemonkey](https://addons.mozilla.org/en-US/firefox/addon/greasemonkey/) (Firefox) or [Tampermonkey](https://tampermonkey.net/?ext=dhdg&browser=chrome) (most other browsers).
+This method requires a user script extension/addon like [Greasemonkey](https://addons.mozilla.org/en-US/firefox/addon/greasemonkey/) (Firefox) or [Tampermonkey](https://tampermonkey.net/) (most browsers).
 
 Check out the [GitHub-Dark-Script](https://github.com/StylishThemes/GitHub-Dark-Script) repository for details on how to [install](https://github.com/StylishThemes/GitHub-Dark-Script/wiki/Install) and [use](https://github.com/StylishThemes/GitHub-Dark-Script/wiki/Home) the script.
 
