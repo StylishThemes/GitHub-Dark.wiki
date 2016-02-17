@@ -14,15 +14,8 @@ Images hosted at other sites (e.g. Flickr, Photobucket) are not applied.
 
 Here are some solutions that have been found to work
 
-1. Inline your background image
-  * Convert your image into a [data-uri](https://css-tricks.com/data-uris/) - First use [tinyPNG](https://tinypng.com/) to optimize the file, then use a site like [this one](https://www.base64-image.de/) to convert the image into a data-uri (base64 encode).
-  * This is great if the image is small, but please be aware that Stylish does have a size limit which this style is very quickly approaching (see [contributing.md](https://github.com/StylishThemes/GitHub-Dark/blob/master/CONTRIBUTING.md) for more details).
-  * When using [userstyles.org](https://userstyles.org/styles/37035/) to update the style, select "Upload your own" background image. This automatically converts your image into a base64 encode and adds it to the style. Using this method does not appear to cause a problem with the size limitation.
-
-2. Point to an image hosted at GitHub... it appears that only images hosted at `raw.githubusercontent.com` will work
-
-3. Point to an attached image
-  * Best solution! GitHub responded that this is a valid solution so that makes this the best & easiest method.
+1. Point to an attached image
+  * **Best solution!** GitHub responded that this is a valid solution so that makes this the best & easiest method.
   * Drag & drop your image into any issue comment textarea and the image will be uploaded to the GitHub cloud.
   * Copy the URL in the resulting markdown into the background image URL.
   * Here is an example: I uploaded an image and when it finished processing, it provided me with this markdown:
@@ -35,8 +28,15 @@ Here are some solutions that have been found to work
 
   * <del>This may not be is the best method to use since it's kind of cheating, but if you attach an image to an issue, it will be loaded to the GitHub cloud</del>.
 
+2. Inline your background image
+  * Convert your image into a [data-uri](https://css-tricks.com/data-uris/) - First use [tinyPNG](https://tinypng.com/) to optimize the file, then use a site like [this one](https://www.base64-image.de/) to convert the image into a data-uri (base64 encode).
+  * This is great if the image is small, but please be aware that Stylish does have a size limit which this style is very quickly approaching (see [contributing.md](https://github.com/StylishThemes/GitHub-Dark/blob/master/CONTRIBUTING.md) for more details).
+  * When using [userstyles.org](https://userstyles.org/styles/37035/) to update the style, select "Upload your own" background image. This automatically converts your image into a base64 encode and adds it to the style. Using this method does not appear to cause a problem with the size limitation.
+
+3. Point to an image hosted at GitHub... it appears that only images hosted at `raw.githubusercontent.com` will work
+
 ### The Future
 
 @silverwind has opened an issue to hopefully allow pointing to images hosted at `github.io` so we can more easily point to gh-pages hosted images ([ref](https://github.com/StylishThemes/GitHub-Dark/issues/166)).
 
-I have contacted GitHub about this problem, hopefully we can find a solution - Update: option 3 above is a valid solution.
+I have contacted GitHub about this problem, hopefully we can find a solution - Update: option 1 above is a valid solution.

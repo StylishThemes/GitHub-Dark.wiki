@@ -1,4 +1,4 @@
-## Syntax Highlight [code used in the demo](https://stylishthemes.github.io/GitHub-Dark/)
+## Syntax Highlight code examples used in [the demo](https://stylishthemes.github.io/GitHub-Dark/)
 
 ### CSS
 
