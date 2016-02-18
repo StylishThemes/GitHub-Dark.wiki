@@ -1,5 +1,34 @@
 ## Change Log
 
+#### Version 1.14.53 (2/18/2016)
+
+* Global:
+  * Clean up fixes for GitHub bugs.
+  * Clean up old sidebar styles and comments.
+* Organizations:
+  * Don't add background to team member lists.
+* Search: Tweak border.
+* Authentication: Fix logo.
+* Markdown: Invert :ant:.
+* Readme: Add link to lovely-forks addon.
+* Repo/Files:
+  * Add support for lovely-forks addon.
+  * Style new feature callout.
+* Upload:
+  * Style file upload overlay.
+  * Lots of fixes - upload progress, errors, etc.
+  * Lock text area resize to vertical only.
+  * Tweak overlay to be more transparent.
+* Help:
+  * Fix hover links.
+  * Fix footer.
+  * Fix search box.
+* Misc:
+  * Update dependencies.
+  * Messed with authors code & editorconfig.
+  * Optimize wiki and screenshots PNGs.
+  * Add issue template (experimental).
+
 #### Version 1.14.52 (2/13/2016)
 
 * ZenHub:
