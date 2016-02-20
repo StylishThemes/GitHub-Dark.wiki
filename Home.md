@@ -1,5 +1,17 @@
 ## Change Log
 
+#### Version 1.14.54 (2/20/2016)
+
+* Global:
+  * Darker green boxes + tweak.
+  * Darker red boxes.
+* Commits: Fix ellipsis button.
+* Discussions:
+  * Fix tab colors.
+  * Fix lock links.
+  * Fix misaligned issue close icon.
+* ZenHub + Octotree: Fix expanded boards toolbar position.
+
 #### Version 1.14.53 (2/18/2016)
 
 * Global:
