@@ -39,4 +39,9 @@ Here are some solutions that have been found to work
 
 @silverwind has opened an issue to hopefully allow pointing to images hosted at `github.io` so we can more easily point to gh-pages hosted images ([ref](https://github.com/StylishThemes/GitHub-Dark/issues/166)).
 
-I have contacted GitHub about this problem, hopefully we can find a solution - Update: option 1 above is a valid solution.
+I have contacted GitHub about this problem, hopefully we can find a solution
+
+**Update**
+
+* Option 1 above, using GitHub's cloud, is a valid solution.
+* GitHub *will not* include `github.io` on their list.
