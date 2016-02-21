@@ -39,7 +39,7 @@ Here are some solutions that have been found to work
 
 @silverwind has opened an issue to hopefully allow pointing to images hosted at `github.io` so we can more easily point to gh-pages hosted images ([ref](https://github.com/StylishThemes/GitHub-Dark/issues/166)).
 
-I have contacted GitHub about this problem, hopefully we can find a solution
+I have contacted GitHub about this problem, hopefully we can find a solution.
 
 **Update**
 
