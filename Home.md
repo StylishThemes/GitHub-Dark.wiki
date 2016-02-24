@@ -1,5 +1,21 @@
 ## Change Log
 
+#### Version 1.14.55 (2/24/2016)
+
+* Issues: Fix comment icon on commentless issues.
+* Comments:
+  * Add toolbar focus color.
+  * Add style for a WIP script ;)
+* Diff: Tweak red blocks.
+* Profiles: Better image crop spinner.
+* API: Various fixes.
+* Blog: Various fixes.
+* Graphs:
+  * Fix anonymous site favicons.
+  * Fix popular content icons.
+* Add support for [github-canned-responses](https://github.com/notwaldorf/github-canned-responses) addon.
+* GHD Readme: Reorganized a bit.
+
 #### Version 1.14.54 (2/20/2016)
 
 * Global:
