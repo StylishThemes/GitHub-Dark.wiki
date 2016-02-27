@@ -1,5 +1,11 @@
 ## Change Log
 
+#### Version 1.14.57 (2/27/2016)
+
+* Themes: Properly add escapes to css selectors.
+* Demo: Fix url to Obsidian theme.
+* Frontpage: Fix repo tabs.
+
 #### Version 1.14.56 (2/27/2016)
 
 * Readme:
