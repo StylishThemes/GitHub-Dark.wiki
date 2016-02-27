@@ -1,5 +1,16 @@
 ## Change Log
 
+#### Version 1.14.56 (2/27/2016)
+
+* Readme:
+  * Make syntax highlighting demo link more obvious.
+  * Fix grammar.
+  * Add Obsidian theme to list of available themes.
+* Themes:
+  * Add Obsidian theme. Fixes [issue #290](https://github.com/StylishThemes/GitHub-Dark/issues/290).
+  * Fix class for code type tweaks in various themes. Note: These tweaks currently *only work* on [wiki pages](https://github.com/StylishThemes/GitHub-Dark/wiki/Highlighting). Main files &
+    diffs do no include the "highlight-source-..." code type class name (e.g. "highlight-source-css")!
+
 #### Version 1.14.55 (2/24/2016)
 
 * Issues: Fix comment icon on commentless issues.
