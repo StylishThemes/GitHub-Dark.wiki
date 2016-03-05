@@ -1,5 +1,13 @@
 ## Change Log
 
+#### Version 1.14.58 (3/5/2016)
+
+* Gist: Fix user actions.
+* Readme: Fix broken link. See [pull #291](https://github.com/StylishThemes/GitHub-Dark/pull/291); thanks [liquiddandruff](https://github.com/liquiddandruff)!
+* Tools:
+  * Add pre-commit run lint.
+  * Update dependencies.
+
 #### Version 1.14.57 (2/27/2016)
 
 * Themes: Properly add escapes to css selectors.
