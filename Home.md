@@ -1,5 +1,12 @@
 ## Change Log
 
+#### Version 1.14.59 (3/10/2016)
+
+* Issues:
+  * Handle reaction image borders.
+  * Add reactions backgrounds.
+  * Fix reaction menu arrow.
+
 #### Version 1.14.58 (3/5/2016)
 
 * Gist: Fix user actions.
