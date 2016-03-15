@@ -1,5 +1,14 @@
 ## Change Log
 
+#### Version 1.14.61 (3/15/2016)
+
+* Global: More button tweaks.
+* Diff:
+  * Disable useless position: sticky on PR diffs.
+  * Fix prev/next buttons.
+  * Fix top notice.
+* Grunt: update dependencies.
+
 #### Version 1.14.60 (3/15/2016)
 
 * Issues:
