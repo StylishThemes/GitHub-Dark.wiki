@@ -1,5 +1,11 @@
 ## Change Log
 
+#### Version 1.14.63 (3/21/2016)
+
+* Gist: Style banner seen when logged out.
+* Global: Color the top loading bar.
+* Jupyter: Adjust image color to more closely match original. Fixes [issue #297](https://github.com/StylishThemes/GitHub-Dark/issues/297).
+
 #### Version 1.14.62 (3/20/2016)
 
 * Notifications: Fix notificiation settings button border.
