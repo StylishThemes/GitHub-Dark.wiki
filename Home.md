@@ -1,5 +1,19 @@
 ## Change Log
 
+#### Version 1.14.65 (4/1/2016)
+
+* Global:
+  * Add selected dropdown item hover style.
+  * Tweak heading colors.
+  * Style arrow for dropdown.
+* Issue:
+  * Fix filter by author background.
+  * Comments: Fix arrow on saved reply dropdown.
+* Feed: Fix "More" button focus highlight.
+* Settings: Style saved reply form.
+* ZenHub: Remove upload selector.
+* Readme: Misc updates.
+
 #### Version 1.14.64 (3/24/2016)
 
 * Global:

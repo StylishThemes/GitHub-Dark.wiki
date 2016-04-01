@@ -1,4 +1,4 @@
-### GitHub no longer uses Pygments Syntax Highlighting, this page will soon be modified to reflect the new syntax highlighting system by providing a base template.
+### GitHub no longer uses Pygments Syntax Highlighting.
 
 Sections: <a href="#intro">Intro</a> | <a href="#finding">Finding a style</a> | <a href="#creating">Creating or Tweaking a Style</a> | <a href="#testing">Testing a style</a> | <a href="#submitting">Submitting a style</a>
 
