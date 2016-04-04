@@ -1,5 +1,10 @@
 ## Change Log
 
+#### Version 1.14.66 (4/4/2016)
+
+* Settings: Webhooks - style item border.
+* ZenHub: Add style for Epic functionality.
+
 #### Version 1.14.65 (4/1/2016)
 
 * Global:
