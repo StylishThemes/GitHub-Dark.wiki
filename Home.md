@@ -1,5 +1,14 @@
 ## Change Log
 
+#### Version 1.14.67 (4/10/2016)
+
+* Help: Add search autocomplete styling.
+* Settings: Keys Add border style to key badge.
+* Options: Style saved replies boxes.
+* Commits: Style signed commits.
+* Pull Requests: Add backgrounds to small badges.
+* Grunt: update dependencies.
+
 #### Version 1.14.66 (4/4/2016)
 
 * Settings: Webhooks - style item border.
