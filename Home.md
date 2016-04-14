@@ -1,5 +1,12 @@
 ## Change Log
 
+#### Version 1.14.68 (4/14/2016)
+
+* Repo:
+  * Fix focus outline on https/ssh selector.
+  * Add pull request link styling.
+* Pull Request: Add verified tooltip arrow style. Fixes [issue #306](https://github.com/StylishThemes/GitHub-Dark/issues/306).
+
 #### Version 1.14.67 (4/10/2016)
 
 * Help: Add search autocomplete styling.
