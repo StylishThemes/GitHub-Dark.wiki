@@ -1,5 +1,11 @@
 ## Change Log
 
+#### Version 1.14.69 (4/24/2016)
+
+* ZenHub: Tweak repo switcher button & fix border in issue cards.
+* Discussions: Color tweaks.
+* Issues: Add background to reactions filter dropdown hover.
+
 #### Version 1.14.68 (4/14/2016)
 
 * Repo:
