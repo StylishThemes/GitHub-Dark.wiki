@@ -1,5 +1,14 @@
 ## Change Log
 
+#### Version 1.14.70 (4/29/2016)
+
+* Repo: Fixes for the fork popup.
+* Markdown: Tweak emoji centering fix to cover unicode emoji.
+* Commits: Fix verified badge.
+* Diff: Fix rare layout issue with diff bar.
+* Global: Remove markdown table border.
+* Grunt: Update dependencies.
+
 #### Version 1.14.69 (4/24/2016)
 
 * ZenHub: Tweak repo switcher button & fix border in issue cards.
