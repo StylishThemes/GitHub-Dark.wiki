@@ -1,5 +1,17 @@
 ## Change Log
 
+#### Version 1.14.71 (5/5/2016) :dancer:
+
+* Markdown: Fix quoted linked codeblocks.
+* Meta:
+  * Bump dependencies.
+  * Expand stylelint config.
+* ZenHub: Darken read only message.
+* Settings: Style key email address.
+* Importer:
+  * Fix a border.
+  * Various fixes.
+
 #### Version 1.14.70 (4/29/2016)
 
 * Repo: Fixes for the fork popup.
