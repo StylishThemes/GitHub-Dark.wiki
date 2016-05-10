@@ -1,5 +1,15 @@
 ## Change Log
 
+#### Version 1.14.72 (5/10/2016)
+
+* Frontpage: Style various things on the logged-out page.
+* Help:
+  * Add deprecation notice style.
+  * Add deprecation warning style.
+* Issues:
+  * Style explore signup dialog. See [pull #310](https://github.com/StylishThemes/GitHub-Dark/pull/310).
+  * Style intro-shelf. See [pull #309](https://github.com/StylishThemes/GitHub-Dark/pull/309).
+
 #### Version 1.14.71 (5/5/2016) :dancer:
 
 * Markdown: Fix quoted linked codeblocks.
