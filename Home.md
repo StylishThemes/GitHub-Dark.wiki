@@ -1,5 +1,23 @@
 ## Change Log
 
+#### Version 1.14.73 (5/13/2016)
+
+* Global: Fix link buttons like "view more".
+* Issues: Style view more issues button.
+* Main:
+  * Style shelf. See [issue #309](https://github.com/StylishThemes/GitHub-Dark/pull/309).
+  * Refactor shelf border styling.
+  * Add style for featurette.
+* Markdown:
+  * Fix inverted emoji background and hue-rotate them.
+  * Re-center emoji on the line.
+* Readme:
+  * Many tweaks, add additional styles section.
+  * Center title & tags - reverted.
+* Discussions: Fix commit reference's repo color.
+* ZenHub: Multiple card select styling.
+* Commits: Fix contributor counter.
+
 #### Version 1.14.72 (5/10/2016)
 
 * Frontpage: Style various things on the logged-out page.
