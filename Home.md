@@ -1,5 +1,14 @@
 ## Change Log
 
+#### Version 1.14.74 (5/19/2016)
+
+* User page: Fix info icon.
+* Discussions: Recenter reaction emoji in inline comments.
+* Logos: Style feature boxes (see See https://github.com/logos).
+* Preview images: remove background behind images.
+* Settings: Fix border for access tokens.
+* Global: Restyle dropdown item background. Fixes [issue #312](https://github.com/StylishThemes/GitHub-Dark/issues/312).
+
 #### Version 1.14.73 (5/13/2016)
 
 * Global: Fix link buttons like "view more".
