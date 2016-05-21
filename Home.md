@@ -1,5 +1,14 @@
 ## Change Log
 
+#### Version 1.14.75 (5/21/2016)
+
+* Pull Requests: Add box shadow to dropdowns.
+* Discussions: Another attempt at centering reactions.
+* Issues: Fix hover over current pagination page.
+* Meta:
+  * Optimize all PNGs for size.
+  * Optimize all GIFs for size.
+
 #### Version 1.14.74 (5/19/2016)
 
 * User page: Fix info icon.
