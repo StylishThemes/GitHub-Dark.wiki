@@ -1,5 +1,12 @@
 ## Change Log
 
+#### Version 1.14.76 (5/24/2016)
+
+* Global:
+  * Override "text-blue" style; mostly to fix [this userscript](https://github.com/Mottie/GitHub-userscripts/wiki/GitHub-image-preview).
+  * Fix repository invitations; Fixes [issue #315](https://github.com/StylishThemes/GitHub-Dark/issues/315).
+* Themes: Monokai; make css strings match quotes. Fixes [GitHub-Dark-Script issue #14](StylishThemes/GitHub-Dark-Script/issues/14).
+
 #### Version 1.14.75 (5/21/2016)
 
 * Pull Requests: Add box shadow to dropdowns.
