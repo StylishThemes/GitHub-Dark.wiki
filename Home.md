@@ -1,5 +1,9 @@
 ## Change Log
 
+#### Version 1.14.77 (5/24/2016)
+
+* Themes: Monokai; make all strings match the quotes. See [GitHub-Dark-Script issue #14](StylishThemes/GitHub-Dark-Script/issues/14).
+
 #### Version 1.14.76 (5/24/2016)
 
 * Global:
