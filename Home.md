@@ -1,5 +1,12 @@
 ## Change Log
 
+#### Version 1.14.79 (5/28/2016)
+
+* About: Add tab styling.
+* Settings: Darken Oauth border. See [issue #316](https://github.com/StylishThemes/GitHub-Dark/issues/316).
+* Issues: Fix hovered task group. Fixes [issue #318](https://github.com/StylishThemes/GitHub-Dark/issues/318).
+* Themes: Fix linter issue.
+
 #### Version 1.14.78 (5/24/2016)
 
 * Code: Make sure theme color applied to code view.
