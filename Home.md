@@ -1,5 +1,13 @@
 ## Change Log
 
+#### Version 1.14.81 (6/3/2016)
+
+* Tools: Fix issue template checklist rendering. See [pull #322](https://github.com/StylishThemes/GitHub-Dark/pull/322); thanks [jawshooah](https://github.com/jawshooah)!
+* Account:
+  * Various fixes on the Upgrade page. Fixes [issue #323](https://github.com/StylishThemes/GitHub-Dark/issues/323).
+  * Fix hidden label for radio-boxes. See  [issue #323](https://github.com/StylishThemes/GitHub-Dark/issues/323).
+* Code: Add overflow-wrap to wrap code in Chrome. See [code-wrap issue #1](https://github.com/StylishThemes/GitHub-code-wrap/issues/1).
+
 #### Version 1.14.80 (5/30/2016)
 
 * Issues: Also fix the drag handle. See [issue #318](https://github.com/StylishThemes/GitHub-Dark/issues/318).
