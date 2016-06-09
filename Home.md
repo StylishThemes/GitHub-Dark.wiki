@@ -1,5 +1,16 @@
 ## Change Log
 
+#### Version 1.14.83 (6/9/2016)
+
+* Join: Darken plan choices.
+* Feed: Darken placeholder border.
+* Integrations: Make selected filter text readable. Fixes [issue #327](https://github.com/StylishThemes/GitHub-Dark/issues/327).
+
+#### Version 1.14.82 (6/4/2016)
+
+* Help page: Improve blue box text visibility.
+* Upgrade plan: Darken table background. Fixes [issue #326](https://github.com/StylishThemes/GitHub-Dark/issues/326).
+
 #### Version 1.14.81 (6/3/2016)
 
 * Tools: Fix issue template checklist rendering. See [pull #322](https://github.com/StylishThemes/GitHub-Dark/pull/322); thanks [jawshooah](https://github.com/jawshooah)!
