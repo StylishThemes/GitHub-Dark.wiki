@@ -1,5 +1,11 @@
 ## Change Log
 
+#### Version 1.14.84 (6/13/2016)
+
+* Code: Include code in diffs. Fixes [GitHub-Dark-Script/17](https://github.com/StylishThemes/GitHub-Dark-Script/issues/17).
+* Script: Add class for userscripts to invert elements.
+* Guides: Darken alert boxes.
+
 #### Version 1.14.83 (6/9/2016)
 
 * Join: Darken plan choices.
