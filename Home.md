@@ -1,5 +1,17 @@
 ## Change Log
 
+#### Version 1.14.85 (6/16/2016)
+
+* Global:
+  * Unify button colors for the edit box.
+  * Style a few missing borders.
+* Markdown:
+  * Fix non-inverted emoji images.
+  * Fix emoji inversion for unicode emoji (macOS).
+* User page:
+  * Fix pinned repo border.
+  * More fixes to pinned repos.
+
 #### Version 1.14.84 (6/13/2016)
 
 * Code: Include code in diffs. Fixes [GitHub-Dark-Script/17](https://github.com/StylishThemes/GitHub-Dark-Script/issues/17).
