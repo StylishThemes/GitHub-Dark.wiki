@@ -1,5 +1,10 @@
 ## Change Log
 
+#### Version 1.14.86 (6/18/2016)
+
+* Organizations: Fix header. Fixes [issue #329](https://github.com/StylishThemes/GitHub-Dark/issues/329).
+* Grunt: Update dependencies.
+
 #### Version 1.14.85 (6/16/2016)
 
 * Global:
