@@ -1,5 +1,14 @@
 ## Change Log
 
+#### Version 1.14.88 (7/5/2016)
+
+* Global:
+  * Fix `<detail>` arrow in Firefox & include bugzilla link.
+  * Update `<details>` arrow to work on not just markdown.
+* Issues: Tweak sidebar text color, fix bold links.
+* Help: Style version dropdown arrow. Fixes [issue #333](https://github.com/StylishThemes/GitHub-Dark/issues/333).
+* Organization: Style arrow in Settings > Billing overview. Fixes [issue #332](https://github.com/StylishThemes/GitHub-Dark/issues/332).
+
 #### Version 1.14.87 (6/21/2016)
 
 * Issues:
