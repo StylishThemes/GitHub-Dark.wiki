@@ -1,5 +1,12 @@
 ## Change Log
 
+#### Version 1.14.93 (7/22/2016)
+
+* Diff: Add image preview background to diff view.
+* Global:
+  * Include raw gist view. See [pull #355](https://github.com/StylishThemes/GitHub-Dark/pull/355).
+  * Combine `@-moz-document` domains into a regexp.
+
 #### Version 1.14.92 (7/19/2016)
 
 * Global: Fix signed out comment style. See [pull #350](https://github.com/StylishThemes/GitHub-Dark/pull/350).
