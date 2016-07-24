@@ -1,5 +1,19 @@
 ## Change Log
 
+#### Version 1.14.96 (7/24/2016)
+
+* Global:
+  * Switch to target githubusercontent domain.
+  * Brighten most text by 20 lightness (HSL).
+  * Adjust red panel colors.
+  * Blue labels: make text white.
+* Pull Request: Fix Travis pending dot x2.
+* Comments: Bright quote block text.
+* Status: Change red text to white x2.
+* Readme:
+  * Beautify readme; See [pull #356](https://github.com/StylishThemes/GitHub-Dark/pull/356); thanks [@un1versal](https://github.com/un1versal)!
+  * Center images.
+
 #### Version 1.14.95 (7/24/2016)
 
 * Global: Include "patch-diff" GitHub user content.
