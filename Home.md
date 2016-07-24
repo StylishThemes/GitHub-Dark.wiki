@@ -1,5 +1,13 @@
 ## Change Log
 
+#### Version 1.14.95 (7/24/2016)
+
+* Global: Include "patch-diff" GitHub user content.
+
+#### Version 1.14.94 (7/24/2016)
+
+* Global: Fix GitHub content regex.
+
 #### Version 1.14.93 (7/22/2016)
 
 * Diff: Add image preview background to diff view.
