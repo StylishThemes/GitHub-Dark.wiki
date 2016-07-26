@@ -1,5 +1,12 @@
 ## Change Log
 
+#### Version 1.14.99 (7/26/2016)
+
+* ZenHub:
+  * Fix banner selector (readonly)
+  * One more selector Fix.
+  * More tweaks for issue popovers.
+
 #### Version 1.14.98 (7/26/2016)
 
 * Status: Fix pagination hover underline.
