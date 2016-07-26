@@ -1,5 +1,10 @@
 ## Change Log
 
+#### Version 1.14.98 (7/26/2016)
+
+* Status: Fix pagination hover underline.
+* ZenHub: Update to new styles.
+
 #### Version 1.14.97 (7/25/2016)
 
 * Global:
