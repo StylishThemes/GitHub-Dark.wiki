@@ -1,5 +1,13 @@
 ## Change Log
 
+#### Version 1.14.100 (7/27/2016)
+
+* Global: Revert part of [pull 358](https://github.com/StylishThemes/GitHub-Dark/pull/358); see [pull #364](https://github.com/StylishThemes/GitHub-Dark/pull/364).
+* Diff: Fix line comment [+] sign.
+* Readme: draw attention to tag line. See [pull #363](https://github.com/StylishThemes/GitHub-Dark/pull/363).
+* Meta: Update deps, update stylelint rules for 7.0.3.
+* Grunt: Fix unicode-range block & add missing comma to main css file.
+
 #### Version 1.14.99 (7/26/2016)
 
 * ZenHub:
