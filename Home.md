@@ -1,6 +1,23 @@
 ## Change Log
 
-#### Version 1.14.100 (7/27/2016)
+### Version 1.14.101 (7/29/2016)
+
+* Global:
+  * Fix rendering of certain buttons in Firefox.
+  * Combine color definitions.
+* Blame: Fix vertical alignment of paste button icon.
+* Status Boxes:
+  * `#message.major` add title to white selectors. See [pull #365](https://github.com/StylishThemes/GitHub-Dark/pull/365).
+  * Make all status box text white.
+* Settings: Make GitHub pages text white.
+* Help: Fix alert boxes.
+* Issues: Timeline icons need solid background color.
+* Readme:
+  * Update logo links and relative links. See [pull #366](https://github.com/StylishThemes/GitHub-Dark/pull/366).
+* Misc:
+  * Fix Emoji userscript dropdown text color (partially reverted).
+
+### Version 1.14.100 (7/27/2016)
 
 * Global: Revert part of [pull 358](https://github.com/StylishThemes/GitHub-Dark/pull/358); see [pull #364](https://github.com/StylishThemes/GitHub-Dark/pull/364).
 * Diff: Fix line comment [+] sign.
@@ -8,19 +25,19 @@
 * Meta: Update deps, update stylelint rules for 7.0.3.
 * Grunt: Fix unicode-range block & add missing comma to main css file.
 
-#### Version 1.14.99 (7/26/2016)
+### Version 1.14.99 (7/26/2016)
 
 * ZenHub:
   * Fix banner selector (readonly)
   * One more selector Fix.
   * More tweaks for issue popovers.
 
-#### Version 1.14.98 (7/26/2016)
+### Version 1.14.98 (7/26/2016)
 
 * Status: Fix pagination hover underline.
 * ZenHub: Update to new styles.
 
-#### Version 1.14.97 (7/25/2016)
+### Version 1.14.97 (7/25/2016)
 
 * Global:
   * Brighten placeholders a bit. Fixes [issue #359](https://github.com/StylishThemes/GitHub-Dark/issues/359).
@@ -30,7 +47,7 @@
 * Status: brighten disabled pager. Fixes [issue #362](https://github.com/StylishThemes/GitHub-Dark/issues/362).
 * Grunt: Add back perfectionist & clean up code selectors.
 
-#### Version 1.14.96 (7/24/2016)
+### Version 1.14.96 (7/24/2016)
 
 * Global:
   * Switch to target githubusercontent domain.
@@ -44,22 +61,22 @@
   * Beautify readme; See [pull #356](https://github.com/StylishThemes/GitHub-Dark/pull/356); thanks [@un1versal](https://github.com/un1versal)!
   * Center images.
 
-#### Version 1.14.95 (7/24/2016)
+### Version 1.14.95 (7/24/2016)
 
 * Global: Include "patch-diff" GitHub user content.
 
-#### Version 1.14.94 (7/24/2016)
+### Version 1.14.94 (7/24/2016)
 
 * Global: Fix GitHub content regex.
 
-#### Version 1.14.93 (7/22/2016)
+### Version 1.14.93 (7/22/2016)
 
 * Diff: Add image preview background to diff view.
 * Global:
   * Include raw gist view. See [pull #355](https://github.com/StylishThemes/GitHub-Dark/pull/355).
   * Combine `@-moz-document` domains into a regexp.
 
-#### Version 1.14.92 (7/19/2016)
+### Version 1.14.92 (7/19/2016)
 
 * Global: Fix signed out comment style. See [pull #350](https://github.com/StylishThemes/GitHub-Dark/pull/350).
 * Readme: Add link to selected tab color style.
@@ -74,11 +91,11 @@
   * Use more specific icon selector (x3).
 * Contact: Fix side menu border.
 
-#### Version 1.14.91 (7/18/2016)
+### Version 1.14.91 (7/18/2016)
 
 * Global: Split out selected tab color into a separate repo/style.
 
-#### Version 1.14.90 (7/17/2016)
+### Version 1.14.90 (7/17/2016)
 
 * Global:
   * Set brown panels background-color to preserve background image on feed page. Fixes [issue #346](https://github.com/StylishThemes/GitHub-Dark/issues/346).
@@ -92,7 +109,7 @@
   * Remove user RSS icon background & set color. Fixes [issue #345](https://github.com/StylishThemes/GitHub-Dark/issues/345).
   * Darken `.atom` page feed button (in Firefox). Fixes [issue #346](https://github.com/StylishThemes/GitHub-Dark/issues/346).
 
-#### Version 1.14.89 (7/16/2016)
+### Version 1.14.89 (7/16/2016)
 
 * Global
   * Make it more apparent that `<details>` is clickable.
@@ -121,7 +138,7 @@
 * ZenHub: Style epic filter.
 * Readme: Add minor space to shield/io labels. See [pull #341](https://github.com/StylishThemes/GitHub-Dark/pull/341).
 
-#### Version 1.14.88 (7/5/2016)
+### Version 1.14.88 (7/5/2016)
 
 * Global:
   * Fix `<detail>` arrow in Firefox & include bugzilla link.
@@ -130,19 +147,19 @@
 * Help: Style version dropdown arrow. Fixes [issue #333](https://github.com/StylishThemes/GitHub-Dark/issues/333).
 * Organization: Style arrow in Settings > Billing overview. Fixes [issue #332](https://github.com/StylishThemes/GitHub-Dark/issues/332).
 
-#### Version 1.14.87 (6/21/2016)
+### Version 1.14.87 (6/21/2016)
 
 * Issues:
   * Add style to new hover class. See [issue #330](https://github.com/StylishThemes/GitHub-Dark/issues/330).
   * More fixes for new classes.
 * ZenHub: Update menu styling & some borders.
 
-#### Version 1.14.86 (6/18/2016)
+### Version 1.14.86 (6/18/2016)
 
 * Organizations: Fix header. Fixes [issue #329](https://github.com/StylishThemes/GitHub-Dark/issues/329).
 * Grunt: Update dependencies.
 
-#### Version 1.14.85 (6/16/2016)
+### Version 1.14.85 (6/16/2016)
 
 * Global:
   * Unify button colors for the edit box.
@@ -154,24 +171,24 @@
   * Fix pinned repo border.
   * More fixes to pinned repos.
 
-#### Version 1.14.84 (6/13/2016)
+### Version 1.14.84 (6/13/2016)
 
 * Code: Include code in diffs. Fixes [GitHub-Dark-Script/17](https://github.com/StylishThemes/GitHub-Dark-Script/issues/17).
 * Script: Add class for userscripts to invert elements.
 * Guides: Darken alert boxes.
 
-#### Version 1.14.83 (6/9/2016)
+### Version 1.14.83 (6/9/2016)
 
 * Join: Darken plan choices.
 * Feed: Darken placeholder border.
 * Integrations: Make selected filter text readable. Fixes [issue #327](https://github.com/StylishThemes/GitHub-Dark/issues/327).
 
-#### Version 1.14.82 (6/4/2016)
+### Version 1.14.82 (6/4/2016)
 
 * Help page: Improve blue box text visibility.
 * Upgrade plan: Darken table background. Fixes [issue #326](https://github.com/StylishThemes/GitHub-Dark/issues/326).
 
-#### Version 1.14.81 (6/3/2016)
+### Version 1.14.81 (6/3/2016)
 
 * Tools: Fix issue template checklist rendering. See [pull #322](https://github.com/StylishThemes/GitHub-Dark/pull/322); thanks [jawshooah](https://github.com/jawshooah)!
 * Account:
@@ -179,20 +196,20 @@
   * Fix hidden label for radio-boxes. See  [issue #323](https://github.com/StylishThemes/GitHub-Dark/issues/323).
 * Code: Add overflow-wrap to wrap code in Chrome. See [code-wrap issue #1](https://github.com/StylishThemes/GitHub-code-wrap/issues/1).
 
-#### Version 1.14.80 (5/30/2016)
+### Version 1.14.80 (5/30/2016)
 
 * Issues: Also fix the drag handle. See [issue #318](https://github.com/StylishThemes/GitHub-Dark/issues/318).
 * Ace: Fix search and replace boxes. Fixes [issue #320](https://github.com/StylishThemes/GitHub-Dark/issues/320).
 * Global: Fix emoji positioning bias. See [pull #319](https://github.com/StylishThemes/GitHub-Dark/pull/319); thanks [@SSARCandy](https://github.com/SSARCandy)!
 
-#### Version 1.14.79 (5/28/2016)
+### Version 1.14.79 (5/28/2016)
 
 * About: Add tab styling.
 * Settings: Darken Oauth border. See [issue #316](https://github.com/StylishThemes/GitHub-Dark/issues/316).
 * Issues: Fix hovered task group. Fixes [issue #318](https://github.com/StylishThemes/GitHub-Dark/issues/318).
 * Themes: Fix linter issue.
 
-#### Version 1.14.78 (5/24/2016)
+### Version 1.14.78 (5/24/2016)
 
 * Code: Make sure theme color applied to code view.
 * Themes:
@@ -201,18 +218,18 @@
   * Monokai: lots of tweaks, more purple.
   * Cobalt: Fix Cobalt strings.
 
-#### Version 1.14.77 (5/24/2016)
+### Version 1.14.77 (5/24/2016)
 
 * Themes: Monokai; make all strings match the quotes. See [GitHub-Dark-Script issue #14](StylishThemes/GitHub-Dark-Script/issues/14).
 
-#### Version 1.14.76 (5/24/2016)
+### Version 1.14.76 (5/24/2016)
 
 * Global:
   * Override "text-blue" style; mostly to fix [this userscript](https://github.com/Mottie/GitHub-userscripts/wiki/GitHub-image-preview).
   * Fix repository invitations; Fixes [issue #315](https://github.com/StylishThemes/GitHub-Dark/issues/315).
 * Themes: Monokai; make css strings match quotes. Fixes [GitHub-Dark-Script issue #14](StylishThemes/GitHub-Dark-Script/issues/14).
 
-#### Version 1.14.75 (5/21/2016)
+### Version 1.14.75 (5/21/2016)
 
 * Pull Requests: Add box shadow to dropdowns.
 * Discussions: Another attempt at centering reactions.
@@ -221,7 +238,7 @@
   * Optimize all PNGs for size.
   * Optimize all GIFs for size.
 
-#### Version 1.14.74 (5/19/2016)
+### Version 1.14.74 (5/19/2016)
 
 * User page: Fix info icon.
 * Discussions: Recenter reaction emoji in inline comments.
@@ -230,7 +247,7 @@
 * Settings: Fix border for access tokens.
 * Global: Restyle dropdown item background. Fixes [issue #312](https://github.com/StylishThemes/GitHub-Dark/issues/312).
 
-#### Version 1.14.73 (5/13/2016)
+### Version 1.14.73 (5/13/2016)
 
 * Global: Fix link buttons like "view more".
 * Issues: Style view more issues button.
@@ -248,7 +265,7 @@
 * ZenHub: Multiple card select styling.
 * Commits: Fix contributor counter.
 
-#### Version 1.14.72 (5/10/2016)
+### Version 1.14.72 (5/10/2016)
 
 * Frontpage: Style various things on the logged-out page.
 * Help:
@@ -258,7 +275,7 @@
   * Style explore signup dialog. See [pull #310](https://github.com/StylishThemes/GitHub-Dark/pull/310).
   * Style intro-shelf. See [pull #309](https://github.com/StylishThemes/GitHub-Dark/pull/309).
 
-#### Version 1.14.71 (5/5/2016) :dancer:
+### Version 1.14.71 (5/5/2016) :dancer:
 
 * Markdown: Fix quoted linked codeblocks.
 * Meta:
@@ -270,7 +287,7 @@
   * Fix a border.
   * Various fixes.
 
-#### Version 1.14.70 (4/29/2016)
+### Version 1.14.70 (4/29/2016)
 
 * Repo: Fixes for the fork popup.
 * Markdown: Tweak emoji centering fix to cover unicode emoji.
@@ -279,20 +296,20 @@
 * Global: Remove markdown table border.
 * Grunt: Update dependencies.
 
-#### Version 1.14.69 (4/24/2016)
+### Version 1.14.69 (4/24/2016)
 
 * ZenHub: Tweak repo switcher button & fix border in issue cards.
 * Discussions: Color tweaks.
 * Issues: Add background to reactions filter dropdown hover.
 
-#### Version 1.14.68 (4/14/2016)
+### Version 1.14.68 (4/14/2016)
 
 * Repo:
   * Fix focus outline on https/ssh selector.
   * Add pull request link styling.
 * Pull Request: Add verified tooltip arrow style. Fixes [issue #306](https://github.com/StylishThemes/GitHub-Dark/issues/306).
 
-#### Version 1.14.67 (4/10/2016)
+### Version 1.14.67 (4/10/2016)
 
 * Help: Add search autocomplete styling.
 * Settings: Keys Add border style to key badge.
@@ -301,12 +318,12 @@
 * Pull Requests: Add backgrounds to small badges.
 * Grunt: update dependencies.
 
-#### Version 1.14.66 (4/4/2016)
+### Version 1.14.66 (4/4/2016)
 
 * Settings: Webhooks - style item border.
 * ZenHub: Add style for Epic functionality.
 
-#### Version 1.14.65 (4/1/2016)
+### Version 1.14.65 (4/1/2016)
 
 * Global:
   * Add selected dropdown item hover style.
@@ -320,7 +337,7 @@
 * ZenHub: Remove upload selector.
 * Readme: Misc updates.
 
-#### Version 1.14.64 (3/24/2016)
+### Version 1.14.64 (3/24/2016)
 
 * Global:
   * Tweak Jupyter graphs and GeoJSON maps. See [issue #297](https://github.com/StylishThemes/GitHub-Dark/issues/297).
@@ -342,13 +359,13 @@
 * ZenHub: Switch repo button tweaks x2. Fixes [issue #303](https://github.com/StylishThemes/GitHub-Dark/issues/303).
 * Grunt: Update stylelint rules for version 5. See [pull #300](https://github.com/StylishThemes/GitHub-Dark/pull/300); thanks [rayrutjes](https://github.com/rayrutjes)!
 
-#### Version 1.14.63 (3/21/2016)
+### Version 1.14.63 (3/21/2016)
 
 * Gist: Style banner seen when logged out.
 * Global: Color the top loading bar.
 * Jupyter: Adjust image color to more closely match original. Fixes [issue #297](https://github.com/StylishThemes/GitHub-Dark/issues/297).
 
-#### Version 1.14.62 (3/20/2016)
+### Version 1.14.62 (3/20/2016)
 
 * Notifications: Fix notificiation settings button border.
 * Diff: Fix jumping toolbar.
@@ -357,7 +374,7 @@
   * Style fixes to icon & switch boards popup.
   * Style toolbar icon - for [toggle meta button](https://github.com/Mottie/ZenHub-userscripts) userscript.
 
-#### Version 1.14.61 (3/15/2016)
+### Version 1.14.61 (3/15/2016)
 
 * Global: More button tweaks.
 * Diff:
@@ -366,7 +383,7 @@
   * Fix top notice.
 * Grunt: update dependencies.
 
-#### Version 1.14.60 (3/15/2016)
+### Version 1.14.60 (3/15/2016)
 
 * Issues:
   * Add blue background to own reactions.
@@ -380,14 +397,14 @@
   * Style project showcases.
   * Help: remove link background.
 
-#### Version 1.14.59 (3/10/2016)
+### Version 1.14.59 (3/10/2016)
 
 * Issues:
   * Handle reaction image borders.
   * Add reactions backgrounds.
   * Fix reaction menu arrow.
 
-#### Version 1.14.58 (3/5/2016)
+### Version 1.14.58 (3/5/2016)
 
 * Gist: Fix user actions.
 * Readme: Fix broken link. See [pull #291](https://github.com/StylishThemes/GitHub-Dark/pull/291); thanks [liquiddandruff](https://github.com/liquiddandruff)!
@@ -395,13 +412,13 @@
   * Add pre-commit run lint.
   * Update dependencies.
 
-#### Version 1.14.57 (2/27/2016)
+### Version 1.14.57 (2/27/2016)
 
 * Themes: Properly add escapes to css selectors.
 * Demo: Fix url to Obsidian theme.
 * Frontpage: Fix repo tabs.
 
-#### Version 1.14.56 (2/27/2016)
+### Version 1.14.56 (2/27/2016)
 
 * Readme:
   * Make syntax highlighting demo link more obvious.
@@ -412,7 +429,7 @@
   * Fix class for code type tweaks in various themes. Note: These tweaks currently *only work* on [wiki pages](https://github.com/StylishThemes/GitHub-Dark/wiki/Highlighting). Main files &
     diffs do no include the "highlight-source-..." code type class name (e.g. "highlight-source-css")!
 
-#### Version 1.14.55 (2/24/2016)
+### Version 1.14.55 (2/24/2016)
 
 * Issues: Fix comment icon on commentless issues.
 * Comments:
@@ -428,7 +445,7 @@
 * Add support for [github-canned-responses](https://github.com/notwaldorf/github-canned-responses) addon.
 * GHD Readme: Reorganized a bit.
 
-#### Version 1.14.54 (2/20/2016)
+### Version 1.14.54 (2/20/2016)
 
 * Global:
   * Darker green boxes + tweak.
@@ -440,7 +457,7 @@
   * Fix misaligned issue close icon.
 * ZenHub + Octotree: Fix expanded boards toolbar position.
 
-#### Version 1.14.53 (2/18/2016)
+### Version 1.14.53 (2/18/2016)
 
 * Global:
   * Clean up fixes for GitHub bugs.
@@ -469,7 +486,7 @@
   * Optimize wiki and screenshots PNGs.
   * Add issue template (experimental).
 
-#### Version 1.14.52 (2/13/2016)
+### Version 1.14.52 (2/13/2016)
 
 * ZenHub:
   * Use base color on hover of pipeline options.
@@ -482,7 +499,7 @@
 * Issues: Fix sidebar going off-screen in Firefox.
 * Blog: Use at-rule to scope position: sticky.
 
-#### Version 1.14.51 (2/10/2016)
+### Version 1.14.51 (2/10/2016)
 
 * Global: Fix disabled outline buttons hover.
 * User Page: Better contrast on the calendar. Fixes [issue #286](https://github.com/StylishThemes/GitHub-Dark/issues/286).
@@ -496,7 +513,7 @@
   * Build `AUTHORS` file using shell script.
   * Bump dependencies.
 
-#### Version 1.14.50 (2/4/2016)
+### Version 1.14.50 (2/4/2016)
 
 * Global: Change default background.
 * ZenHub: Invert updated ZenHub icons.
@@ -510,11 +527,11 @@
 * Gist: Fix logo color.
 * Script: Add GHD Script class for styling (icon active matching base color).
 
-#### Version 1.14.49 (1/31/2016)
+### Version 1.14.49 (1/31/2016)
 
 * Global: Fix OS X emoji invert; see [issue #283](https://github.com/StylishThemes/GitHub-Dark/issues/283).
 
-#### Version 1.14.48 (1/31/2016)
+### Version 1.14.48 (1/31/2016)
 
 * Global (see [issue #283](https://github.com/StylishThemes/GitHub-Dark/issues/283)):
   * Exclude more hard-to-read unicode codepoints.
@@ -525,7 +542,7 @@
   * Fix style, add comment.
   * Apply invert only to unicode fallback images.
 
-#### Version 1.14.47 (1/30/2016)
+### Version 1.14.47 (1/30/2016)
 
 * Stylelint: Add some rules and fix errors.
 * Build:
@@ -533,7 +550,7 @@
   * Reformat dotfiles.
 * Global: Exclude hard-to-read unicode codepoints. Fixes [issue #283](https://github.com/StylishThemes/GitHub-Dark/issues/283).
 
-#### Version 1.14.46 (1/27/2016)
+### Version 1.14.46 (1/27/2016)
 
 * Code: Make line highlight work better with themes.
 * Global:
@@ -549,7 +566,7 @@
   * Fix broadcast icon.
   * Match news box color to primary color.
 
-#### Version 1.14.45 (1/25/2016)
+### Version 1.14.45 (1/25/2016)
 
 * Grunt:
   * Update dependencies.
@@ -557,7 +574,7 @@
 * Readme: Add note about GitHub Commit Limit style.
 * Code: Remove code wrap style.
 
-#### Version 1.14.44 (1/24/2016)
+### Version 1.14.44 (1/24/2016)
 
 * Grunt: Fix scripts.
 * Markdown: Fix quoted bold text color.
@@ -565,7 +582,7 @@
 * Pull requests: Fixes for the command line help.
 * Discussions: Fix reference colors.
 
-#### Version 1.14.43 (1/20/2016)
+### Version 1.14.43 (1/20/2016)
 
 * Gist: Various fixes on 'Forks' tab.
 * News feed: Fix code blocks.
@@ -578,7 +595,7 @@
   * Tweak tab octicon color.
 * ZenHub: Darken issue popup header.
 
-#### Version 1.14.42 (1/16/2016)
+### Version 1.14.42 (1/16/2016)
 
 * Global: Add table-list background.
 * Options: Fix authorized application color.
@@ -586,25 +603,25 @@
 * Twilight: Darker base code color.
 * Issues: Fix milestone name hover.
 
-#### Version 1.14.41 (1/13/2016)
+### Version 1.14.41 (1/13/2016)
 
 * Readme: move script to new line.
 * Discussions: Update timeline line hack.
 * Issues: Fix meta octicons.
 * Global: Fix octicon buttons.
 
-#### Version 1.14.40 (1/4/2016)
+### Version 1.14.40 (1/4/2016)
 
 * Wiki: Darken "Edit Mode" dropdown.
 * Global: Add missing disabled button styling.
 * Twilight theme: Fix overly bright `<pre>` contents.
 * Readme: Add link to [GitHub-Dark-Script](https://github.com/StylishThemes/GitHub-Dark-Script).
 
-#### Version 1.14.39 (1/1/2016)
+### Version 1.14.39 (1/1/2016)
 
 * Repo: Fix border of recently pushed branches, fixes [issue #280](https://github.com/StylishThemes/GitHub-Dark/issues/280).
 
-#### Version 1.14.38 (1/1/2016)
+### Version 1.14.38 (1/1/2016)
 
 * ZenHub:
   * More style tweaks.
@@ -616,11 +633,11 @@
 * Pull Requests: Make contributing notice box blue.
 * Grunt: Add code-wrap option. See [issue #277](https://github.com/StylishThemes/GitHub-Dark/issues/277).
 
-#### Version 1.14.37 (12/31/2015)
+### Version 1.14.37 (12/31/2015)
 
 * ZenHub: Fix pipeline icon colors.
 
-#### Version 1.14.36 (12/27/2015)
+### Version 1.14.36 (12/27/2015)
 
 * Global: Make scrollbar thumb slightly transparent - allows search result lines to be seen (Chrome).
 * Notifications: Fix indicator style.
@@ -629,7 +646,7 @@
   * Add API highlighting to Twilight.
   * Modified all Jupyter themes to include GitHub API pages.
 
-#### Version 1.14.35 (12/21/2015)
+### Version 1.14.35 (12/21/2015)
 
 * Script:
   * Add focus style for options panel.
@@ -647,13 +664,13 @@
   * More TOC tweaks.
 * Global: Darken webkit scrollbar corners. See [pull #273](https://github.com/StylishThemes/GitHub-Dark/pull/273); thanks [mmizutani](https://github.com/mmizutani)!
 
-#### Version 1.14.34 (12/20/2015) :christmas_tree:
+### Version 1.14.34 (12/20/2015) :christmas_tree:
 
 * Octotree: Update style.
 * Diff: Update colored diff blocks.
 * Repo: Make recently pushed box blue.
 
-#### Version 1.14.33 (12/17/2015)
+### Version 1.14.33 (12/17/2015)
 
 * Diff: Fix edit button.
 * Discussions: Fix commit hash hover.
@@ -661,12 +678,12 @@
 * Commit log: Make avatar child background transparent.
 * Code: disable code wrap with body.nowrap class.
 
-#### Version 1.14.32 (12/13/2015)
+### Version 1.14.32 (12/13/2015)
 
 * Issues: Fix text color in travis status.
 * Global: Darken scrollbars & add hover style. Thanks [@mmizutani](https://github.com/mmizutani)!
 
-#### Version 1.14.31 (12/5/2015)
+### Version 1.14.31 (12/5/2015)
 
 * Organizations:
   * Fix members table background.
@@ -682,7 +699,7 @@
 * Pulse: Tweak summary box hover effect.
 * GitHub-Dark: Remove GitHub diff examples from [archived pygments demo](https://stylishthemes.github.io/GitHub-Dark/archived/).
 
-#### Version 1.14.30 (11/29/2015)
+### Version 1.14.30 (11/29/2015)
 
 * Readme: Update screenshot.
 * Global:
@@ -695,7 +712,7 @@
 * Discussions: Fix timeline icons.
 * Issues: Restore background for issue list.
 
-#### Version 1.14.29 (11/26/2015)
+### Version 1.14.29 (11/26/2015)
 
 * Frontpage: make pagination button match base color.
 * Options:
@@ -707,20 +724,20 @@
 * Gist: Fix meta links hover effect.
 * Markdown: Ensure links are always colored correctly. See [issue #268](https://github.com/StylishThemes/GitHub-Dark/issues/268).
 
-#### Version 1.14.28 (11/21/2015)
+### Version 1.14.28 (11/21/2015)
 
 * Frontpage:
   * Style pagination button. Fixes [issue #265](https://github.com/StylishThemes/GitHub-Dark/issues/265).
   * Fix pagination spinner. Fixes [issue #265](https://github.com/StylishThemes/GitHub-Dark/issues/265).
 * New repos: Fix repository meta/description.
 
-#### Version 1.14.27 (11/18/2015)
+### Version 1.14.27 (11/18/2015)
 
 * New repos:
   * Style feature panel.
   * Various tweaks.
 
-#### Version 1.14.26 (11/17/2015)
+### Version 1.14.26 (11/17/2015)
 
 * Organizations: Fix secret teams label & tweak colors.
 * Add GitHub new tab design styling. See [pull #264](https://github.com/StylishThemes/GitHub-Dark/pull/264); thanks [mkoch227](https://github.com/mkoch227)!
@@ -728,7 +745,7 @@
   * Update dependencies.
   * Add quotes to all data-uri & apply modified perfectionist.
 
-#### Version 1.14.25 (11/15/2015)
+### Version 1.14.25 (11/15/2015)
 
 * Gist
   * Tweak search box color for 'no result'.
@@ -736,11 +753,11 @@
 * Discussion: Fix 'Show outdated diff'.
 * Settings: Fixed Leave button. See [pull #258](https://github.com/StylishThemes/GitHub-Dark/pull/258).
 
-#### Version 1.14.24 (11/6/2015)
+### Version 1.14.24 (11/6/2015)
 
 * ZenHub: Style updates & icon changes.
 
-#### Version 1.14.23 (10/31/2015)
+### Version 1.14.23 (10/31/2015)
 
 * ZenHub:
   * Add to do item selector.
@@ -752,52 +769,52 @@
   * Darkerize commit meta (Enterprise). See [pull #260](https://github.com/StylishThemes/GitHub-Dark/pull/260); thanks [jucrouzet](https://github.com/jucrouzet)!
 * User page: Fix Halloween colors in contribution calendar. See [issue #261](https://github.com/StylishThemes/GitHub-Dark/issues/261).
 
-#### Version 1.14.22 (10/19/2015)
+### Version 1.14.22 (10/19/2015)
 
 * Download: Fix backgrounds.
 * Frontpage: Fix jobs promotion text.
 * ZenHub: Add todo element & page styling.
 
-#### Version 1.14.21 (10/14/2015)
+### Version 1.14.21 (10/14/2015)
 
 * Files:
   * Adapt to latest class name change.
   * Fix non-anchor user names.
 * Build: update dependencies.
 
-#### Version 1.14.20 (10/14/2015)
+### Version 1.14.20 (10/14/2015)
 
 * Files:
   * Clean up and tweak new commit tease.
   * Fix file contributor panel (again).
   * More tweaks to commit tease.
 
-#### Version 1.14.19 (10/13/2015)
+### Version 1.14.19 (10/13/2015)
 
 * File blob:
   * Style tease contributors.
   * Make tease sha & message grey & darken contrib.
   * See [issue #257](https://github.com/StylishThemes/GitHub-Dark/issues/257).
 
-#### Version 1.14.18 (10/13/2015)
+### Version 1.14.18 (10/13/2015)
 
 * Markdown: Invert 'zzz' emoji.
 * Repo: style commit teaser. Fixes [issue #257](https://github.com/StylishThemes/GitHub-Dark/issues/257).
 
-#### Version 1.14.17 (10/12/2015)
+### Version 1.14.17 (10/12/2015)
 
 * Markdown:
   * Force transparent background on emojis.
   * Use transparent background on all img tags.
 
-#### Version 1.14.16 (10/10/2015)
+### Version 1.14.16 (10/10/2015)
 
 * Blame: Fix heat colors.
 * Gist: Various fixes to own gist list.
 * Code: Simplify tab-size selector.
 * ZenHub: Add & update styles for pipeline options.
 
-#### Version 1.14.15 (9/25/2015)
+### Version 1.14.15 (9/25/2015)
 
 * Discussions:
   * Fix comment box error message.
@@ -809,7 +826,7 @@
 * User page: Fix contribution calendar highlight.
 * Traffic graph: Fix GitHub favicon.
 
-#### Version 1.14.14 (9/8/2015)
+### Version 1.14.14 (9/8/2015)
 
 * Code:
   * Enable experimental wrapping.
@@ -827,12 +844,12 @@
 * Organizations: Some fixes for migration pages.
 * Demo: use protocol relative urls.
 
-#### Version 1.14.13 (9/2/2015)
+### Version 1.14.13 (9/2/2015)
 
 * Diff: Image slider..
 * Files: Style new hover highlight.
 
-#### Version 1.14.12 (8/22/2015)
+### Version 1.14.12 (8/22/2015)
 
 * Update support files:
   * Add updated screenshot to readme.
@@ -853,7 +870,7 @@
 * New repo: Fix clone buttons.
 * Grunt build: move perfectionist to devDeps, update deps
 
-#### Version 1.14.11 (8/19/2015)
+### Version 1.14.11 (8/19/2015)
 
 * Build:
   * Add perfectionist to build to allow reformatting of selectors (use `grunt clean` to reformat).
@@ -862,7 +879,7 @@
 * Pull requests: fix a white border in teh checks box.
 * Discussions: Fix a multicolored header.
 
-#### Version 1.14.10 (8/5/2015)
+### Version 1.14.10 (8/5/2015)
 
 * Readme: Better theme table.
 * Discussions: Fix triangle beside avatars.
@@ -876,7 +893,7 @@
 * Branches: Flat footer background.
 * Build: include updated build option.
 
-#### Version 1.14.9 (7/30/2015)
+### Version 1.14.9 (7/30/2015)
 
 * Organization:
   * Darken selected tab top border. See [issue #247](https://github.com/StylishThemes/GitHub-Dark/issues/247).
@@ -884,7 +901,7 @@
 * Diff: Fix GeoJSON diffs. See [issue #242](https://github.com/StylishThemes/GitHub-Dark/issues/242)
 * Pull requests: Update branch action class. Fixes [issue #249](https://github.com/StylishThemes/GitHub-Dark/issues/249).
 
-#### Version 1.14.8 (7/27/2015)
+### Version 1.14.8 (7/27/2015)
 
 * Comments: Fix commit SHA.
 * Pull requests: Fix various status text colors.
@@ -893,17 +910,17 @@
 * Organization: add organization tab styling. Fixes [issue #247](https://github.com/StylishThemes/GitHub-Dark/issues/247).
 * Repo: Branch dropdown selector - make Tags tab text white. Fixes [issue #248](https://github.com/StylishThemes/GitHub-Dark/issues/248).
 
-#### Version 1.14.7 (7/26/2015)
+### Version 1.14.7 (7/26/2015)
 
 * Themes: make invalid code styling more readable.
 * Demo: update HTML in diff examples.
 * Grunt: fix tab-size string replacement
 
-#### Version 1.14.6 (7/26/2015)
+### Version 1.14.6 (7/26/2015)
 
 * Notifications: correct closed issue icon color. Fixes [issue #245](https://github.com/StylishThemes/GitHub-Dark/issues/245).
 
-#### Version 1.14.5 (7/25/2015)
+### Version 1.14.5 (7/25/2015)
 
 * Graphs:
   * Brighten highlight on contribution graph. Fixes [issue #241](https://github.com/StylishThemes/GitHub-Dark/issues/241).
@@ -926,14 +943,14 @@
 * GeoJSON map styling (darken). Fixes [issue #242](https://github.com/StylishThemes/GitHub-Dark/issues/242).
 * Maintenance: remove all empty lines.
 
-#### Version 1.14.4 (7/20/2015)
+### Version 1.14.4 (7/20/2015)
 
 * Themes: Fix an issue with backgrounds in notebook renders.
 * Pull requests:
  * Fix merge form on Windows.
  * Fix border on pull request checks.
 
-#### Version 1.14.3 (7/15/2015)
+### Version 1.14.3 (7/15/2015)
 
 * Global search: word result highlight for code & users. Fixes [issue #238](https://github.com/StylishThemes/GitHub-Dark/issues/238).
 * Build
@@ -942,14 +959,14 @@
   * Disable cleancss advanced optimization for userstyle minified file (not currently being used).
 * Update "Industrial Mono Clear" theme on userstyles.
 
-#### Version 1.14.2 (7/14/2015)
+### Version 1.14.2 (7/14/2015)
 
 * Change default tab size to `2` (this does not effect the userstyle).
 * Diff: Fix table change backgrounds. Fixes [issue #236](https://github.com/StylishThemes/GitHub-Dark/issues/236).
 * User page: Fix 'Block User' link.
 * Added new theme "Industrial Mono Clear" by [beefmaster](https://github.com/beefmaster).
 
-#### Version 1.14.1 (7/12/2015)
+### Version 1.14.1 (7/12/2015)
 
 * Issues: Fix sidebar tooltip z-index.
 * Diff:
@@ -958,7 +975,7 @@
 * Gist: Fix line number background on revisions.
 * ZenHub: Vote button highlighting.
 
-#### Version 1.14.0 (7/3/2015)
+### Version 1.14.0 (7/3/2015)
 
 * Readme: add links to Octotree & ZenHub.
 * Diffs:
@@ -978,7 +995,7 @@
 * Build: update devDependencies.
 * User page: Fix member badge color.
 
-#### Version 1.13.5 (6/22/2015)
+### Version 1.13.5 (6/22/2015)
 
 * ZenHub
   * Add missing `!important` flag.
@@ -987,12 +1004,12 @@
 * Milestones: expand link style.
 * Top menu (create new & profile) hover styling.
 
-#### Version 1.13.4 (6/20/2015)
+### Version 1.13.4 (6/20/2015)
 
 * Code: add custom hover color over diff lines.
 * ZenHub: style updates.
 
-#### Version 1.13.3 (6/13/2015)
+### Version 1.13.3 (6/13/2015)
 
 * Repo View: Fix branch action icons.
 * Sidebar: Hide icons when loader is shown.
@@ -1000,12 +1017,12 @@
   * Dropdown menu tweaks.
   * Make dropdown shadow a bit more apparent.
 
-#### Version 1.13.2 (5/31/2015)
+### Version 1.13.2 (5/31/2015)
 
 * Fix pull request icon color.
 * Issues: fix a white border.
 
-#### Version 1.13.1 (5/21/2015)
+### Version 1.13.1 (5/21/2015)
 
 * Themes:
   * Fix css error.
@@ -1017,7 +1034,7 @@
   * Tweak coupon form.
 * Global: Fix clone input test color.
 
-#### Version 1.13.0 (5/15/2015)
+### Version 1.13.0 (5/15/2015)
 
 * Add Jupyter notebook support
   * Style fixes
@@ -1036,7 +1053,7 @@
 * Status page: use high-res spinner.
 * Markdown: Fix links in code tags.
 
-#### Version 1.12.8 (5/8/2015)
+### Version 1.12.8 (5/8/2015)
 
 * ZenHub: give card content some contrast.
 * Discussions
@@ -1046,7 +1063,7 @@
 * Gist: add search results styling. Fixes [issue #231](https://github.com/StylishThemes/GitHub-Dark/issues/231).
 * Fix typo in class name for yellow flash message. Thanks [roblabla](https://github.com/roblabla)! [pull #232](https://github.com/StylishThemes/GitHub-Dark/pull/232).
 
-#### Version 1.12.7 (5/5/2015)
+### Version 1.12.7 (5/5/2015)
 
 * Various tweaks to code blocks in markdown.
 * More tweaks to code block backgrounds.
@@ -1056,25 +1073,25 @@
   * Applied to repo, blog & gists.
 * Organizations: fix team member ellipsis.
 
-#### Version 1.12.6 (4/26/2015)
+### Version 1.12.6 (4/26/2015)
 
 * Discussion: Fix merge PR form.
 * Themes: Add `!important` to chaos theme. Fixes [issue #](https://github.com/StylishThemes/GitHub-Dark/issues/229).
 
-#### Version 1.12.5 (4/23/2015)
+### Version 1.12.5 (4/23/2015)
 
 * Markdown: Fix new `<a>` tags in content.
 * Fix some more gist buttons and 2-factor-auth page.
 * Code: Fix default text colors in some cases. Fixes [issue #228](https://github.com/StylishThemes/GitHub-Dark/issues/228).
 
-#### Version 1.12.4 (4/18/2015)
+### Version 1.12.4 (4/18/2015)
 
 * Global:
   * Unify rule color.
   * Add background attachment fixed. Fixes [issue #226](https://github.com/StylishThemes/GitHub-Dark/issues/226).
 * Labels: fix editor background style & add box shadow.
 
-#### Version 1.12.3 (4/15/2015)
+### Version 1.12.3 (4/15/2015)
 
 * Organizations:
   * Fix admin member label.
@@ -1082,7 +1099,7 @@
 * Network graph: minor fixes to keyboard shortcuts.
 * Gists: Fix some gist buttons that didn't receive styles. Fixes [issue #225](https://github.com/StylishThemes/GitHub-Dark/issues/225).
 
-#### Version 1.12.2 (4/8/2015)
+### Version 1.12.2 (4/8/2015)
 
 * Fix inline code in frontpage feed. Fixes [issue #223](https://github.com/StylishThemes/GitHub-Dark/issues/223).
 * Gist: Fix comment actions.
@@ -1093,7 +1110,7 @@
 * Global: Slightly brighter hover highlights.
 * Add missing selector on Repositories page. Thanks [iJunkie22](https://github.com/iJunkie22) ([pull request #224](https://github.com/StylishThemes/GitHub-Dark/pull/224))!
 
-#### Version 1.12.1 (4/3/2015)
+### Version 1.12.1 (4/3/2015)
 
 * Image preview: remove double border.
 * File history: fix breadcrumb color.
@@ -1103,7 +1120,7 @@
 * Discussions: Fix speech bubble arrow colors.
 * Darkened the 'private' label in the repo list ([pull #222](https://github.com/StylishThemes/GitHub-Dark/pull/222)); thanks [EvanDarwin](https://github.com/EvanDarwin)!
 
-#### Version 1.12.0 (3/26/2015)
+### Version 1.12.0 (3/26/2015)
 
 * Global
   * Fix disabled buttons.
@@ -1120,7 +1137,7 @@
 * Milestones: Date selector tweaks.
 * Front page: Tweak 'More' link.
 
-#### Version 1.11.24 (3/21/2015)
+### Version 1.11.24 (3/21/2015)
 
 * Commits:
   * Remove box shadow from avatar childs.
@@ -1136,7 +1153,7 @@
 * Gist: Fix buttons by re-adding `.button` [#220](https://github.com/StylishThemes/GitHub-Dark/issues/220).
 * Pull request: Add padding to bottom info box.
 
-#### Version 1.11.23 (3/20/2015)
+### Version 1.11.23 (3/20/2015)
 
 * Global:
   * Buttons tweaks galore!
@@ -1149,7 +1166,7 @@
   * Button tweaks.
   * The save option button was not styled on purpose. Simply adding a "btn" class name would style it ([pull request submitted](https://github.com/buunguyen/octotree/pull/162)).
 
-#### Version 1.11.22 (3/19/2015)
+### Version 1.11.22 (3/19/2015)
 
 * Repo:
   * '(+) Create new file here' styling.
@@ -1165,7 +1182,7 @@
 * Breadcrumb: file name styling.
 * Diff: Fix non-expandable expander hover.
 
-#### Version 1.11.21 (3/17/2015) :four_leaf_clover:
+### Version 1.11.21 (3/17/2015) :four_leaf_clover:
 
 * Labels: Tweak text colors, fix labels on pull request overview.
 * Add Monaco to font stack.
@@ -1175,7 +1192,7 @@
 * Branches: Fix border on multiple recently touched branches.
 * Twilight: Remove bold from JS regexes.
 
-#### Version 1.11.20 (3/5/2015)
+### Version 1.11.20 (3/5/2015)
 
 * Global: style raw urls - see [issue #214](https://github.com/StylishThemes/GitHub-Dark/issues/214).
 * File:
@@ -1184,7 +1201,7 @@
 * Help: Fix search bottom border.
 * Repo: Use filters on language colors - see [issue #68](https://github.com/StylishThemes/GitHub-Dark/issues/68).
 
-#### Version 1.11.19 (2/22/2015)
+### Version 1.11.19 (2/22/2015)
 
 * Blame: heat map update
 * Help
@@ -1196,7 +1213,7 @@
   * Fix cutoff message
   * Fix warning flash
 
-#### Version 1.11.18 (2/17/2015)
+### Version 1.11.18 (2/17/2015)
 
 * Discussions
   * Slightly brighter toggle buttons.
@@ -1220,7 +1237,7 @@
 * File: More fixes for new headers.
 * Gist: Fix header.
 
-#### Version 1.11.17 (2/12/2015)
+### Version 1.11.17 (2/12/2015)
 
 * Add custom code fonts. Fixes [issue #210](https://github.com/StylishThemes/GitHub-Dark/issues/210).
 * Markdown:
@@ -1235,7 +1252,7 @@
   * Update travis checkmark success & failure.
   * Update travis icon for error.
 
-#### Version 1.11.16 (2/8/2015)
+### Version 1.11.16 (2/8/2015)
 
 * Gist: fix row highlight background.
 * Move _custom-theme-template.css file.
@@ -1246,7 +1263,7 @@
   * Fix onion diff slider, fix iframe boarder radii.
 * OAuth page: Fix organization access box.
 
-#### Version 1.11.15 (1/30/2015)
+### Version 1.11.15 (1/30/2015)
 
 * Markdown
   * Remove extra line on inline code boxes.
@@ -1258,7 +1275,7 @@
   * Fix "x" links.
 * Readme: Rename to ".md".
 
-#### Version 1.11.14 (1/23/2015)
+### Version 1.11.14 (1/23/2015)
 
 * Global: Unify branch tags.
 * ZenHub: vote button style applied to proper element.
@@ -1274,7 +1291,7 @@
 * Issues: style unread issues indicator.
 * User page: Fix a border color.
 
-#### Version 1.11.13 (1/18/2015)
+### Version 1.11.13 (1/18/2015)
 
 * Repo list: Participation graph changed from canvas to svg.
 * Pull requests: Remove background on branch message
@@ -1283,7 +1300,7 @@
   * Update vote & upload target styling
   * Style dragged issue placeholder.
 
-#### Version 1.11.12 (1/13/2015)
+### Version 1.11.12 (1/13/2015)
 
 * Readme:
   * Add link to Safari Stylish extension.
@@ -1293,7 +1310,7 @@
 * Add [ZenHub](https://www.zenhub.io/) styling.
 * Fix background colors for GitHub enterprise. Fixes [issue #205](https://github.com/StylishThemes/GitHub-Dark/issues/205); thanks [chimericdream](https://github.com/chimericdream)!
 
-#### Version 1.11.11 (1/10/2015)
+### Version 1.11.11 (1/10/2015)
 
 * Pull request:
   * Fix range editor background
@@ -1301,7 +1318,7 @@
 * Merge dark borders to `#383838`, tweak build status
 * Add documentation on how to [manually install this style](https://github.com/StylishThemes/GitHub-Dark/wiki/Install). Fixes [issue #204](https://github.com/StylishThemes/GitHub-Dark/issues/204).
 
-#### Version 1.11.10 (1/3/2015)
+### Version 1.11.10 (1/3/2015)
 
 * Releases:
   * Fix big expander dots and tag dates
@@ -1310,14 +1327,14 @@
 * Discussions: Fix travis status bubble border and icon background
 * Help: Fix search box icon
 
-#### Version 1.11.9 (12/31/2014)
+### Version 1.11.9 (12/31/2014)
 
 * Theme: Fix Twilight markdown heading text color
 * Diff: Remove forced border from suppressed diff
 * Organization: Add invitation banner styling
 * Notifications: Selected notification item styling color matches base color
 
-#### Version 1.11.8 (12/22/2014)
+### Version 1.11.8 (12/22/2014)
 
 * Contrib calendar
   * Highlighted selected dates
@@ -1327,13 +1344,13 @@
   * Add tag badge
   * Update screenshot
 
-#### Version 1.11.7 (12/17/2014)
+### Version 1.11.7 (12/17/2014)
 
 * Diffs: Change tab-size to user preference.
 * Contribution calendar & heat map colors now use the base color.
 * :christmas_tree: And Happy Holidays! :christmas_tree:
 
-#### Version 1.11.6 (12/5/2014)
+### Version 1.11.6 (12/5/2014)
 
 * Themes
   * Readme updated to show fully supported themes.
@@ -1351,7 +1368,7 @@
 * Gist: Fix diff line counters
 * Releases: Fix upload file box
 
-#### Version 1.11.5 (11/28/2014)
+### Version 1.11.5 (11/28/2014)
 
 * Readme: fix plaintext readme background.
 * Settings: fix delete buttons.
@@ -1366,7 +1383,7 @@
   * Idle Fingers theme now fully supported.
   * Pastel on Dark theme now fully supported.
 
-#### Version 1.11.4 (11/24/2014)
+### Version 1.11.4 (11/24/2014)
 
 * Themes:
   * Update custom theme template
@@ -1376,7 +1393,7 @@
 * Gist: fix "View gist" button
 * Developer: Few tweaks/fixes
 
-#### Version 1.11.3 (11/21/2014)
+### Version 1.11.3 (11/21/2014)
 
 * Global:
   * Fix ellipsis button.
@@ -1411,7 +1428,7 @@
   * Fix background colors on code blocks in markdown.
   * Thanks [chimericdream](https://github.com/chimericdream) for contributing!
 
-#### Version 1.11.2 (11/15/2014)
+### Version 1.11.2 (11/15/2014)
 
 * Themes
   * Add full Twilight theme syntax highlighting support
@@ -1427,14 +1444,14 @@
   * Not all syntax highlighting themes are supported for code views! So far only Twilight & Solarized Dark themes are fully supported.
 * Gist: Fix code view hover highlight
 
-#### Version 1.11.1 (11/13/2014)
+### Version 1.11.1 (11/13/2014)
 
 * Userstyles has increased its size limit to 200k!
   * Language colors: removed and restored to get it under 100k
   * Shadow: text & box shadow selectors modified then restored.
 * Diffs: #181818 background.
 
-#### Version 1.11.0 (11/12/2014)
+### Version 1.11.0 (11/12/2014)
 
 * Themes
   * Archived pygments themes as GitHub is no longer using Pygments.
@@ -1447,7 +1464,7 @@
 * Ace Editor: Add, but later reverted update to background & keyword style in lieu of adding Ace theme support. See [issue #196](https://github.com/StylishThemes/GitHub-Dark/issues/196).
 * Filter lists: Fix count color on selected item.
 
-#### Version 1.10.6 (11/8/2014)
+### Version 1.10.6 (11/8/2014)
 
 * Themes
   * Added missing style to all theme files. Fixes [issue #195](https://github.com/StylishThemes/GitHub-Dark/issues/195).
@@ -1455,7 +1472,7 @@
   * Added 15 (dark only) themes from https://github.com/idleberg/base16-pygments.
 * Repo: Modify .editorconfig to set a root & only apply to css.
 
-#### Version 1.10.5 (11/6/2014)
+### Version 1.10.5 (11/6/2014)
 
 * Blame: darken line numbers cell.
 * Diff: Fix expander colors.
@@ -1468,11 +1485,11 @@
 * Gist: Fix file icon.
 * Add .editorconfig file.
 
-#### Version 1.10.4 (10/29/2014)
+### Version 1.10.4 (10/29/2014)
 
 * Side navigation: add back sunken-menu-contents selector for gist pages. See [issue #191](https://github.com/StylishThemes/GitHub-Dark/issues/191)
 
-#### Version 1.10.3 (10/29/2014)
+### Version 1.10.3 (10/29/2014)
 
 * Global:
   * Fix clipboard button color
@@ -1485,7 +1502,7 @@
 * Gist: fix background on gist file.
 * Side navigation, update styling. Fixes [issue #191](https://github.com/StylishThemes/GitHub-Dark/issues/191).
 
-#### Version 1.10.2 (10/25/2014)
+### Version 1.10.2 (10/25/2014)
 
 * Repo view: remove breadcrumb background
 * Global: Change button hovers to grey, fix mute icons
@@ -1494,7 +1511,7 @@
 * Commit: Improve browse button
 * Commit log: Improve outlined buttons a lot
 
-#### Version 1.10.1 (10/16/2014)
+### Version 1.10.1 (10/16/2014)
 
 * Loading icon:
   * Optimized svg, removed white spaces updated encoding.
@@ -1506,7 +1523,7 @@
 * User page: Restore stat count color
 * Issue search: Various fixes.
 
-#### Version 1.10.0 (10/11/2014)
+### Version 1.10.0 (10/11/2014)
 
 * Add Firefox Mobile styles
   * Fixes [issue #185](https://github.com/StylishThemes/GitHub-Dark/issues/185)
@@ -1520,7 +1537,7 @@
   * Rendering: Tweak borders & background
 * ProTip: Darken code & linked code
 
-#### Version 1.9.3 (10/4/2014)
+### Version 1.9.3 (10/4/2014)
 
 * Fork: fix background fork target box.
 * Notifications: Fix PR icon color and age text.
@@ -1535,7 +1552,7 @@
 * Compare: Match button text color to links
 * Fix readme & comment unstyled links
 
-#### Version 1.9.2 (10/2/2014)
+### Version 1.9.2 (10/2/2014)
 
 * Fullscreen editor: Remove border.
 * Auth form: Various improvements.
@@ -1550,7 +1567,7 @@
 * Commit log: Fix child avatar border.
 * Discussions: fix expander colors.
 
-#### Version 1.9.1 (9/27/2014)
+### Version 1.9.1 (9/27/2014)
 
 * Readme: Adding back star/fork badges.
 * Pull request:
@@ -1565,7 +1582,7 @@
   * Fix image backgrounds.
 * Diffs: Fix inline comments border.
 
-#### Version 1.9.0 (9/21/2014)
+### Version 1.9.0 (9/21/2014)
 
 * Add a grunt build process. See the [Build wiki page](https://github.com/StylishThemes/GitHub-Dark/wiki/Build) for more information.
 * Updated dependencies
@@ -1574,12 +1591,12 @@
 * Inline code: Restore background to
 * Branches: Fix state label color
 
-#### Version 1.8.41 (9/18/2014)
+### Version 1.8.41 (9/18/2014)
 
 * Developer: numbered list border
 * Code: fix blog code & add prefix code selectors to syntax highlighting themes
 
-#### Version 1.8.40 (9/18/2014)
+### Version 1.8.40 (9/18/2014)
 
 * Dev pages: fix code styling
 * Commit page: add style to button text "x changed files"
@@ -1590,7 +1607,7 @@
 * Update package.json
 * Update screenshots
 
-#### Version 1.8.39 (9/18/2014)
+### Version 1.8.39 (9/18/2014)
 
 * API pages: fix some boxes
 * Readme: remove svg buttons until caching is resolved
@@ -1600,11 +1617,11 @@
   * Fix pending travis icons
 * Pull requests: fix composer form
 
-#### Version 1.8.38 (9/12/2014)
+### Version 1.8.38 (9/12/2014)
 
 * Removed svg namespace. Fixes [issue #177](https://github.com/StylishThemes/GitHub-Dark/issues/177).
 
-#### Version 1.8.37 (9/12/2014)
+### Version 1.8.37 (9/12/2014)
 
 * Developer
   * Inline code: fix style on developer.github.com
@@ -1630,14 +1647,14 @@
 * User page: Tweak borders, add dev program border
 * Commit: Better matching browse button
 
-#### Version 1.8.36 (9/5/2014)
+### Version 1.8.36 (9/5/2014)
 
 * User page:
   * Style new ProTip using flat blue background
   * Update contribution calendar selectors
 * Blog: Change feedback background color
 
-#### Version 1.8.35 (9/3/2014)
+### Version 1.8.35 (9/3/2014)
 
 * Global
   * Made semi-transparent backgrounds slightly darker
@@ -1648,7 +1665,7 @@
 * Markdown: Fix plaintext readmes
 * Diffs: Fix empty cells for split diffs. Fixes [issue #170](https://github.com/StylishThemes/GitHub-Dark/issues/170)
 
-#### Version 1.8.34 (8/31/2014)
+### Version 1.8.34 (8/31/2014)
 
 * Wiki: Fix history table
 * Repo: Fix blank repo icon
@@ -1668,7 +1685,7 @@
 * Developer: Darken stripe so octicons are visible
 * Gist: Add dark background for readme.
 
-#### Version 1.8.33 (8/25/2014)
+### Version 1.8.33 (8/25/2014)
 
 * Notifications: Remove background from avatar stacks
 * Code
@@ -1678,7 +1695,7 @@
 * Wiki editor: Fix a white border
 * Graphs: Fix background behind boxes
 
-#### Version 1.8.32 (8/23/2014)
+### Version 1.8.32 (8/23/2014)
 
 * Global
   * Add missing dark emoji invert
@@ -1699,7 +1716,7 @@
   * Darken map colors & fix filter hover colors
   * Darken map tooltip
 
-#### Version 1.8.31 (8/22/2014)
+### Version 1.8.31 (8/22/2014)
 
 * Global:
   * Unify box header border
@@ -1742,7 +1759,7 @@
 * Header: Tweaks for new notification icon
 * Code: Update line number highlighting from location hash
 
-#### Version 1.8.30 (8/16/2014)
+### Version 1.8.30 (8/16/2014)
 
 * Global:
   * Tweak text selection for Chrome once more
@@ -1793,12 +1810,12 @@
   * Style bottom bar
   * Fix border between modes
 
-#### Version 1.8.29 (8/9/2014)
+### Version 1.8.29 (8/9/2014)
 
 * Code view: Slightly brighten line numbers
 * Global: Change selection color to grey
 
-#### Version 1.8.28 (8/9/2014)
+### Version 1.8.28 (8/9/2014)
 
 * Code view:
   * Fix plaintext color
@@ -1811,7 +1828,7 @@
 * Global: Tweak borders on form elements
 * Header: Simplify styling rules
 
-#### Version 1.8.27 (8/6/2014)
+### Version 1.8.27 (8/6/2014)
 
 * Markdown: Fix bold text inside links
 * Options: Fix plans table
@@ -1822,7 +1839,7 @@
 * Developer pages: Various fixes
 * Code: Add new diff class names. Fixes [issue #158](https://github.com/StylishThemes/GitHub-Dark/issues/158)
 
-#### Version 1.8.26 (7/30/2014)
+### Version 1.8.26 (7/30/2014)
 
 * Commits:
   * Vertical timeline styling
@@ -1854,7 +1871,7 @@
 * Organizatons: Fix a border
 * Tags: Fix a few link colors
 
-#### Version 1.8.25 (7/19/2014)
+### Version 1.8.25 (7/19/2014)
 
 * Code Editor: More padding tweaks
 * News feed: Add padding so top entry icons doesn't get cut off
@@ -1869,7 +1886,7 @@
   * Minor whitespace/bracket cleanup
   * Fix 500 error page text
 
-#### Version 1.8.24 (7/6/2014)
+### Version 1.8.24 (7/6/2014)
 
 * Teams:
   * Update styles. Fixes [issue #152](https://github.com/StylishThemes/GitHub-Dark/issues/152).
@@ -1882,7 +1899,7 @@
   * Gist: allow theme background color to fill code area.
   * Remove extra padding from top.
 
-#### Version 1.8.23 (6/29/2014)
+### Version 1.8.23 (6/29/2014)
 
 * Gist:
   * Replace logo image & brighten
@@ -1896,7 +1913,7 @@
   * The biggest effect is modifing Gist diffs. Fixes [issue #151](https://github.com/StylishThemes/GitHub-Dark/issues/151).
   * Updated the [syntax highlighting demo](http://stylishthemes.github.io/GitHub-Dark/) to include samples of commit &amp; gist diffs.
 
-#### Version 1.8.22 (6/27/2014)
+### Version 1.8.22 (6/27/2014)
 
 * Guides:
   * Flow diagram missing style, small icons still flash. See [issue #150](https://github.com/StylishThemes/GitHub-Dark/issues/150)
@@ -1906,7 +1923,7 @@
 * Settings: webhook failure icon & GUID block styling
 * Gist: Temporary fix added &amp; removed to fix code line spacing
 
-#### Version 1.8.21 (6/21/2014)
+### Version 1.8.21 (6/21/2014)
 
 * Overall
   * Remove background &amp; border styling from dropdown arrow. Fixes [issue #148](https://github.com/StylishThemes/GitHub-Dark/issues/148)
@@ -1933,7 +1950,7 @@
   * Revision view: restore negative left margin in code
 * GitHub-Dark v2 miscellaneous updates
 
-#### Version 1.8.20 (6/13/2014)
+### Version 1.8.20 (6/13/2014)
 
 * Use bright text:
   * Dropdown warning
@@ -1950,12 +1967,12 @@
 * Explore page: Fix stats colors
 * GitHub-Dark v2 alpha experiment added
 
-#### Version 1.8.19 (6/5/2014)
+### Version 1.8.19 (6/5/2014)
 
 * Tooltip: use bright text
 * PSD view: darken background of iframe
 
-#### Version 1.8.18 (6/1/2014)
+### Version 1.8.18 (6/1/2014)
 
 * Frontpage:
   * Fix selected tab
@@ -1964,20 +1981,20 @@
 * Search: Brigther language stat bars
 * Network graph: Fix background
 
-#### Version 1.8.17 (5/26/2014)
+### Version 1.8.17 (5/26/2014)
 
 * Ace editor: Fix text color &amp; styled the selection background
 * Use page: remove useless border on contribution stats
 * Badges: fix contrasty number of repos badge
 * Info tip: use bright text color
 
-#### Version 1.8.16 (5/10/2014)
+### Version 1.8.16 (5/10/2014)
 
 * Remove outdated raw subdomain from site regex. Fixes [issue #143](https://github.com/StylishThemes/GitHub-Dark/issues/143).
 * Wiki: Edit link tweaks
 * Global: Darker heading borders
 
-#### Version 1.8.15 (5/3/2014)
+### Version 1.8.15 (5/3/2014)
 
 * Main repo page:
   * Darken file box borders
@@ -2006,11 +2023,11 @@
   * Style accessibility aid box
   * Fix red button hover, remove another color def
 
-#### Version 1.8.14 (4/25/2014)
+### Version 1.8.14 (4/25/2014)
 
 * Update language color selectors for CSS and JS. Fixes [issue #68](https://github.com/StylishThemes/GitHub-Dark/issues/68).
 
-#### Version 1.8.13 (4/25/2014)
+### Version 1.8.13 (4/25/2014)
 
 * Releases: color fixes
 * Issues:
@@ -2026,7 +2043,7 @@
   * Restore icon colors
 * Gists: fix revision numbers
 
-#### Version 1.8.12 (4/18/2014)
+### Version 1.8.12 (4/18/2014)
 
 * Discussions
   * Slightly darker issue refs
@@ -2043,7 +2060,7 @@
 * Issues: fix keyboard shortcuts link
 * Improve diff file highlighting in the native color scheme.
 
-#### Version 1.8.11 (4/12/2014)
+### Version 1.8.11 (4/12/2014)
 
 * Discussion: Fix commit ref title
 * Label colors
@@ -2053,7 +2070,7 @@
 * Repo view: Fix SHA text
 * Gist: Fix delete button
 
-#### Version 1.8.10 (4/11/2014)
+### Version 1.8.10 (4/11/2014)
 
 * PR status: Add background to hide timeline. Fixes [issue #136](https://github.com/StylishThemes/GitHub-Dark/issues/136).
 * Discussions:
@@ -2067,7 +2084,7 @@
   * Fixes [issue #135](https://github.com/StylishThemes/GitHub-Dark/issues/135).
 * Icons: Add red color to octicon-x
 
-#### Version 1.8.9 (4/4/2014)
+### Version 1.8.9 (4/4/2014)
 
 * Discussion:
   * Fix icons: closed, reopened & merged
@@ -2089,7 +2106,7 @@
 * Notifications: fix header color
 * Followers: fix name color
 
-#### Version 1.8.8 (3/28/2014)
+### Version 1.8.8 (3/28/2014)
 
 * Showcases: Fix sidebar border
 * Trending Repos:
@@ -2107,7 +2124,7 @@
 * Branch PR link: Fix hover color
 * Branches: More text color fixes
 
-#### Version 1.8.7 (3/22/2014)
+### Version 1.8.7 (3/22/2014)
 
 * GitHub bootcamp images are visible again. Fixes [issue #124](https://github.com/StylishThemes/GitHub-Dark/issues/124).
 * GitHub Enterprise support
@@ -2120,14 +2137,14 @@
 * Explore Showcase page. Fixes [issue #128](https://github.com/StylishThemes/GitHub-Dark/issues/128)
 * Incorporate ["better-sized tabs in code"](http://userstyles.org/styles/70979/github-better-sized-tabs-in-code) into our styles.
 
-#### Version 1.8.6 (3/15/2014)
+### Version 1.8.6 (3/15/2014)
 
 * Flash (blue notices) use better contrast colors
 * Discussions: FIx header tag border, again
 * status.github.com: More color tweaks
 * Code tag now wraps. Fixes [issue #122](https://github.com/StylishThemes/GitHub-Dark/issues/122)
 
-#### Version 1.8.5 (3/7/2014)
+### Version 1.8.5 (3/7/2014)
 
 * Discussions:
   * Fix mentions text color
@@ -2142,7 +2159,7 @@
 * Code: set font size on pre instead of span
 * Add integrations page styling
 
-#### Version 1.8.4 (3/1/2014)
+### Version 1.8.4 (3/1/2014)
 
 * Starred repos: Improve background &amp; focus highlight
 * Milestones: Add background
@@ -2163,7 +2180,7 @@
 * Fix new commit-sha
 * Restore search bar focus highlight. Fixes [issue #120](https://github.com/StylishThemes/GitHub-Dark/issues/120)
 
-#### Version 1.8.3 (2/22/2014)
+### Version 1.8.3 (2/22/2014)
 
 * Commits:
   * Commit page: Use a blue box for the header box
@@ -2217,7 +2234,7 @@
   * Sahara
   * Synic
 
-#### Version 1.8.2 (2/15/2014)
+### Version 1.8.2 (2/15/2014)
 
 * Strong tag styling
   * Repo page: SSH clone url style
@@ -2240,7 +2257,7 @@
 * Use single 64x64 spinner image &amp; inline it.
 * Fix selected filter label color
 
-#### Version 1.8.1 (2/14/2014)
+### Version 1.8.1 (2/14/2014)
 
 * Happy VD!
 * Added url protocols back (userstyles does not allow protocolo relative urls)
@@ -2270,7 +2287,7 @@
 * Notification icon: remove box shadow
 * Fix new code overflow issue (obvious in Chrome)
 
-#### Version 1.8 (2/9/2014)
+### Version 1.8 (2/9/2014)
 
 * Renamed Repo from "Github-Dark" to "GitHub-Dark".
   * Adjusted links in the style, demo page, readme files and Userstyles.org site.
@@ -2293,7 +2310,7 @@
 * Fix readme title color
 * Fix dropdown menu hover
 
-#### Version 1.7.17 (2/5/2014)
+### Version 1.7.17 (2/5/2014)
 
 * Add style
   * Default background image
@@ -2332,7 +2349,7 @@
 * Add userstyles installation instructions
 * New screenshot
 
-#### Version 1.7.16 (1/31/2014)
+### Version 1.7.16 (1/31/2014)
 
 * Fix diff statistics colors
 * Add text-box shadow, fix zen mode, comment box tweaks
@@ -2353,7 +2370,7 @@
   * Vitamins
   * Zenesque
 
-#### Version 1.7.15 (1/31/2014)
+### Version 1.7.15 (1/31/2014)
 
 * Network-Members page:
   * Encode network connection images
@@ -2367,7 +2384,7 @@
 * Brighten markdown text
 * Add a default background image - updated at userstyles as well. Fixes [issue #105](https://github.com/StylishThemes/Github-Dark/issues/105)
 
-#### Version 1.7.14 (1/30/2014)
+### Version 1.7.14 (1/30/2014)
 
 * Issue page:
   * Fix timeline round icon background colors
@@ -2393,7 +2410,7 @@
 * Change pro tip text to white
 * Add intellij specific files to gitignore
 
-#### Version 1.7.13 (1/28/2014)
+### Version 1.7.13 (1/28/2014)
 
 * Notification center: style notification list like similar lists
 * Unify nagivation focus backgrounds
@@ -2420,7 +2437,7 @@
   * A bunch of tweaks to timeline & round icons
   * Fixes [issue #97](https://github.com/StylishThemes/Github-Dark/issues/97)
 
-#### Version 1.7.12 (1/25/2014)
+### Version 1.7.12 (1/25/2014)
 
 * Darken multiple pull request border. Fixes [issue #92](https://github.com/StylishThemes/Github-Dark/issues/92).
 * Organization page:
@@ -2445,7 +2462,7 @@
   * Update news box styling
   * Fix broadcast icon animation
 
-#### Verison 1.7.11 (1/22/2014)
+### Verison 1.7.11 (1/22/2014)
 
 * Commit title &amp; branches/tags colors
 * Fix plaintext readme text color
@@ -2461,7 +2478,7 @@
 * Remove unused sunken menu (side menu) styling
 * Organization pages: add style to organization page, members &amp; teams
 
-#### Version 1.7.10 (1/19/2014)
+### Version 1.7.10 (1/19/2014)
 
 * Fix comment text being wrongly colored in some cases
 * Darker:
@@ -2492,7 +2509,7 @@
 * Fix repo search button hover
 * Improve issues/milestone pages
 
-#### Version 1.7.9 (1/15/2014)
+### Version 1.7.9 (1/15/2014)
 
 * Checkboxes &amp; radios
   * Style checkboxes and radios, and add the applied svg's to the project
@@ -2512,14 +2529,14 @@
 * Narrow down the selector for contributor boxes
 * Aligned code blockes. Fixes [issue #90](https://github.com/StylishThemes/Github-Dark/issues/90)
 
-#### Version 1.7.8 (1/13/2014)
+### Version 1.7.8 (1/13/2014)
 
 * Remove avatar background; to see background image
 * Pull request (issues) - fix clean merge arrow color.
 * Add padding instead of margin to code view. Fixes [issue #89](https://github.com/StylishThemes/GitHub-Dark/issues/89)
 * Fix minibutton text color
 
-#### Version 1.7.7 (1/10/2014)
+### Version 1.7.7 (1/10/2014)
 
 * Remove side menu backgroud to allow image to show through
 * Another fix to graph colors
@@ -2528,7 +2545,7 @@
   * Image type: Fit window size versus Tiled
   * Image attachment: scroll versus fixed
 
-#### Version 1.7.6 (1/9/2014)
+### Version 1.7.6 (1/9/2014)
 
 * Added background image properties
   * Fixes [issue #88](https://github.com/StylishThemes/Github-Dark/issues/88) to now allow using a tiled background image versus a full background image
@@ -2536,7 +2553,7 @@
   * Background-size: cover, container, auto or 50% 50%
   * Background-attachment: fixed or scroll
 
-#### Version 1.7.5 (1/9/2014)
+### Version 1.7.5 (1/9/2014)
 
 * "New" dropdown styling
   * fix dropdown arrows
@@ -2569,7 +2586,7 @@
   * status page footer background
   * These changes allow background image to show through
 
-#### Version 1.7.4 (1/4/2014)
+### Version 1.7.4 (1/4/2014)
 
 * Fix date truncation
 * Fix gist styles:
@@ -2585,23 +2602,23 @@
 * Add more contrast to readme headings &amp; bold text
 * Tweak to option pages
 
-#### Version 1.7.3 (12/22/2013)
+### Version 1.7.3 (12/22/2013)
 
 * File tree header styling
 * Added screenshot with background image
 
-#### Version 1.7.2 (12/22/2013)
+### Version 1.7.2 (12/22/2013)
 
 * More cleanup to allow some of the body background image to show through
 * Darkened some borders to make them more subtle.
 
-#### Version 1.7.1 (12/21/2013)
+### Version 1.7.1 (12/21/2013)
 
 * Body background tweaks to get it working again.
 * Give page head some transparency, allowing background image to show through.
 * Removed dev page image - repeated definition.
 
-#### Version 1.7 (12/21/2013)
+### Version 1.7 (12/21/2013)
 
 * Added new syntax highlighting themes:
   * 3024 Dark theme by [idleberg](http://github.com/idleberg)
@@ -2615,7 +2632,7 @@
 * Fixed plain text readmes.
 * Added new screenshot images.
 
-#### Version 1.6.11 (12/15/2013)
+### Version 1.6.11 (12/15/2013)
 
 * Improved loading images. See [issue #79](https://github.com/StylishThemes/Github-Dark/issues/79)
 * Diff page
@@ -2636,7 +2653,7 @@
 * Fix featured label
 * Removed Opera specific selectors (userstyles throws an error)
 
-#### Version 1.6.10 (12/12/2013)
+### Version 1.6.10 (12/12/2013)
 
 * Graphs
   * Slightly darken network canvas graph. See [issue #73](https://github.com/StylishThemes/Github-Dark/issues/73)
@@ -2660,11 +2677,11 @@
 * Fix repo sidebar selection
 * Restore whitespace
 
-#### Version 1.6.9 (12/9/2013)
+### Version 1.6.9 (12/9/2013)
 
 * moved repo to https://github.com/StylishThemes/Github-Dark
 
-#### Version 1.6.8 (12/5/2013)
+### Version 1.6.8 (12/5/2013)
 
 * Various improvements:
   * Network page
@@ -2682,18 +2699,18 @@
 * Simplify & fix repo labels
 * Diff page: New styling for code expanders
 
-#### Version 1.6.7 (11/29/2013)
+### Version 1.6.7 (11/29/2013)
 
 * Graph previews in Firefox:
   * Darken & desaturate.
   * Hovering over graphs now properly highlights (not working by default).
 
-#### Version 1.6.6 (11/27/2013)
+### Version 1.6.6 (11/27/2013)
 
 * Fix `svg|.link` format - userstyles.org prevented saving the style.
 * Help page: Adjusted formatted code line numbering. Fixes #71.
 
-#### Version 1.6.5 (11/27/2013)
+### Version 1.6.5 (11/27/2013)
 
 * Fix colors of the language summary bar
 * Fix RSS icons on news &amp; activity pages
@@ -2712,12 +2729,12 @@
 * Fix pulse page svg lines &amp; merges background.
 * Continue to be in awe of silverwind ;P
 
-#### Version 1.6.4 (11/25/2013)
+### Version 1.6.4 (11/25/2013)
 
 * Add brighter, more readable language colors.
 * Edit box highlight color &amp; Team mention styles now match the base color theme
 
-#### Version 1.6.3 (11/../2013)
+### Version 1.6.3 (11/../2013)
 
 * Add twilight syntax hilighting theme.
 * Global Warning: darker style (seen after activating two factor authentication)
@@ -2730,19 +2747,19 @@
 * Session history: Fix white background
 * Help page: fix border issues and such
 
-#### Version 1.6.2 (11/20/2013)
+### Version 1.6.2 (11/20/2013)
 
 * Themes
   * Add new themes to readme
   * Fix inkpot theme - it had two #'s together causing css validation errors
 * Buttons - add style to close &amp; cancel buttons (including hover states)
 
-#### Version 1.6.1 (11/20/2013)
+### Version 1.6.1 (11/20/2013)
 
 * Fix Github Dark theme file location
 * Forgot to mention in the last update, all un-minified css files moved to the src folder within the themes folder.
 
-#### Version 1.6.0 (11/20/2013)
+### Version 1.6.0 (11/20/2013)
 * Tag page: Fix hover to include the icon
 * Settings menu
   * Various improvements
@@ -2779,30 +2796,30 @@
   * Railscasts
   * Rdark
 
-#### Version 1.5.6 (11/20/2013)
+### Version 1.5.6 (11/20/2013)
 
 * Search issues: Add missing `:before` selector for octicons.
 * Fix Private repo label
 
-#### Version 1.5.5 (11/20/2013)
+### Version 1.5.5 (11/20/2013)
 
 * Fix readme width, match repo summary color to other headers
 * Wiki: fix clone URL button (hover doesn't work since it's flash)
 * Add better solarized dark code screenshot.
 * Search issues: Restore open/close octicon color
 
-#### Version 1.5.4 (11/18/2013)
+### Version 1.5.4 (11/18/2013)
 
 * Added solarized dark screen shot.
 * Fix selection menu highlighted text.
 
-#### Version 1.5.3 (11/17/2013)
+### Version 1.5.3 (11/17/2013)
 
 * Removed default truncate styling
 * Added new screenshots!
 * More panels now match the color scheme
 
-#### Version 1.5.2 (11/17/2013)
+### Version 1.5.2 (11/17/2013)
 
 * Lots of updates, summarizing it as:
   * Fix button hover states
@@ -2812,7 +2829,7 @@
   * Notification indicator changes
   * Remove 100% max-width from truncated text. Fixes #63.
 
-#### Version 1.5.1 (11/17/2013)
+### Version 1.5.1 (11/17/2013)
 
 * Added base color to all octicon &amp; links - still need to revert some special styles
   * Buttons, in general, have white octicons & base color background while hovering
@@ -2823,7 +2840,7 @@
   * Header links/icons now white, base color on hover
 * Notification indication now matches base-color
 
-#### Version 1.5 (11/15/2013)
+### Version 1.5 (11/15/2013)
 
 * Add style to proposed tags
 * Add links to contributor names
@@ -2835,12 +2852,12 @@
 * Light blue panels/buttons are now incorporated into the base-color variable.
 * A bunch of other tweaks to the style that I didn't keep track of, sorry.
 
-#### Version 1.4.7 (11/14/2013)
+### Version 1.4.7 (11/14/2013)
 
 * Contributions calendar: reverse color scheme.
 * Removed diff specific syntax highlighting from the solarized dark min theme.
 
-#### Version 1.4.6 (11/14/2013)
+### Version 1.4.6 (11/14/2013)
 
 * Add missing important flag to zenburn theme.
 * Contributions calendar:
@@ -2848,7 +2865,7 @@
   * Reverse contributions color scheme.
 * Add tables to highlight themes; See commit pages.
 
-#### Version 1.4.5 (11/14/2013)
+### Version 1.4.5 (11/14/2013)
 
 * Thanks silverwind for all these updates!
 * Github Dark theme: Fix error background color
@@ -2869,7 +2886,7 @@
 * Merged in styling for private repos. Thanks [ddavison](https://github.com/ddavison)
 * Removed `pygments-github-dark.min.css` file from themes folder as it is already contained within `github-dark.css`. No need for duplicates.
 
-#### Version 1.4.4 (11/11/2013)
+### Version 1.4.4 (11/11/2013)
 
 * Commit log: Various improvements
 * Commit page: Fix browse button
@@ -2877,11 +2894,11 @@
 * Popup: Delete repo alerts
 * Notice: flash notice (success message after deleting repo)
 
-#### Version 1.4.3 (11/5/2013)
+### Version 1.4.3 (11/5/2013)
 
 * Modified all themes to include `pre` tags within the highlight class to target gists and code in issues.
 
-#### Version 1.4.2 (11/5/2013)
+### Version 1.4.2 (11/5/2013)
 
 * Fixed gist tab color.
 * Fixed gist title color.
@@ -2902,12 +2919,12 @@
   * The commit descriptions are already truncated, so even after removing the max width of the content, the text is still cut off.
   * Restored truncation in the News Feed.
 
-#### Version 1.4.1 (11/1/2013)
+### Version 1.4.1 (11/1/2013)
 
 * userstyles.org does not allow having namespace variables inside of the wrapper
 * Added permanent demo link to readme.
 
-#### Version 1.4.0 (11/1/2013)
+### Version 1.4.0 (11/1/2013)
 
 * Fix overly wide SVG graph (this seems to be a GitHub bug)
 * Restore header logo hover effect
@@ -2927,18 +2944,18 @@
   * Linked to the userstyles.org site to allow the user to visualize the syntax highlighting theme before choosing one.
   * The demo and the userstyles.org themes only include the minified versions of the themes.
 
-#### Version 1.3.18 (10/30/2013)
+### Version 1.3.18 (10/30/2013)
 
 * User page: improve coloring to more closely match GitHubs original style
 * Contributors page: SVG Graph styling
 
-#### Version 1.3.17 (10/30/2013)
+### Version 1.3.17 (10/30/2013)
 
 * Fixed contribution square styling for Firefox!
 * Added [Fruity syntax highlighting](http://blog.favrik.com/2011/02/22/preview-all-pygments-styles-for-your-code-highlighting-needs/#stylesheetNavigator) theme.
 * Updated Github-Dark on [userstyles.org](http://userstyles.org/styles/37035) to now allow choosing a syntax highlighting theme.
 
-#### Version 1.3.16 (10/30/2013)
+### Version 1.3.16 (10/30/2013)
 
 * Fix diff hovering &amp; "view file" button on commit pages
 * Avoid unnecessary horizontal scrolling on commit diffs.
@@ -2950,11 +2967,11 @@
   * Fixed add comment form styling (including inline comments)
   * Added "browse code" button styling
 
-#### Version 1.3.15 (10/28/2013)
+### Version 1.3.15 (10/28/2013)
 
 * Dark inline code background color.
 
-#### Version 1.3.14 (10/28/2013)
+### Version 1.3.14 (10/28/2013)
 
 * Fix rss icon in user activity log.
 * Fix gist line numbers. Actually fix [issue #51](https://github.com/Mottie/Github-Dark/issues/51).
@@ -2962,19 +2979,19 @@
 * Improve "view file" button on commit pages.
 * Thanks silverwind!
 
-#### Version 1.3.13 (10/26/2013)
+### Version 1.3.13 (10/26/2013)
 
 * Avatar &amp; line numbering fixes - thanks [silverwind](https://github.com/silverwind)!
 
-#### Version 1.3.12 (10/22/2013)
+### Version 1.3.12 (10/22/2013)
 
 * Updated right navigation menu (now called sunken menu) styling.
 
-#### Version 1.3.11 (10/12/2013)
+### Version 1.3.11 (10/12/2013)
 
 * Added hidden vertical overflow for the main profile name. Fixes [issue #50](https://github.com/Mottie/Github-Dark/issues/50).
 
-#### Version 1.3.10 (10/2/2013)
+### Version 1.3.10 (10/2/2013)
 
 * Added [developer.github.com](http://developer.github.com/) to the list of styled pages & needed images
 * Jenkins build failure alert box is now red. Fixes [issue #49](https://github.com/Mottie/Github-Dark/issues/49).
@@ -2985,7 +3002,7 @@
   * Gist user page labels (# files # forks # comments # stars) hover style.
 * Added a wiki page of [Github-Dark Tested Pages](https://github.com/Mottie/Github-Dark/wiki/Pages)
 
-#### Version 1.3.9 (9/29/2013)
+### Version 1.3.9 (9/29/2013)
 
 * Added contrast to commit history "go" buttons. Fixes [issue #47](https://github.com/Mottie/Github-Dark/issues/47).
 * Added style to commit meta (pull request).
@@ -2993,11 +3010,11 @@
 * Removed top &amp; bottom padding in code editor ([pull #48](https://github.com/Mottie/Github-Dark/pull/48)) - thanks Silverwind!
 * Tweaks to search result page.
 
-#### Version 1.3.8 (9/28/2013)
+### Version 1.3.8 (9/28/2013)
 
 * Oops, restored github:help logo transparent background.
 
-#### Version 1.3.7 (9/28/2013)
+### Version 1.3.7 (9/28/2013)
 
 * Fixed the dashboard tabs to use the correct "selected" class.
 * Updated Explore page styling.
@@ -3008,7 +3025,7 @@
   * Removed status subdomain logos. As the status is no longer applied to the body making it difficult to differentiate from other subdomains.
   * Removed github invertocat logo from the footer - it's an octicon now.
 
-#### Version 1.3.6 (9/28/2013)
+### Version 1.3.6 (9/28/2013)
 
 * Added dashboard navigation tab styling. Fixes [issue #44](https://github.com/Mottie/Github-Dark/issues/44).
 * Removed line-height setting. Fixes [issue #45](https://github.com/Mottie/Github-Dark/issues/45).
@@ -3016,72 +3033,72 @@
   * Included green button styling.
   * Fixes [issue #46](https://github.com/Mottie/Github-Dark/issues/46).
 
-#### Version 1.3.5 (6/27/2013)
+### Version 1.3.5 (6/27/2013)
 
 * Embedded Gists borders fixed
 * Code blocks in Wikis normalized to fit other parts of GitHub
 * GitHub Help Tip/Alert box background-color fixed
 * Repository Reference on Network Graph page colored (probably needs work, color is meh)
 
-#### Version 1.3.4 (6/24/2013)
+### Version 1.3.4 (6/24/2013)
 
 * Lightened Language Statistic (Background & Font-Color)
 * ReadMe Header styled
 
-#### Version 1.3.3 (6/24/2013)
+### Version 1.3.3 (6/24/2013)
 
 * Dashboard Notices styled
 * Right Repo Menu styles
 
-#### Version 1.3.2 (6/21/2013)
+### Version 1.3.2 (6/21/2013)
 
 * Various Firefox specific fixes
 
-#### Version 1.3 (6/18/2013)
+### Version 1.3 (6/18/2013)
 
 * "Repository Next" styles
 
-#### Version 1.2.66 (6/14/2013)
+### Version 1.2.66 (6/14/2013)
 
 * closed state indicator on issue references now red as well
 * HR tags ( ```----``` in Comments) colored a little darker to be more distinguished from background
 
-#### Version 1.2.65.4 (6/13/2013)
+### Version 1.2.65.4 (6/13/2013)
 
 * Pending Branch Status Panel colored
 
-#### Version 1.2.65.3 (6/13/2013)
+### Version 1.2.65.3 (6/13/2013)
 
 * open state indicator on issue references now green as well
 
-#### Version 1.2.65.2 (6/12/2013)
+### Version 1.2.65.2 (6/12/2013)
 
 * Merge icon panel background blue as well
 
-#### Version 1.2.65 (6/12/2013)
+### Version 1.2.65 (6/12/2013)
 
 * Markdown Cheatsheet Popover Background darkened
 * Merge State is now Dark Blue, Grey should be reserved for General Purpose Buttons
 * Fixed Travis CI Branch status colored accordingly (failure/error - red, success - green)
 
-#### Version 1.2.64 (6/10/2013)
+### Version 1.2.64 (6/10/2013)
 
 * Make Avatar backgrounds transparent, as they had the dark background anyway
 
-#### Version 1.2.63 (6/7/2013)
+### Version 1.2.63 (6/7/2013)
 
 * Fixed bright-colored commit range on merges etc.
 
-#### Version 1.2.62 (6/4/2013)
+### Version 1.2.62 (6/4/2013)
 
 * Updated to work with new github style changes
 * Thanks to [mihawk90](https://github.com/mihawk90) for all the help!
 
-#### Version 1.2.61 (5/28/2013)
+### Version 1.2.61 (5/28/2013)
 
 * Fixed annoying link highlighting of all files when hovering over a single file on the code page.
 
-#### Version 1.2.60 (5/27/2013)
+### Version 1.2.60 (5/27/2013)
 
 * Made some minor adjustments to the pulse page styling.
 * Gist styling cleanup.
@@ -3089,35 +3106,35 @@
 * Searchbox result hover styling is now readable; fixes [issue #20](https://github.com/Mottie/Github-Dark/issues/20), thanks [mihawk90](https://github.com/mihawk90) for the css!
 * Git diff line numbers now match the addition/removable colors.
 
-#### Version 1.2.59 (4/24/2013)
+### Version 1.2.59 (4/24/2013)
 
 * Added missing styling to the closed pull request page.
 * Open &amp; closed issues and pull request icons are once again colored green and red, respectively.
 * Swapped diff line code highlighting as [suggested](https://github.com/Mottie/Github-Dark/commit/158a4104887db209a965ef379be8609acf43c705#commitcomment-3075610) by [mihawk90](https://github.com/mihawk90).
 * Added miscellaneous border darkening.
 
-#### Version 1.2.58 (4/21/2013)
+### Version 1.2.58 (4/21/2013)
 
 * Added styling to the new pulse page.
 * Command bar background no longer flashes white.
 * Syntax highlighting error background fixed.
 
-#### Version 1.2.57 (4/17/2013)
+### Version 1.2.57 (4/17/2013)
 
 * Added styling to commit summary and comment info in blame view. Fixes [issue #19](https://github.com/Mottie/Github-Dark/issues/19).
 * Style applied to autocomplete suggestions.
 
-#### Version 1.2.56 (4/11/2013)
+### Version 1.2.56 (4/11/2013)
 
 * Added styling of the [file diffs](https://github.com/Mottie/Github-Dark/commit/85e3342f61e916d72dd0ef5c7642fe35b0c59749).
 
-#### Version 1.2.55 (4/11/2013)
+### Version 1.2.55 (4/11/2013)
 
 * Updated code line numbering styling
 * Changed the color of pull requests blocks. Mergeable are green, while non-mergeable pull requests are now red.
 * Updated navigation focus (hover) styling of pull requests.
 
-#### Version 1.2.54 (4/8/2013)
+### Version 1.2.54 (4/8/2013)
 
 * Fixed repo message styling - fixes [issue #18](https://github.com/Mottie/Github-Dark/issues/18).
 * Fixed advanced search input border styling (again o.O).
@@ -3125,23 +3142,23 @@
 * Cleaned up pagination styling.
 * Made unread issues more obvious.
 
-#### Version 1.2.53 (4/5/2013)
+### Version 1.2.53 (4/5/2013)
 
 * Oops, forgot to add Gist ACE editor cursor style - fixes [issue #16](https://github.com/Mottie/Github-Dark/issues/16).
 
-#### Version 1.2.52 (4/5/2013)
+### Version 1.2.52 (4/5/2013)
 
 * Added new issue styles - fixed [issue #17](https://github.com/Mottie/Github-Dark/issues/17).
 * Fixed advanced search styling.
 * Darkened the "Repositories you contribute to" background.
 
-#### Version 1.2.51 (1/30/2013)
+### Version 1.2.51 (1/30/2013)
 
 * Updated style for repo clone buttons.
 * Updated search result dropdown text color to make it more readable.
 * Added main page jumbotron styling.
 
-#### Version 1.2.50 (1/25/2013)
+### Version 1.2.50 (1/25/2013)
 
 * Styled branch label in rss feed.
 * Darkened the star, fork, pull requests, issue, branch and tag counts.
@@ -3150,7 +3167,7 @@
   * Moved pugments themes into a new directory
   * Modified the pygments "native" theme, renamed it as "pygments-native-mod.css" and merged it into the main css.
 
-#### Version 1.2.49 (1/12/2013)
+### Version 1.2.49 (1/12/2013)
 
 * Added pygments "native" theme for syntax highlighting:
  * It is now compressed at the end of the github-dark.css file.
@@ -3162,24 +3179,24 @@
  * See [this diff page](https://github.com/Mottie/Github-Dark/commit/8da32cae90102d22c3a3df54dc50ccaca8aba2a4), with github dark installed of course, to see the code highlighting.
 * Fixed code line hovering to not be bright blue and make it impossible to read since I originally had comments the same color blue.
 
-#### Version 1.2.48 (1/10/2013)
+### Version 1.2.48 (1/10/2013)
 
 * Fixed selected/non-selected tab styling - fixes [issue #14](https://github.com/Mottie/Github-Dark/issues/14).
 * Added styling for http://github.github.com/github-flavored-markdown/ (including embedded gist).
 * Fixed clone urls &amp; clipboard button styling.
 
-#### Version 1.2.47 (1/9/2013)
+### Version 1.2.47 (1/9/2013)
 
 * Styled the updated branch modal window, which now includes tags.
 * Styled invalid pull request page.
 * Log in popup styling.
 
-#### Version 1.2.46 (1/8/2013)
+### Version 1.2.46 (1/8/2013)
 
 * Added styling to new contributions tab; Firefox doesn't seem to want to select the white rects in the graph =(
 * Updated styling changes on help.github.com.
 
-#### Version 1.2.45 (1/3/2013)
+### Version 1.2.45 (1/3/2013)
 
 * Added styling to clipboard button.
 * Added styling to recently touched branches - fixes [issue #11](https://github.com/Mottie/Github-Dark/issues/11).
@@ -3188,24 +3205,24 @@
 * Clone in Windows button icon is now always white.
 * Rounded corners all changed from 5px to 3px.
 
-#### Version 1.2.44 (12/18/2012)
+### Version 1.2.44 (12/18/2012)
 
 * Style for empty pull request added. See [issue #9](https://github.com/Mottie/Github-Dark/issues/9).
 * Fixed styling for hovering over inline commnets, hopefully for good! See [issue #10](https://github.com/Mottie/Github-Dark/issues/10).
 
-#### Version 1.2.43 (12/17/2012)
+### Version 1.2.43 (12/17/2012)
 
 * Cleaned up gist styling.
 * Added header (future implementation), footer and sidebar styling - fixes [issue #8](https://github.com/Mottie/Github-Dark/issues/8).
 * Added empty issue list styling - fixes [issue #9](https://github.com/Mottie/Github-Dark/issues/9).
 
-#### Version 1.2.42 (12/7/2012)
+### Version 1.2.42 (12/7/2012)
 
 * Styled new drag-n-drop bar.
 * Updated github status styling; removed status images.
 * Fixed notification indicator style.
 
-#### Version 1.2.41 (11/24/2012)
+### Version 1.2.41 (11/24/2012)
 
 * Added some missing styling
   * Blog posts
@@ -3214,7 +3231,7 @@
 * Activity graph background is visible again in the repo list.
 * Restored the [userstyles.org page](http://userstyles.org/styles/37035/github-dark). It was deleted by the admin for missing images?
 
-#### Version 1.2.40 (11/20/2012)
+### Version 1.2.40 (11/20/2012)
 
 * New header &amp; footer styling.
 * Fixed error in code syntax highlighting (it was red on red).
@@ -3222,13 +3239,13 @@
 * Repo svg graphs should now have a dark background, except it's not working in Firefox?
 * Updated the gradient styling.
 
-#### Version 1.2.39 (9/22/2012)
+### Version 1.2.39 (9/22/2012)
 
 * Repo commit bars were too bright!
 * Minor cleanup & tweaks to text-shadows.
 * Green new repo button.
 
-#### Version 1.2.38 (9/21/2012)
+### Version 1.2.38 (9/21/2012)
 
 * Style the command input, dropdown and help.
 * Issues styling updates.
@@ -3236,25 +3253,25 @@
 * Hovered row styling updates (pull request, issues & stars pages).
 * Pushed down content that was overlapping the main nav bar.
 
-#### Version 1.2.37 (9/6/2012)
+### Version 1.2.37 (9/6/2012)
 
 * Updated issue comment styling
 
-#### Version 1.2.36 (8/31/2012)
+### Version 1.2.36 (8/31/2012)
 
 * Added missing background and hover colors after the last update.
 
-#### Version 1.2.35 (8/6/2012)
+### Version 1.2.35 (8/6/2012)
 
 * New notification styling
 
-#### Version 1.2.34 (8/4/2012)
+### Version 1.2.34 (8/4/2012)
 
 * Pagination fixes
 * Admin page tweaks
 * Github search table styling
 
-#### Version 1.2.33 (6/15/2012)
+### Version 1.2.33 (6/15/2012)
 
 * Corrected footer colors
 * Minibuttons are now more buttony! (gradient background)
@@ -3263,47 +3280,47 @@
 * Fixed diff code coloring.
 * Removed go button arrow.
 
-#### Version 1.2.32 (5/9/2012)
+### Version 1.2.32 (5/9/2012)
 
 * Removed admin icon images - replaced by font-face icons.
 * Added pull request comment background fix, for Chrome.
 * Removed bug icon needed for Github-show-repo-issues.
 
-#### Version 1.2.31 (3/18/2012)
+### Version 1.2.31 (3/18/2012)
 
 * Added user box icons in white (notifications, account settings &amp logout)
 * Replaced main search icon
 * Darkened Repository borders
 * News Feed button now highlights on hover
 
-#### Version 1.2.30 (3/7/2012)
+### Version 1.2.30 (3/7/2012)
 
 * Added profile page
 * Pull request comment
 * SSH key audit page
 
-#### Version 1.2.29 (3/2/2012)
+### Version 1.2.29 (3/2/2012)
 
 * Make labels readable - added text shadow
 * Styled contributors panel
 
-#### Version 1.2.28 (2/18/2012)
+### Version 1.2.28 (2/18/2012)
 
 * Oops, fixed the watcher icon.
 
-#### Version 1.2.27 (2/18/2012)
+### Version 1.2.27 (2/18/2012)
 
 * pre and code backgrounds are now #111 with no margins
 * Fixed watchers watching and forker forking icons ;)
 * No more huge text on plain readme's ([example here](https://github.com/lynnwallenstein/jQuery-Github-Badge)).
 * Removed header overflow hidden - it was hiding the search results.
 
-#### Version 1.2.26 (2/16/2012)
+### Version 1.2.26 (2/16/2012)
 
 * Added repo language tooltip background.
 * Removed main search box shadow.
 
-#### Version 1.2.25 (2/3/2012)
+### Version 1.2.25 (2/3/2012)
 
 * Changed style to only target specific github subdomains
   * Subdomains: `github.com`, `gist.github.com`, `help.github.com` and `status.github.com`.
@@ -3311,78 +3328,78 @@
 * Added darker yellow background to missing readme file notification.
 * Added logo images for the above subdomains.
 
-#### Version 1.2.24 (2/3/2012)
+### Version 1.2.24 (2/3/2012)
 
 * Fix for chrome line numbering
 * Fixed chrome code hightlight. Needed to add a [space after the selector](https://github.com/Mottie/Github-Dark/blob/master/github-dark.css#L265)
 
-#### Version 1.2.23 (1/30/2012)
+### Version 1.2.23 (1/30/2012)
 
 * Made the "Comment on this issue" button green and the "Close & comment" button red... people seem to push the wrong one all the time.
 
-#### Version 1.2.22 (1/30/2012)
+### Version 1.2.22 (1/30/2012)
 
 * Updated styling to match changes.
 * Removed input background images in the css. HTML5 placeholder should be taking care of it now.
 
-#### Version 1.2.21 (1/8/2012)
+### Version 1.2.21 (1/8/2012)
 
 * Styled the updated readme section.
 * Updated logo styling, hid the black logo and added a hover underline.
 * Added styling to header links.
 
-#### Version 1.2.20 (12/14/2011)
+### Version 1.2.20 (12/14/2011)
 
 * Fixed background color when looking at your own page: https://github.com/Your-Name-Here
 
-#### Version 1.2.19 (12/14/2011)
+### Version 1.2.19 (12/14/2011)
 
 * New header styling
 * New search icon
 
-#### Version 1.2.18 (11/30/2011)
+### Version 1.2.18 (11/30/2011)
 
 * Logo is clickable again - thanks Aalvarado!
 * Added [wtfpl](http://sam.zoy.org/wtfpl/) license note in the css file.
 
-#### Version 1.2.17 (11/28/2011)
+### Version 1.2.17 (11/28/2011)
 
 * Forgot the silly Feed button styling.
 
-#### Version 1.2.16 (11/28/2011)
+### Version 1.2.16 (11/28/2011)
 
 * Firefox now has styling of the inputs and textareas - thanks to aalvarado for sharing!
 * Added styling to the user issue section.
 * General cleanup of code section.
 
-#### Version 1.2.15 (10/12/2011)
+### Version 1.2.15 (10/12/2011)
 
 * New pagehead styling
 
-#### Version 1.2.14 (9/8/2011)
+### Version 1.2.14 (9/8/2011)
 
 * Updated to include new styling
 
-#### Version 1.2.13 (8/9/2011)
+### Version 1.2.13 (8/9/2011)
 
 * Updated to style the new footers
 
-#### Version 1.2.12 (7/11/2011)
+### Version 1.2.12 (7/11/2011)
 
 * Fixed closed issue color - it's red again.. oops!
 
-#### Version 1.2.11 (7/10/2011)
+### Version 1.2.11 (7/10/2011)
 
 * Added background gradients to colored panels.
 * Green download button, just because :P
 * Fixed watched icon.
 * Updated styling changes to main pages and popups.
 
-#### Version 1.2.10 (6/27/2011)
+### Version 1.2.10 (6/27/2011)
 
 * Closed pull request styling
 
-#### Version 1.2.9 (6/27/2011)
+### Version 1.2.9 (6/27/2011)
 
 * Added style to Markdown Cheat Sheet popup
 * New styling for help.github.com
@@ -3390,58 +3407,58 @@
 * Contact troubles style
 * Octotip styling
 
-#### Version 1.2.8 (5/6/2011)
+### Version 1.2.8 (5/6/2011)
 
 * Added milstone calendar styling.
 * Issue dropdown styling.
 * Search button fix.
 * Assignee icon fix.
 
-#### Version 1.2.7 (4/13/2011)
+### Version 1.2.7 (4/13/2011)
 
 * Added styling to new issues layout.
 * Minor fixes to wiki, editor, repository and pull request page styling.
 
-#### Version 1.2.6 (2/25/2011)
+### Version 1.2.6 (2/25/2011)
 
 * Wiki Editor styling with icons
 
-#### Version 1.2.5 (2/21/2011)
+### Version 1.2.5 (2/21/2011)
 
 * Fixed some borders - made them darker.
 * Added styling to code pages - hover code, comments.
 * Repository Network images replaced.
 
-#### Version 1.2.4 (2/18/2011)
+### Version 1.2.4 (2/18/2011)
 
 * Added styling to Blame file view.
 
-#### Version 1.2.3 (2/7/2011)
+### Version 1.2.3 (2/7/2011)
 
 * Fixed file listing background.
 * Added style to search autocomplete dropdown.
 * Styled wiki page code.
 
-#### Version 1.2.2 (1/10/2011)
+### Version 1.2.2 (1/10/2011)
 
 * Added CSS for watched repo list.
 
-#### Version 1.2.1 (1/4/2011)
+### Version 1.2.1 (1/4/2011)
 
 * Added images hosted in the gh-pages.
 * Fixed a few other problems.
 
-#### Version 1.2 (1/4/2011)
+### Version 1.2 (1/4/2011)
 
 * Updated to style missed github pages.
 * Optimized using http://www.cleancss.com/
 * Added comments for each block.
 * Copied to github.
 
-#### Version 1.1 (11/1/2010)
+### Version 1.1 (11/1/2010)
 
 * Updated to fix overflow issue - pushed the floating panels to the bottom of the page
 
-#### Version 1.0 (9/19/2010)
+### Version 1.0 (9/19/2010)
 
 * Original version submitted to userstyles.org
