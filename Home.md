@@ -1,5 +1,19 @@
 ## Change Log
 
+### Version 1.14.106 (8/18/2016)
+
+* Open-source: Brighten "<> with ♥ by GitHub". See [issue #388](https://github.com/StylishThemes/GitHub-Dark/issues/388).
+* Item hover: Bump selector specificity. See [issue #385](https://github.com/StylishThemes/GitHub-Dark/issues/385).
+* Global:
+  * Reduce gradient intensity slightly. Fixes [issue #392](https://github.com/StylishThemes/GitHub-Dark/issues/392).
+  * Also tweak brighter gradients.
+* Pulse: Fix bold text.
+* Organization: Set organization text color. See [pull #393](https://github.com/StylishThemes/GitHub-Dark/pull/393).
+* Search: Fix wiki search result highlights.
+* Integrations:
+  * Fix hover header text color.
+  * Fix category hover color.
+
 ### Version 1.14.105 (8/10/2016)
 
 * PR: Tweak background on branch actions frame.
