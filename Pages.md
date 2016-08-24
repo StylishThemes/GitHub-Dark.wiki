@@ -43,7 +43,9 @@ Please note that these pages (or similar ones) are targetted for styling. I don'
   * Issues: https://github.com/Mottie/tablesorter/issues
   * Milestones: https://github.com/Mottie/tablesorter/issues/milestones
 * Pull requests: https://github.com/Mottie/tablesorter/pulls
-* Wiki: https://github.com/Mottie/Github-Dark/wiki
+* Wiki:
+  * https://github.com/Mottie/Github-Dark/wiki
+  * [[broken]] wiki page link.
 * Pulse: https://github.com/Mottie/Github-Dark/pulse
 * Graphs: https://github.com/Mottie/Github-Dark/graphs
 * Network
