@@ -1,5 +1,12 @@
 ## Change Log
 
+### Version 1.14.108 (8/30/2016)
+
+* Graphs: Make network graph transparent to workaround Firefox bug. See [issue #395](https://github.com/StylishThemes/GitHub-Dark/issues/395).
+* Frontpage: Fix color of linked inline code.
+* Help: Brighten h2 & h3 headers.
+* Readme: Remove older change.
+
 ### Version 1.14.107 (8/25/2016)
 
 * Global:
