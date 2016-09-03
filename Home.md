@@ -1,5 +1,19 @@
 ## Change Log
 
+### Version 1.14.109 (9/3/2016)
+
+* Frontpage:
+  * User high resolution spinner for "Show more repos" button.
+  * Tweak and fix "Show more repos" buttons.
+* Global:
+  * Optimize SVG spinner further.
+  * Fix various text colors.
+  * Signup button: Consistent styling normal + hover is green. See [pull #397](https://github.com/StylishThemes/GitHub-Dark/pull/397).
+  * Tweak green button style.
+* Milestones: Fix open/close counters.
+* Meta: Fix typo calendar. See [pull #396](https://github.com/StylishThemes/GitHub-Dark/pull/396).
+* Readme: Fix dev dependencies link.
+
 ### Version 1.14.108 (8/30/2016)
 
 * Graphs: Make network graph transparent to workaround Firefox bug. See [issue #395](https://github.com/StylishThemes/GitHub-Dark/issues/395).
