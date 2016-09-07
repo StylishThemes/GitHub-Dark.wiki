@@ -1,5 +1,23 @@
 ## Change Log
 
+### Version 1.14.110 (9/6/2016)
+
+* Global:
+  * Remove darker h6 styling. See [issue #377](https://github.com/StylishThemes/GitHub-Dark/issues/377).
+  * Override default h6 style. See [issue #377](https://github.com/StylishThemes/GitHub-Dark/issues/377) again.
+  * Match HR background to H1 border. See [issue #377](https://github.com/StylishThemes/GitHub-Dark/issues/377).
+  * Make markdown blockquote match other blockquotes.
+  * Darken inline & unhighlighted code slightly.
+  * Break up box- and text-shadow groups.
+* Help:
+  * Fix code styling. See [issue #377](https://github.com/StylishThemes/GitHub-Dark/issues/377).
+  * Bright h4 headers. See [issue #377](https://github.com/StylishThemes/GitHub-Dark/issues/377).
+* Frontpage: Tweaks 'show more repos' button once more.
+* Meta: Use correct border shorthand ordering.
+* Options: Fix access token color
+* OAuth: Fix organization names.
+* Fix background in payments for failed/refunded txn. See [pull #400](https://github.com/StylishThemes/GitHub-Dark/pull/400); thanks [yaauie](https://github.com/yaauie)!
+
 ### Version 1.14.109 (9/3/2016)
 
 * Frontpage:
