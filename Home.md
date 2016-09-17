@@ -1,5 +1,15 @@
 ## Change Log
 
+### Version 1.15.2 (9/17/2016)
+
+* Global: Style disabled dropdown sections.
+* Projects: Invert preview images.
+* Developer:
+  * Style current topic indicator.
+  * Fix sidebar arrow hover.
+* Libraries: Bright text & fix jumbotron.
+* Blog: Use selected theme for `pre > code` block styling. See [issue #410](https://github.com/StylishThemes/GitHub-Dark/issues/410).
+
 ### Version 1.15.1 (9/16/2016)
 
 * Global: Style tutorial bubbles.
