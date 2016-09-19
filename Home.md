@@ -1,5 +1,23 @@
 ## Change Log
 
+### Version 1.15.3 (9/19/2016)
+
+* Global:
+  * Tweak grey background shades.
+  * Tweak light grey backgrounds.
+* Blog:
+  * Brighten H2 headers.
+  * Brighten all dark blog styles.
+* Developer:
+  * Many fixes.
+  * At least it's not fubar. Fixes [issue #413](https://github.com/StylishThemes/GitHub-Dark/issues/413).
+* Review:
+  * Fix another border.
+  * Another border fix.
+* Jupyter:
+  * Remove universal selector in Twilight theme.
+  * Remove table syntax highlight definition.
+
 ### Version 1.15.2 (9/17/2016)
 
 * Global: Style disabled dropdown sections.
