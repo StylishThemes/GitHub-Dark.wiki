@@ -1,5 +1,12 @@
 ## Change Log
 
+### Version 1.15.4 (9/21/2016)
+
+* Developer: More tweaks.
+* Meta:
+  * Optimize default background image further.
+  * Optimize PNGs, add select-arrow image.
+
 ### Version 1.15.3 (9/19/2016)
 
 * Global:
