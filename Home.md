@@ -1,5 +1,31 @@
 ## Change Log
 
+### Version 1.16.0 (9/25/2016)
+
+* Global: Remove `ace_` and `CodeMirror` selectors from the main theme. See [issue #422](https://github.com/StylishThemes/GitHub-Dark/issues/422).
+* Guides: Brighten headers. Fixes [issue #418](https://github.com/StylishThemes/GitHub-Dark/issues/418).
+* Trending: Style subheading.
+* Organization: Add border to team info box. Fixes [issue #420](https://github.com/StylishThemes/GitHub-Dark/issues/420).
+* Explore: Brighten subtitle.
+* Themes:
+  * Switch Twilight from ACE to CodeMirror. See [issue #422](https://github.com/StylishThemes/GitHub-Dark/issues/422).
+  * Add CodeMirror theme for Ambiance.
+  * Add CodeMirror theme for Cobalt.
+  * Add CodeMirror theme for Monokai.
+  * Add CodeMirror theme for Pastel-on-Dark.
+  * Add CodeMirror theme for Solarized-Dark.
+  * Add CodeMirror theme for Tomorrow-Night-Bright.
+  * Add CodeMirror theme for Tomoorow-Night-Eighties.
+  * Add CodeMirror theme for Vibrant Ink.
+  * Restructure folders.
+* Editor: Fix selection and remove selection style out of theme. See [issue #422](https://github.com/StylishThemes/GitHub-Dark/issues/422).
+* Meta:
+  * Add "Updating" section to README.
+  * Update devDependencies.
+  * Update issue template with instructions.
+  * Switch theme src and min location.
+  * Build min css from separate files with Twilight fallback. See [issue #422](https://github.com/StylishThemes/GitHub-Dark/issues/422).
+
 ### Version 1.15.4 (9/21/2016)
 
 * Developer: More tweaks.
