@@ -1,5 +1,24 @@
 ## Change Log
 
+### Version 1.16.1 (10/1/2016)
+
+* Form Select: Fix arrow icon.
+* Developer:
+  * Fix plain code style. See [issue #424](https://github.com/StylishThemes/GitHub-Dark/issues/424).
+  * Transparent table background & add border to `pre`.
+* Themes:
+  * Add partial Dracula support for CodeMirror &amp; Jupyter. See [issue #415](https://github.com/StylishThemes/GitHub-Dark/issues/415).
+  * Fix up Dracula CodeMirror theme.
+  * Added Monokai - Spacegray Eighties theme from [Sublime](https://github.com/pyoio/monokai-spacegray)  [pull #426](https://github.com/StylishThemes/GitHub-Dark/pull/426); thanks [@torrentails](https://github.com/torrentails); closes [issue #425](https://github.com/StylishThemes/GitHub-Dark/issues/425).
+* Meta:
+  * Ignore build folder in case it is not removed. See [issue #422](https://github.com/StylishThemes/GitHub-Dark/issues/422).
+  * Remove `.min.css` files from git. Fixes [issue #424](https://github.com/StylishThemes/GitHub-Dark/issues/424).
+  * Revert "Meta: Remove `.min.css` files from git". Fixes [issue #424](https://github.com/StylishThemes/GitHub-Dark/issues/424).
+  * Move `archive` folder to https://github.com/StylishThemes/Syntax-Themes.
+* Demo
+  * Use source theme files. See [issue #424](https://github.com/StylishThemes/GitHub-Dark/issues/424).
+  * Add Monokai Spacegray Eighties min &amp; demo.
+
 ### Version 1.16.0 (9/25/2016)
 
 * Global: Remove `ace_` and `CodeMirror` selectors from the main theme. See [issue #422](https://github.com/StylishThemes/GitHub-Dark/issues/422).
