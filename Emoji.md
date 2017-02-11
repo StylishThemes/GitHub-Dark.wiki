@@ -12,13 +12,15 @@
 | :grey_question: | :zzz: | :dash: | :sweat_drops: | :notes: | :musical_note: | :fire: | :hankey: | :poop: | :shit: | :+1: | :thumbsup: |
 | :-1: | :thumbsdown: | :ok_hand: | :punch: | :facepunch: | :fist: | :v: | :wave: | :hand: | :raised_hand: | :open_hands: | :point_up: |
 | :point_down: | :point_left: | :point_right: | :raised_hands: | :pray: | :point_up_2: | :clap: | :muscle: | :metal: | :fu: | :walking: | :runner: |
-| :running: | :couple: | :family: | :two_men_holding_hands: | :two_women_holding_hands: | :dancer: | :dancers: | :ok_woman: | :no_good: | :information_desk_person: | :raising_hand: | :bride_with_veil: |
-| :person_with_pouting_face: | :person_frowning: | :bow: | :couplekiss: | :couple_with_heart: | :massage: | :haircut: | :nail_care: | :boy: | :girl: | :woman: | :man: |
-| :baby: | :older_woman: | :older_man: | :person_with_blond_hair: | :man_with_gua_pi_mao: | :man_with_turban: | :construction_worker: | :cop: | :angel: | :princess: | :smiley_cat: | :smile_cat: |
-| :heart_eyes_cat: | :kissing_cat: | :smirk_cat: | :scream_cat: | :crying_cat_face: | :joy_cat: | :pouting_cat: | :japanese_ogre: | :japanese_goblin: | :see_no_evil: | :hear_no_evil: | :speak_no_evil: |
-| :guardsman: | :skull: | :feet: | :lips: | :kiss: | :droplet: | :ear: | :eyes: | :nose: | :tongue: | :love_letter: | :bust_in_silhouette: |
-| :busts_in_silhouette: | :speech_balloon: | :thought_balloon: | :feelsgood: | :finnadie: | :goberserk: | :godmode: | :hurtrealbad: | :rage1: | :rage2: | :rage3: | :rage4: |
-| :suspect: | :trollface: |
+| :running: | :couple: | :family: | :family_man_boy: | :family_man_boy_boy: | :family_man_girl: | :family_man_girl_boy: ‍| :family_man_girl_girl: ‍‍| :family_man_man_boy: | :family_man_man_boy_boy: | :family_man_man_girl: | :family_man_man_girl_boy: |
+| :family_man_man_girl_girl: ‍| :family_man_woman_boy: | :family_man_woman_boy_boy: | :family_man_woman_girl: ‍| :family_man_woman_girl_boy: ‍| :family_man_woman_girl_girl: ‍‍| :family_woman_boy: | :family_woman_boy_boy: | :family_woman_girl: ‍| :family_woman_girl_boy: ‍| :family_woman_girl_girl: ‍‍| :family_woman_woman_boy: |
+| :family_woman_woman_boy_boy: | :family_woman_woman_girl: ‍| :family_woman_woman_girl_boy: ‍| :family_woman_woman_girl_girl: | :two_men_holding_hands: | :two_women_holding_hands: | :dancer: | :dancers: | :ok_woman: | :no_good: | :information_desk_person: | :raising_hand: |
+| :bride_with_veil: | :person_with_pouting_face: | :person_frowning: | :bow: | :couplekiss_man_man: | :couplekiss_man_woman: | :couplekiss_woman_woman: | :couple_with_heart: | :couple_with_heart_man_man: | :couple_with_heart_woman_man: | :couple_with_heart_woman_woman: | :massage: |
+| :haircut: | :nail_care: | :boy: | :girl: | :woman: | :man: | :baby: | :older_woman: | :older_man: | :person_with_blond_hair: | :man_with_gua_pi_mao: | :man_with_turban: |
+| :construction_worker: | :cop: | :angel: | :princess: | :smiley_cat: | :smile_cat: | :heart_eyes_cat: | :kissing_cat: | :smirk_cat: | :scream_cat: | :crying_cat_face: | :joy_cat: |
+| :pouting_cat: | :japanese_ogre: | :japanese_goblin: | :see_no_evil: | :hear_no_evil: | :speak_no_evil: | :guardsman: | :skull: | :feet: | :lips: | :kiss: | :droplet: |
+| :ear: | :eyes: | :nose: | :tongue: | :love_letter: | :bust_in_silhouette: | :busts_in_silhouette: | :speech_balloon: | :thought_balloon: | :feelsgood: | :finnadie: | :goberserk: |
+| :godmode: | :hurtrealbad: | :rage1: | :rage2: | :rage3: | :rage4: | :suspect: | :trollface: |
 
 # Nature
 
@@ -93,9 +95,10 @@
 | :clock130: | :clock10: | :clock1030: | :clock11: | :clock1130: | :clock12: | :clock1230: | :clock2: | :clock230: | :clock3: | :clock330: | :clock4: |
 | :clock430: | :clock5: | :clock530: | :clock6: | :clock630: | :clock7: | :clock730: | :clock8: | :clock830: | :clock9: | :clock930: | :heavy_dollar_sign: |
 | :copyright: | :registered: | :tm: | :x: | :heavy_exclamation_mark: | :bangbang: | :interrobang: | :o: | :heavy_multiplication_x: | :heavy_plus_sign: | :heavy_minus_sign: | :heavy_division_sign: |
-| :white_flower: | :100: | :heavy_check_mark: | :ballot_box_with_check: | :radio_button: | :link: | :curly_loop: | :wavy_dash: | :part_alternation_mark: | :trident: | :white_large_square: | :white_check_mark: |
-| :black_square_button: | :white_square_button: | :black_circle: | :white_circle: | :red_circle: | :large_blue_circle: | :large_blue_diamond: | :large_orange_diamond: | :small_blue_diamond: | :small_orange_diamond: | :small_red_triangle: | :small_red_triangle_down: |
-| :shipit: |
+| :white_flower: | :100: | :heavy_check_mark: | :ballot_box_with_check: | :radio_button: | :link: | :curly_loop: | :wavy_dash: | :part_alternation_mark: | :trident: | :black_small_square: | :white_small_square: |
+| :black_medium_small_square: | :white_medium_small_square: | :black_medium_square: | :white_medium_square: | :black_large_square: | :white_large_square: | :white_check_mark: | :black_square_button: | :white_square_button: | :black_circle: | :white_circle: | :red_circle: |
+| :large_blue_circle: | :large_blue_diamond: | :large_orange_diamond: | :small_blue_diamond: | :small_orange_diamond: | :small_red_triangle: | :small_red_triangle_down: | :shipit: |
 
-:black_large_square:
+
 :black_square:
+:couplekiss:
