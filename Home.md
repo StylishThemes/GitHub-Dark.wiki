@@ -1,5 +1,9 @@
 ## Change Log
 
+### **No longer updated**
+
+This change log is essentially a duplicate of the [commits list](https://github.com/StylishThemes/GitHub-Dark/commits/master). We decided to stop updating this list after every release and spend more time doing fun things!
+
 ### Version 1.16.2 (10/1/2016)
 
 * Themes:

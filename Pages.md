@@ -67,12 +67,12 @@ Please note that these pages (or similar ones) are targetted for styling. I don'
   * Code Freq: https://github.com/Mottie/Github-Dark/graphs/code-frequency
   * Punchcard: https://github.com/Mottie/Github-Dark/graphs/punch-card
 
-## REPO OWNER 
+## REPO OWNER
 * Repo settings
   * Settings: https://github.com/Mottie/Github-Dark/settings (per repo owner)
   * Collaborators: https://github.com/Mottie/Github-Dark/settings/collaboration
   * Service Hooks: https://github.com/Mottie/Github-Dark/settings/hooks
-  * Deplay Keys: https://github.com/Mottie/Github-Dark/settings/keys 
+  * Deplay Keys: https://github.com/Mottie/Github-Dark/settings/keys
 
 ## HELP
 * Main: https://help.github.com/
@@ -89,7 +89,7 @@ Please note that these pages (or similar ones) are targetted for styling. I don'
 * Forks: https://gist.github.com/Mottie/461488/forks
 
 ## STATUS
-* Main: https://status.github.com/ 
+* Main: https://status.github.com/
 
 ## DEVELOPER
 * Main: http://developer.github.com/

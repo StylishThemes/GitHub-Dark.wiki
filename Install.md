@@ -8,6 +8,16 @@ This method requires a user script extension/addon like [Greasemonkey](https://a
 
 Check out the [GitHub-Dark-Script](https://github.com/StylishThemes/GitHub-Dark-Script) repository for details on how to [install](https://github.com/StylishThemes/GitHub-Dark-Script/wiki/Install) and [use](https://github.com/StylishThemes/GitHub-Dark-Script/wiki/Home) the script.
 
+# Stylus
+
+This addon is a fork of Stylish before it became part of SimilarWeb in Jan 2017 (see [issue #455](https://github.com/StylishThemes/GitHub-Dark/issues/455)).
+
+At this time it is only available for Chrome:
+
+* [Chrome](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)
+
+Since it is a fork, it interacts with userstyles.org exactly as it did before.
+
 # Stylish
 
 For this method of applying the GitHub-Dark style, you will first need the Stylish browser extension/addon. It is available for:
@@ -36,7 +46,7 @@ The style can usually be installed automatically from userstyles.org, with Safar
     * Tiled, or to fit the window (uses `background: cover`).
     * Attachment: fix or scrolled.
   * Pick a code tab size to be applied to all pre code blocks (only seen if tabs are used).
-* Click the "Install with Stylish" button.
+* Click the "Install with Stylus" or "Install with Stylish" button.
 
 ## Manual installation
 

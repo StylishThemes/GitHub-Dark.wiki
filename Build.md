@@ -10,6 +10,8 @@
     ```js
     {
       "theme"    : "idle-fingers",
+      "themeCM"  : "twilight",
+      "themeJP"  : "twilight",
       "color"    : "#008080",
       "font"     : "Menlo",
       "image"    : "url(https://raw.githubusercontent.com/StylishThemes/GitHub-Dark/master/images/backgrounds/bg-tile1.png)",
@@ -31,9 +33,21 @@
 ### Build Options
 
 #### theme
-* Add an available Ace editor syntax highlighting theme.
-* A full list can be [found here](http://ace.c9.io/tool/mode_creator.html) (only the dark themes were added).
-* Set this option to `"default"` or `""` (empty string) to keep the original Ace editor theme, but with a darker background.
+* Set GitHub syntax highlighting theme.
+* Set this option to match any of the themes available in the `themes/github` folder.
+* GitHub uses their own "prettylights" syntax highlighter, so making an existing syntax highlighting theme for this system usually requires manually editing the colors. For custom themes, try out the [github-syntax-theme-generator](https://github.com/primer/github-syntax-theme-generator).
+* The name is case insensitive & any spaces in the name will be replaced with a dash (`-`).
+
+#### themeCM
+* Set CodeMirror syntax highlighting theme.
+* Set this option to match any of the themes available in the `themes/codemirror` folder.
+* A full list can be [found here](https://codemirror.net/demo/theme.html) (only the dark themes were added to this repository).
+* The name is case insensitive & any spaces in the name will be replaced with a dash (`-`).
+
+#### themeJP
+* Set Jupyter Notebook syntax highlighting theme.
+* Set this option to match any of the themes available in the `themes/jupyter` folder.
+* This theme uses the pygments syntax highlighter. Many pygments themes are available, but we have not included all available themes in our repo. Look at our [Syntax-Themes repository](https://github.com/StylishThemes/Syntax-Themes/tree/master/pygments) in the `css-github` folder for ready-to-add themes; all you need to do is request it!
 * The name is case insensitive & any spaces in the name will be replaced with a dash (`-`).
 
 #### color
