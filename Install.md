@@ -32,12 +32,13 @@ For this method of applying the GitHub-Dark style, you will first need the Styli
 
 The style can usually be installed automatically from userstyles.org, with Safari possibly being an exception, where you install the Style by using the 'S' button and searching for `Github Dark`. Manual installation is also possible, as described below.
 
-## Automatic installation from userstyles.org
+# Automatic installation from userstyles.org
 
 ![options](https://user-images.githubusercontent.com/136959/27225436-b557a986-525f-11e7-8134-e28a9f2410ee.png)
 
-* Go to https://userstyles.org/styles/37035/ to find the GitHub-Dark style.
-* Below the description, click on the "Advanced Style Settings" then make your desired selections (described from left-to-right, and top-to-bottom):
+Go to https://userstyles.org/styles/37035/ to find the GitHub-Dark style.
+
+Below the description, click on the "Advanced Style Settings" then make your desired selections (described from left-to-right, and top-to-bottom):
 
 ### Base color scheme
 
@@ -101,13 +102,15 @@ Choose how code is to be wrapped
 * No Wrap - keep the default behavior where you must scroll horizontally to view the overflowing code.
 
 
-### Install
+### Install or Update
 
 Once all of your desire choices have been made, click the "Install Style" (Stylus) or "Install with Stylish" button if installing for the first time.
 
 The button will change to "Update Style" if the userstyle is already installed.
 
-## Manual installation
+Since userstyles.org was updated with a new layout, it appears to not remember these custom settings, so you will likely need to re-apply each customization manually.
+
+# Manual installation
 
 * Manual installation varies between browsers as described below.
 * To build a custom style package, refer to the [[Build]] section.
