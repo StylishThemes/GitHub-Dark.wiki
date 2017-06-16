@@ -32,7 +32,7 @@ The style can usually be installed automatically from userstyles.org, with Safar
 
 ## Automatic installation from userstyles.org
 
-![options](http://stylishthemes.github.io/GitHub-Dark/images/wiki/userstyles-options.png)
+![options](https://user-images.githubusercontent.com/136959/27225436-b557a986-525f-11e7-8134-e28a9f2410ee.png)
 
 * Go to https://userstyles.org/styles/37035/ to find the GitHub-Dark style.
 * To the right of the screenshot, make your desired selections:
