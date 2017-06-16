@@ -14,7 +14,9 @@ This addon is a fork of Stylish before it became part of SimilarWeb in Jan 2017 
 
 At this time it is only available for Chrome:
 
+* [Firefox](https://addons.mozilla.org/en-US/firefox/addon/styl-us/)
 * [Chrome](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)
+* [Opera](https://addons.opera.com/en-gb/extensions/details/stylus/)
 
 Since it is a fork, it interacts with userstyles.org exactly as it did before.
 
@@ -35,18 +37,75 @@ The style can usually be installed automatically from userstyles.org, with Safar
 ![options](https://user-images.githubusercontent.com/136959/27225436-b557a986-525f-11e7-8134-e28a9f2410ee.png)
 
 * Go to https://userstyles.org/styles/37035/ to find the GitHub-Dark style.
-* To the right of the screenshot, make your desired selections:
-  * Select a syntax highlighting theme. You can [preview the style using this demo](http://stylishthemes.github.io/GitHub-Dark/).
-  * Pick a base color scheme. Essentially all the links and highlighted panels on GitHub will use this selected color.
-  * Choose to include a background image
-    * Use the default (this adds a base64 encoded image).
-    * Provide a link to your own. Please see the [[Image]] wiki page for more details on how to do this to get around the Content Security Policy.
-    * Or, upload an image (this converts the image into a base64 encoded code).
-  * Choose how to apply the background image:
-    * Tiled, or to fit the window (uses `background: cover`).
-    * Attachment: fix or scrolled.
-  * Pick a code tab size to be applied to all pre code blocks (only seen if tabs are used).
-* Click the "Install with Stylus" or "Install with Stylish" button.
+* Below the description, click on the "Advanced Style Settings" then make your desired selections (described from left-to-right, and top-to-bottom):
+
+### Base color scheme
+
+Use the color picker to choose a "base color". Essentially all the links and highlighted panels on GitHub will use this selected color.
+
+### GitHub syntax theme
+
+Select one of the supported GitHub syntax themes. This syntax highlighting theme is used in GitHub's markdown.
+
+### CodeMirror syntax theme
+
+Select one of the supported CodeMirror syntax themes. This syntax highlighting theme is used when editing Gist's and wiki pages.
+
+### Jupyter syntax theme
+
+Select one of the supported Jupyter syntax themes. This syntax highlighting theme is used in Jupyter Notebook pages.
+
+This is the only theme where you can [preview the style in this demo](http://stylishthemes.github.io/GitHub-Dark/).
+
+### Background image
+
+* The "default" background (base64 encoded image) has light diagnonal blocks.
+* The "original" background (base64 encoded image) has vertically and horizontally oriented blocks in various grey scale.
+* You can provide a link to your own background image. Please see the [[Image]] wiki page for more details on how to do this to get around GitHub's Content Security Policy.
+* Or, upload an image (this converts the image into a base64 encoded code).
+
+### Background image type
+
+Choose how to apply the background image:
+
+* Tiled - Tiles the background image both horizontally and vertically (using `background-repeat: repeat`).
+* Fit - Set the background to fit the window (using `background: cover`).
+
+### Background image attachment
+
+Choose how to attach the background image:
+
+* Fix - The background remains fixed while scrolling the page both horizontally &amp; vertically.
+* Scrolled - The background scrolls while the page scrolls.
+
+### Code tab size
+
+Choose an available code tab size:
+
+* Choices are 2, 3, 4, 5 and 8 - if you don't see your choice, open an issue to let us know.
+* This sets the tab size only within code blocks and only when tabs are used in the code.
+
+### Code font
+
+Choose a code font family
+
+* This font *must* be installed in your OS to be visible.
+* The script does not use `@font-face` to load in external fonts due to GitHub's Content Security Policy (CSP).
+* The chosen name is added first to a font stack and applied to all code blocks.
+
+### Code wrap
+
+Choose how code is to be wrapped
+
+* Wrap - globally set long code blocks to automatically wrap at the edge of the viewport.
+* No Wrap - keep the default behavior where you must scroll horizontally to view the overflowing code.
+
+
+### Install
+
+Once all of your desire choices have been made, click the "Install Style" (Stylus) or "Install with Stylish" button if installing for the first time.
+
+The button will change to "Update Style" if the userstyle is already installed.
 
 ## Manual installation
 
