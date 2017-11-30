@@ -88,34 +88,3 @@
 * When `false`, the resulting css file will include the outer `@-moz-document ... { ... }` wrapper for Firefox.
 * When `true`, the resulting css file will not include the outer wrapper to make it easier to copy &amp; paste the style into the webkit Stylish editor.
 * Note: This option is ignored when building a style to be added to userstyles.org.
-
-### Grunt tasks
-* All tasks create a css file within the repository's root directory.
-
-#### Grunt (default)
-* Run `grunt` to build the custom theme using the `build.json` settings.
-* This is similar to the way that userstyles.org builds the style from your selections, except you'll need to manually copy &amp; paste the file contents into the browser's stylish editor.
-* This method simply removes the requirement of using the userstyles.org site.
-
-#### Grunt clean
-* Run `grunt clean` to run the [`perfectionist`](https://github.com/ben-eb/perfectionist) script and reformat the css. The script will:
-  * Wrap selectors at 80 characters.
-  * Reindent the css.
-  * Remove extra carriage returns.
-
-#### Grunt minify
-* Run `grunt minify` to build your custom theme using the `build.json` settings, then minify the css.
-* The main issues with doing this are:
-  * **Pasting this style into the Chrome editor (maybe all webkit editors) will truncate the style, so this method is not useful**.
-  * In Firefox, you will be limited to not being able to easily find & edit the style to customize it even further, within the stylish editor.
-
-#### Grunt user
-* Run `grunt user` to create a style that can be directly copy & pasted into the http://userstyles.org/styles/37035 style.
-* Editing of the userstyles.org site styles is currently reserved for the [owners](https://github.com/orgs/StylishThemes/teams/owners) of the StylishThemes organization.
-
-#### Grunt usermin
-* Run `grunt usermin` to create a style that can be directly copy & pasted into the http://userstyles.org/styles/37035 style.
-* Note: This minified css appears to work on userstyles.org without any issues, but when the user tries to view the css there ("Show CSS" toggle), it gets truncated (horizontally).
-
-#### Grunt watch
-* Adds a watch task to the github-dark.css file.
