@@ -1,19 +1,18 @@
 # GitHub-Dark Tested Pages
 
-Please note that these pages (or similar ones) are targetted for styling. I don't always check every single page when making changes to the repo, but it's a nice to have list. Also please feel free to add pages as necessary.
+Please note that these pages (or similar ones) are targeted for styling. We don't check every single page when making changes to the repo, but it's a nice to have list. Also please feel free to add, remove or update pages as necessary.
 
 ## MAIN
 * Root page (logged in/out): https://github.com/
 * Explore: https://github.com/explore
-* Features: https://github.com/features/projects
-* Blog (with search): https://github.com/blog/search?q=github
+* Features: https://github.com/features
+* Blog: https://blog.github.com/
 * Contact: https://github.com/contact
 * Status: https://status.github.com/
 * Api/Developer: http://developer.github.com/
 * About:
   * About: https://github.com/about
-  * Team: https://github.com/about/team
-  * Jobs: https://github.com/about/jobs
+  * Careers: https://github.com/about/careers
   * Press: https://github.com/about/press
 * Search result:
   * Repos: https://github.com/search?q=jquery&search_target=global&ref=cmdform
@@ -23,56 +22,65 @@ Please note that these pages (or similar ones) are targetted for styling. I don'
 * Notifications: https://github.com/notifications
 * Watched Repos: https://github.com/watching
 
-## USER/ORGANIZATION
-* Main
-  * User: https://github.com/Mottie
-  * Organization: https://github.com/StylishThemes
+## USER
+* Main: https://github.com/Mottie
 * Repos: https://github.com/Mottie?tab=repositories
-* Activity: https://github.com/Mottie?tab=activity
-* Members: https://github.com/orgs/StylishThemes/members
-* Teams: https://github.com/orgs/StylishThemes/teams
+* Stars: https://github.com/Mottie?tab=stars
+* Followers: https://github.com/silverwind?tab=followers
+* Following: https://github.com/silverwind?tab=following
 * Settings: https://github.com/settings/profile
 * RSS Feed: https://github.com/silverwind.atom (Firefox)
 
+## ORGANIZATION
+* Main: https://github.com/StylishThemes
+* Repos: https://github.com/StylishThemes
+* People: https://github.com/orgs/StylishThemes/people
+* Outside collaborators: https://github.com/orgs/StylishThemes/outside-collaborators
+* Teams: https://github.com/orgs/StylishThemes/teams
+* Teams/{team} (chat): https://github.com/orgs/StylishThemes/teams/github
+* Projects: https://github.com/orgs/StylishThemes/projects
+* Settings: https://github.com/organizations/StylishThemes/settings/profile
+
 ## REPO
 * Empty: https://github.com/exocet/RpgCharacterGenerator
-* Main: https://github.com/Mottie/Github-Dark
-* Watchers: https://github.com/Mottie/Github-Dark/watchers
-* Stargazers: https://github.com/Mottie/Github-Dark/stargazers
+* Main: https://github.com/StylishThemes/GitHub-Dark
+* Watchers: https://github.com/StylishThemes/GitHub-Dark/watchers
+* Stargazers: https://github.com/StylishThemes/GitHub-Dark/stargazers
 * Issues:
-  * Issues: https://github.com/Mottie/tablesorter/issues
-  * Milestones: https://github.com/Mottie/tablesorter/issues/milestones
-* Pull requests: https://github.com/Mottie/tablesorter/pulls
+  * Issues: https://github.com/StylishThemes/GitHub-Dark/issues
+  * Milestones: https://github.com/StylishThemes/GitHub-Dark/issues/milestones
+* Pull requests: https://github.com/StylishThemes/GitHub-Dark/pulls
 * Wiki:
-  * https://github.com/Mottie/Github-Dark/wiki
+  * https://github.com/StylishThemes/GitHub-Dark/wiki
   * [[broken]] wiki page link.
-* Pulse: https://github.com/Mottie/Github-Dark/pulse
-* Graphs: https://github.com/Mottie/Github-Dark/graphs
-* Network
-  * graph: https://github.com/Mottie/Github-Dark/network
-  * members: https://github.com/Mottie/Github-Dark/network/members
+* Insights:
+  * Pulse: https://github.com/StylishThemes/GitHub-Dark/pulse
+  * Contributors: https://github.com/StylishThemes/GitHub-Dark/graphs/contributors
+  * Community: https://github.com/StylishThemes/GitHub-Dark/community
+  * Traffic: https://github.com/StylishThemes/GitHub-Dark/graphs/traffic
+  * Commits: https://github.com/StylishThemes/GitHub-Dark/graphs/commit-activity
+  * Code Freq: https://github.com/StylishThemes/GitHub-Dark/graphs/code-frequency
+  * Dependencies: https://github.com/StylishThemes/GitHub-Dark/network/dependencies
+  * Dependents: https://github.com/StylishThemes/GitHub-Dark/network/dependents
+  * Network: https://github.com/StylishThemes/GitHub-Dark/network
+  * Forks: https://github.com/StylishThemes/GitHub-Dark/network/members
 
-* Code: https://github.com/Mottie/Github-Dark/blob/master/github-dark.css
-* Commits: https://github.com/Mottie/Github-Dark/commits/master
-  * Diff: https://github.com/Mottie/Github-Dark/commit/c3332c37f039f3b71182586e4ae4784a6b531246
+* Code: https://github.com/StylishThemes/GitHub-Dark/blob/master/github-dark.css
+* Commits: https://github.com/StylishThemes/GitHub-Dark/commits/master
+  * Diff: https://github.com/StylishThemes/GitHub-Dark/commit/c3332c37f039f3b71182586e4ae4784a6b531246
   * Failed Test Commit: https://github.com/lycus/exmake/pull/24
-* Branches: https://github.com/Mottie/Github-Dark/branches
+* Branches: https://github.com/StylishThemes/GitHub-Dark/branches
 * Releases:
-  * Type 1: https://github.com/Mottie/Github-Dark/releases
+  * Type 1: https://github.com/StylishThemes/GitHub-Dark/releases
   * Type 2: https://github.com/lycus/exmake/releases
-* Tags: https://github.com/Mottie/Github-Dark/tags
-* Contributors:
-  * Contributors: https://github.com/Mottie/Github-Dark/graphs/contributors
-  * Commits: https://github.com/Mottie/Github-Dark/graphs/commit-activity
-  * Code Freq: https://github.com/Mottie/Github-Dark/graphs/code-frequency
-  * Punchcard: https://github.com/Mottie/Github-Dark/graphs/punch-card
+* Tags: https://github.com/StylishThemes/GitHub-Dark/tags
 
 ## REPO OWNER
 * Repo settings
-  * Settings: https://github.com/Mottie/Github-Dark/settings (per repo owner)
-  * Collaborators: https://github.com/Mottie/Github-Dark/settings/collaboration
-  * Service Hooks: https://github.com/Mottie/Github-Dark/settings/hooks
-  * Deplay Keys: https://github.com/Mottie/Github-Dark/settings/keys
+  * Settings: https://github.com/StylishThemes/GitHub-Dark/settings (per repo owner)
+  * Collaborators: https://github.com/StylishThemes/GitHub-Dark/settings/collaboration
+  * Service Hooks: https://github.com/StylishThemes/GitHub-Dark/settings/hooks
+  * Deplay Keys: https://github.com/StylishThemes/GitHub-Dark/settings/keys
 
 ## HELP
 * Main: https://help.github.com/
