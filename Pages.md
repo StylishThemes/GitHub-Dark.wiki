@@ -64,7 +64,6 @@ Please note that these pages (or similar ones) are targeted for styling. We don'
   * Dependents: https://github.com/StylishThemes/GitHub-Dark/network/dependents
   * Network: https://github.com/StylishThemes/GitHub-Dark/network
   * Forks: https://github.com/StylishThemes/GitHub-Dark/network/members
-
 * Code: https://github.com/StylishThemes/GitHub-Dark/blob/master/github-dark.css
 * Commits: https://github.com/StylishThemes/GitHub-Dark/commits/master
   * Diff: https://github.com/StylishThemes/GitHub-Dark/commit/c3332c37f039f3b71182586e4ae4784a6b531246
