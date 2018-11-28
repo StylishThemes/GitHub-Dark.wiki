@@ -11,7 +11,7 @@ Open the [GitHub-Dark.css](https://github.com/StylishThemes/GitHub-Dark/blob/mas
   then insert the URL of your selected background image (please see [[Image]] wiki page for more details).
   * The `/*[[bg-options]]*/`  can be replaced with the `background-size`, `background-repeat` and `background-position` settings, as desired.
   * Replace the `/*[[bg-attachment]]*/ fixed` with the desired background attachment setting, either "fixed" or "scroll".
-  * When encountering `/*[[base-color]]*/ #4183C4`, replace that entire selection with the desired base color which is essentially applied to all links and selected panels.
+  * When encountering `/*[[base-color]]*/ #4f8cc9`, replace that entire selection with the desired base color which is essentially applied to all links and selected panels.
   * Then the `/*[[tab-size]]*/ 4` placeholder can get replaced if you want to change the `pre` code tab size.
   * Lastly, the `/*[[syntax-theme]]*/` will require you to remove everything from that placeholder to just before the closing bracket `}` at the end of the file, then replace it with the style from your selected syntax highlighting theme.
 
