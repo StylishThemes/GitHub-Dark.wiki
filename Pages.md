@@ -104,3 +104,4 @@ Please note that these pages (or similar ones) are targeted for styling. We don'
 ## MISCELLANEOUS
 * Coupon: https://github.com/redeem
 * Integrations: https://github.com/integrations
+* Jupyter pages syntax highlighting: https://github.com/sujitpal/statlearning-notebooks/blob/master/src/chapter2.ipynb
