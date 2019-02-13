@@ -1,4 +1,4 @@
-Sections: [User Script](#user-script) | [Stylish](#stylish) ([automatic](#automatic-installation-from-userstylesorg) or [manual](#manual-installation) installation - [Firefox](#firefox) & [webkit browsers](#chrome-and-modern-opera))
+Sections: [User Script](#user-script) | [Stylus](#stylus) ([automatic](#automatic-installation-from-github) or [manual](#manual-installation) installation - [Firefox](#firefox) & [webkit browsers](#chrome-and-modern-opera))
 
 # User script
 
@@ -19,6 +19,10 @@ At this time it is only available for Chrome:
 * [Opera](https://addons.opera.com/en-gb/extensions/details/stylus/)
 
 Since it is a fork, it interacts with userstyles.org exactly as it did before.
+
+# Automatic Installation from GitHub.
+
+To be filled in.
 
 ### Base color scheme
 
