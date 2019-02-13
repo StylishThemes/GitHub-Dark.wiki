@@ -20,26 +20,6 @@ At this time it is only available for Chrome:
 
 Since it is a fork, it interacts with userstyles.org exactly as it did before.
 
-# Stylish
-
-For this method of applying the GitHub-Dark style, you will first need the Stylish browser extension/addon. It is available for:
-
-* [Firefox](https://addons.mozilla.org/en-US/firefox/addon/2108/)
-* [Chrome](https://chrome.google.com/extensions/detail/fjnbnpbmkenffdnngjfgmeleoegfcffe)
-* [Opera](https://addons.opera.com/en/extensions/details/stylish/)
-* [Safari](http://sobolev.us/stylish/)
-* [Firefox Mobile](https://addons.mozilla.org/en-US/firefox/addon/2108/)
-
-The style can usually be installed automatically from userstyles.org, with Safari possibly being an exception, where you install the Style by using the 'S' button and searching for `Github Dark`. Manual installation is also possible, as described below.
-
-# Automatic installation from userstyles.org
-
-![options](https://user-images.githubusercontent.com/136959/27225436-b557a986-525f-11e7-8134-e28a9f2410ee.png)
-
-Go to https://userstyles.org/styles/37035/ to find the GitHub-Dark style.
-
-Below the description, click on the "Advanced Style Settings" then make your desired selections (described from left-to-right, and top-to-bottom):
-
 ### Base color scheme
 
 Use the color picker to choose a "base color". Essentially all the links and highlighted panels on GitHub will use this selected color.
