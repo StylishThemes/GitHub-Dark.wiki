@@ -2,13 +2,13 @@ Sections: [User Script](#user-script) | [Stylus](#stylus) ([automatic](#automati
 
 # User script
 
-A user script has an advantage over the Stylish addon version in that you can *dynamically change all of the options*, like color, background image, syntax highlighting theme, etc. Additionally, the script adds a code wrap toggle button to all blocks of code.
+A user script can be installed in browsers that are not supported by available style managers, like Safari. Additionally, the script adds a code wrap toggle button to all blocks of code.
 
 This method requires a user script extension/addon like [Greasemonkey](https://addons.mozilla.org/en-US/firefox/addon/greasemonkey/) (Firefox) or [Tampermonkey](https://tampermonkey.net/) (most browsers).
 
 Check out the [GitHub-Dark-Script](https://github.com/StylishThemes/GitHub-Dark-Script) repository for details on how to [install](https://github.com/StylishThemes/GitHub-Dark-Script/wiki/Install) and [use](https://github.com/StylishThemes/GitHub-Dark-Script/wiki/Home) the script.
 
-# Stylus
+# [Stylus](https://add0n.com/stylus.html)
 
 This addon is a fork of Stylish before it became part of SimilarWeb in Jan 2017 (see [issue #455](https://github.com/StylishThemes/GitHub-Dark/issues/455)).
 
@@ -18,11 +18,28 @@ At this time it is only available for Chrome:
 * [Chrome](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)
 * [Opera](https://addons.opera.com/en-gb/extensions/details/stylus/)
 
-Since it is a fork, it interacts with userstyles.org exactly as it did before.
+Since it is a fork, it interacts with userstyles.org as it did before.
 
-# Automatic Installation from GitHub.
+# [Cascadea](https://cascadea.app/)
 
-To be filled in.
+This is a style manager exclusively for Safari:
+
+* It does not yet support the usercss format (`.user.css` file extension).
+* It will work with the [gitHub-dark.css](https://raw.githubusercontent.com/StylishThemes/GitHub-Dark/master/github-dark.css) file; but no customization is available.
+* Customize the dark style by following the [[build|Build]] instructions.
+
+# Installation
+
+We've archived all of our styles on userstyles.org due to their unsavory practices.
+
+install the style using one of these methods:
+
+📦 [Install the usercss](https://raw.githubusercontent.com/StylishThemes/GitHub-Dark/master/github-dark.user.css) which supports automatic updates and customization.<br>
+📦 [Install GitHub-Dark Script](https://raw.githubusercontent.com/StylishThemes/GitHub-Dark-Script/master/github-dark-script.user.js) which supports automatic updates and customization. Refer to its [README](https://github.com/StylishThemes/GitHub-Dark-Script/blob/master/README.md).<br>
+📦 [Install manually from GitHub](https://raw.githubusercontent.com/StylishThemes/GitHub-Dark/master/github-dark.css) with no customization, but useful for development &amp; installation in Cascadea. The style is in Mozilla format.<br>
+📦 [Install via custom build](https://github.com/StylishThemes/GitHub-Dark/wiki/Build) with customization from configuration file. Refer to [this wiki page](https://github.com/StylishThemes/GitHub-Dark/wiki/Install) for more details.
+
+# Options
 
 ### Base color scheme
 
@@ -48,6 +65,7 @@ This is the only theme where you can [preview the style in this demo](http://sty
 * The "original" background (base64 encoded image) has vertically and horizontally oriented blocks in various grey scale.
 * You can provide a link to your own background image. Please see the [[Image]] wiki page for more details on how to do this to get around GitHub's Content Security Policy.
 * Or, upload an image (this converts the image into a base64 encoded code).
+* :warning: Make sure to wrap the image with `url()`.
 
 ### Background image type
 
@@ -67,7 +85,7 @@ Choose how to attach the background image:
 
 Choose an available code tab size:
 
-* Choices are 2, 3, 4, 5 and 8 - if you don't see your choice, open an issue to let us know.
+* Choices are 2 through 8 - if you don't see your choice, open an issue to let us know.
 * This sets the tab size only within code blocks and only when tabs are used in the code.
 
 ### Code font
@@ -78,6 +96,13 @@ Choose a code font family
 * The script does not use `@font-face` to load in external fonts due to GitHub's Content Security Policy (CSP).
 * The chosen name is added first to a font stack and applied to all code blocks.
 
+### Code font size
+
+Choose a code font size
+
+* `default` is only meant to be a placeholder value. It is not a valid setting!
+* Enter a font size number plus unit, e.g. `10px`, `2em`, `1.5rem`, etc.
+
 ### Code wrap
 
 Choose how code is to be wrapped
@@ -85,40 +110,26 @@ Choose how code is to be wrapped
 * Wrap - globally set long code blocks to automatically wrap at the edge of the viewport.
 * No Wrap - keep the default behavior where you must scroll horizontally to view the overflowing code.
 
-
-### Install or Update
-
-Once all of your desire choices have been made, click the "Install Style" (Stylus) or "Install with Stylish" button if installing for the first time.
-
-The button will change to "Update Style" if the userstyle is already installed.
-
-Since userstyles.org was updated with a new layout, it appears to not remember these custom settings, so you will likely need to re-apply each customization manually.
-
 # Manual installation
 
 * Manual installation varies between browsers as described below.
 * To build a custom style package, refer to the [[Build]] section.
-* To manually edit the style and add cusomizations, refer to the [[Editing]] page for detailed instructions.
+* To manually edit the style and add customizations, refer to the [[Editing]] page for detailed instructions.
 
-### Firefox
+## Firefox
 
-* In the browser, open the User Styles option page:
-  * Either click on the Stylish icon.
-  * Or, open the Firefox menu, click on Add-ons, then choose the "User Styles" tab.
-* The "Install From URLs..." button can be used:
-  * It installs the style directly from userstyles.org (using default settings).
-  * Enter `https://userstyles.org/styles/37035/github-dark`.
-* Or, use the "Write New Style" button to open a new window:
+* Click on the brower's Stylus icon.
+* Use the link below "Write style for" to open the editor window:
   * Name the Style, "GitHub-Dark" or whatever you desire.
   * Copy (<kbd>Ctrl</kbd>+<kbd>A</kbd> then <kbd>Ctrl</kbd>+<kbd>C</kbd>) the default or (Grunt or manually) modified style, then paste (<kbd>Ctrl</kbd>+<kbd>V</kbd>) it into the space below the Style Name.
   * Check for Errors, Preview or Save.
   * Finally, open your favorite GitHub page and enjoy happy retinas!
 
-### Chrome and modern Opera
+## Chrome and modern Opera
 
-* Further style editing:
-  * If you used Grunt, and set the `"webkit"` option to `true`, no further editing is needed.
-  * Because webkit does not use `@-moz-document`, if not already done in the editing step, you will need to remove the entire first line of css
+* The steps are the same as for the Firefox directions, except if you built the style:
+  * If you used Grunt, set the `build.json` file's `"webkit"` option to `true`, no further editing is needed.
+  * If done manually.... because webkit does not use `@-moz-document`, if not already done in the editing step, you will need to remove the entire first line of css
 
       ```css
       @-moz-document regexp("^https?://((gist|guides|help|status|developer)\.)?github\.com((?!generated_pages\/preview).)*$"), domain("render.githubusercontent.com") {
