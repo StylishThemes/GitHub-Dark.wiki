@@ -104,4 +104,6 @@ Please note that these pages (or similar ones) are targeted for styling. We don'
 ## MISCELLANEOUS
 * Coupon: https://github.com/redeem
 * Integrations: https://github.com/integrations
-* Jupyter pages syntax highlighting: https://github.com/sujitpal/statlearning-notebooks/blob/master/src/chapter2.ipynb
+* Jupyter pages syntax highlighting & images:
+  * https://github.com/sujitpal/statlearning-notebooks/blob/master/src/chapter2.ipynb
+  * https://github.com/udacity/deep-learning-v2-pytorch/blob/master/cycle-gan/CycleGAN_Solution.ipynb
