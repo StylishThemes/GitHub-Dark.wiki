@@ -2,7 +2,8 @@
 
 ### Getting Started
 
-* Download or fork or clone this repository locally.
+* Clone, ![repo-forked](https://user-images.githubusercontent.com/136959/42383736-c4cb0db8-80fd-11e8-91ca-12bae108bccc.png) [Fork](https://github.com/StylishThemes/GitHub-Dark/fork) or ![cloud-download](https://user-images.githubusercontent.com/136959/42401932-9ee9cae0-813d-11e8-8691-16e29a85d3b9.png) [download](https://github.com/StylishThemes/GitHub-Dark/archive/master.zip) this repository.
+
 * Run `npm install` within the directory (you'll need to have [node.js](http://nodejs.org/) installed).
 * Add build options:
   * Open up your editor, then copy and paste the following code into it:
