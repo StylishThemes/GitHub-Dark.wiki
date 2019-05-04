@@ -24,9 +24,9 @@ Since it is a fork, it interacts with userstyles.org as it did before.
 
 This is a style manager exclusively for Safari:
 
-* It does not yet support the usercss format (`.user.css` file extension).
-* It will work with the [gitHub-dark.css](https://raw.githubusercontent.com/StylishThemes/GitHub-Dark/master/github-dark.css) file; but no customization is available.
-* Customize the dark style by following the [[build|Build]] instructions.
+* It supports the usercss format (`.user.css` file extension) since version 1.3.
+* It does not yet support style configuration menu, so configuring options is not possible at this time. [Read more](https://github.com/StylishThemes/GitHub-Dark/issues/808#issuecomment-477041678)
+* You can customize the dark style by following the [[build|Build]] instructions.
 
 # Installation
 
