@@ -22,7 +22,7 @@ Since it is a fork, it interacts with userstyles.org as it did before.
 
 This is a style manager exclusively for Safari:
 
-* It supports the usercss format (`.user.css` file extension) since version 1.3.
+* It supports the usercss format `.user.css` file extension) since version 1.3.
 * It supports style configuration menu, since 1.4. [Read more](https://github.com/StylishThemes/GitHub-Dark/issues/808#issuecomment-501041209)
 
 # Installation
