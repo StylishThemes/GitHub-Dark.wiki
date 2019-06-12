@@ -12,8 +12,6 @@ Check out the [GitHub-Dark-Script](https://github.com/StylishThemes/GitHub-Dark-
 
 This addon is a fork of Stylish before it became part of SimilarWeb in Jan 2017 (see [issue #455](https://github.com/StylishThemes/GitHub-Dark/issues/455)).
 
-At this time it is only available for Chrome:
-
 * [Firefox](https://addons.mozilla.org/en-US/firefox/addon/styl-us/)
 * [Chrome](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)
 * [Opera](https://addons.opera.com/en-gb/extensions/details/stylus/)
@@ -25,12 +23,11 @@ Since it is a fork, it interacts with userstyles.org as it did before.
 This is a style manager exclusively for Safari:
 
 * It supports the usercss format (`.user.css` file extension) since version 1.3.
-* It does not yet support style configuration menu, so configuring options is not possible at this time. [Read more](https://github.com/StylishThemes/GitHub-Dark/issues/808#issuecomment-477041678)
-* You can customize the dark style by following the [[build|Build]] instructions.
+* It supports style configuration menu, since 1.4. [Read more](https://github.com/StylishThemes/GitHub-Dark/issues/808#issuecomment-501041209)
 
 # Installation
 
-We've archived all of our styles on userstyles.org due to their unsavory practices.
+>We've archived all of our styles on userstyles.org due to their unsavory practices.
 
 install the style using one of these methods:
 
