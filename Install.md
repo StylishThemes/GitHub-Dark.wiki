@@ -126,13 +126,13 @@ Choose how code is to be wrapped
 
 * The steps are the same as for the Firefox directions, except if you built the style:
   * If you used Grunt, set the `build.json` file's `"webkit"` option to `true`, no further editing is needed.
-  * If done manually.... because webkit does not use `@-moz-document`, if not already done in the editing step, you will need to remove the entire first line of css
+  * If done manually.... because webkit does not use `@-moz-document`, if not already done in the editing step, you will need to remove the entire first line of CSS
 
       ```css
       @-moz-document regexp("^https?://((gist|guides|help|status|developer)\.)?github\.com((?!generated_pages\/preview).)*$"), domain("render.githubusercontent.com") {
       ```
 
-  * This will leave the comment at the top `/*! Github Dark Theme...` of the style.
+  * This will leave the comment at the top `/*! GitHub Dark Theme...` of the style.
   * Now remove the closing bracket `}` from the end of the file.
 * In the browser, open the User Styles option page.
   * Click on the Stylish icon, then choose "Manage installed styles".

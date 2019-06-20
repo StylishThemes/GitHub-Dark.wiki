@@ -89,8 +89,8 @@ Please note that these pages (or similar ones) are targeted for styling. We don'
 * Main: https://gist.github.com/
 * User: https://gist.github.com/Mottie
 * Examples
-  * html/css: https://gist.github.com/Mottie/3290897
-  * html/js/txt/json: https://gist.github.com/mathiasbynens/1020383
+  * HTML/CSS: https://gist.github.com/Mottie/3290897
+  * HTML/JS/TXT/JSON: https://gist.github.com/mathiasbynens/1020383
 * Revisions: https://gist.github.com/Mottie/461488/revisions
 * Stars: https://gist.github.com/Mottie/461488/stars
 * Forks: https://gist.github.com/Mottie/461488/forks

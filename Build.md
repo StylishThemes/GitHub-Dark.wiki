@@ -26,7 +26,7 @@
 
   * Make the desired modifications to these settings. See the Build Options section for more details.
   * Save that file into the GitHub-Dark root directory as `build.json`.
-  * These options allow you to customize the github dark build.
+  * These options allow you to customize the GitHub dark build.
 * Now run `grunt` to build your custom file.
 * The file will be named as follows `github-dark-{theme}-{color}.build.css`.
 * Open the newly created file and copy &amp; paste the contents into your browser's Stylish editor.
@@ -53,7 +53,7 @@
 
 #### color
 * Add your desired base color.
-* This value can any value css color (hex, rgb, or hsl).
+* This value can any value CSS color (hex, rgb, or hsl).
 * Any non-alphanumeric characters will be replaced when added to the build file name.
 
 #### font
@@ -86,6 +86,6 @@
 * This value sets the code size tabs.
 
 #### webkit (previously chrome)
-* When `false`, the resulting css file will include the outer `@-moz-document ... { ... }` wrapper for Firefox.
-* When `true`, the resulting css file will not include the outer wrapper to make it easier to copy &amp; paste the style into the webkit Stylish editor.
+* When `false`, the resulting CSS file will include the outer `@-moz-document ... { ... }` wrapper for Firefox.
+* When `true`, the resulting CSS file will not include the outer wrapper to make it easier to copy &amp; paste the style into the webkit Stylish editor.
 * Note: This option is ignored when building a style to be added to userstyles.org.

@@ -11,7 +11,7 @@ Sections: <a href="#intro">Intro</a> | <a href="#finding">Finding a style</a> | 
 * Github uses [Pygments](http://pygments.org/) (Python-based syntax highlighter) to provide syntax highlighting for all of its code.
 * The Stylish addon, along with the userstyles.org site, allows adding extra custom coding like syntax highlighting themes.
 * We are working on a userscript that will also allow this, and automate updating; but it may take some time to complete.
-* GitHub styling requires a basic Pygments syntax highlighting block of css shown in the <a href="#creating">Creating or Tweaking a Style</a> section below.
+* GitHub styling requires a basic Pygments syntax highlighting block of CSS shown in the <a href="#creating">Creating or Tweaking a Style</a> section below.
 
 ## **<a name="finding">Finding a Style</a>**
 
@@ -19,7 +19,7 @@ The following sites, repositories and/or scripts will help with finding and/or c
 
 ### Pygments styles (CSS)
 
-* Search the internet for a pygments css files. Here are some sources I found:
+* Search the internet for a pygments CSS files. Here are some sources I found:
   * [Pygments CSS](https://github.com/richleland/pygments-css)
   * [Pygments VIM styles](https://github.com/uraimo/pygments-vimstyles)
   * [Pygments for WordPress](https://bitbucket.org/jsturgill/pygments-for-wordpress/src)
@@ -102,13 +102,13 @@ The following sites, repositories and/or scripts will help with finding and/or c
       * If the vim file is actual code, meaning most lines don't start with `hi`, it will likely not convert (e.g. [this file](https://gist.github.com/Mottie/9167235#file-jellybeans2-vim) cannot be converted)
 
   * Copy the `mytheme.py` file into your pygments style directory (see the notes under ["Pygments styles (Python scripts)"](#wiki-pygments-styles-python-scripts) above)
-  * Convert the python style into a css file using
+  * Convert the python style into a CSS file using
 
       ```python
       pygmentize -S mytheme -f html -a .highlight > mytheme.css
       ```
 
-  * Once you have this css file, follow the instructions under <a href="#creating">Creating or Tweaking a Style</a>.
+  * Once you have this CSS file, follow the instructions under <a href="#creating">Creating or Tweaking a Style</a>.
 
 ### Textmate themes
 
@@ -128,7 +128,7 @@ The following sites, repositories and/or scripts will help with finding and/or c
     ```
 
   * I haven't actually used this script yet, so I can't share any more specifics about it.
-  * Once you have this css file, follow the instructions under  under <a href="#creating">Creating or Tweaking a Style</a>.
+  * Once you have this CSS file, follow the instructions under  under <a href="#creating">Creating or Tweaking a Style</a>.
 
 ## **<a name="creating">Creating or Tweaking a Style</a>**
 
@@ -224,11 +224,11 @@ To modify this file to make it usable as a Stylish syntax highlighting theme, th
     .highlight, .highlight pre, .highlight table { background: #202020; color: #d0d0d0 }
     ```
 
-* After every definition, an `!important` flag needs to be added so that Stylish css overrides the default settings.
+* After every definition, an `!important` flag needs to be added so that Stylish CSS overrides the default settings.
 * Some styles that are generated or found online include the same background color, as that defined in the `.highlight` definition, on almost every line. These were removed.
 * I took some liberties with this style and removed some of the `bold`, `underline` and `italics` definitions - maybe I shouldn't have.
 
-The following is an example of a completed, uncompressed Pygments css file ready for GitHub:
+The following is an example of a completed, uncompressed Pygments CSS file ready for GitHub:
 
 ```css
 /* Native theme */
@@ -326,4 +326,4 @@ Follow these directions to test out your style once you have completed <a href="
 
 * When you are done tweaking your CSS file, compress it using an online resource like [CleanCSS](http://www.cleancss.com/); use high compression.
 * Fork this repository and send us a pull request with your file.
-* If you get stuck anywhere in the process of converting the theme into a css file, then send me the file (gmail account; user wowmotty), and if things aren't too crazy, or if userstyles doesn't hate us for having a ton of styles to select from, then I'll convert, tweak and include it with the userstyle.
+* If you get stuck anywhere in the process of converting the theme into a CSS file, then send me the file (gmail account; user wowmotty), and if things aren't too crazy, or if userstyles doesn't hate us for having a ton of styles to select from, then I'll convert, tweak and include it with the userstyle.

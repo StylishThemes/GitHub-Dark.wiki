@@ -226,7 +226,7 @@
 
     ![open editor](http://stylishthemes.github.io/GitHub-Dark/images/wiki/open-editor.png).
 
-11. Select all code (<kbd>CTRL</kbd>+<kbd>A</kbd>) in the css block, and paste in the updated code (<kbd>CTRL</kbd>+<kbd>V</kbd>).
+11. Select all code (<kbd>CTRL</kbd>+<kbd>A</kbd>) in the CSS block, and paste in the updated code (<kbd>CTRL</kbd>+<kbd>V</kbd>).
 
     ![select and paste code](http://stylishthemes.github.io/GitHub-Dark/images/wiki/select-and-paste-code.png)
 

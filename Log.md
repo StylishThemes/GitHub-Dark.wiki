@@ -53,7 +53,7 @@ This change log is essentially a duplicate of the [commits list](https://github.
   * Update devDependencies.
   * Update issue template with instructions.
   * Switch theme src and min location.
-  * Build min css from separate files with Twilight fallback. See [issue #422](https://github.com/StylishThemes/GitHub-Dark/issues/422).
+  * Build min CSS from separate files with Twilight fallback. See [issue #422](https://github.com/StylishThemes/GitHub-Dark/issues/422).
 
 ### Version 1.15.4 (9/21/2016)
 
@@ -280,7 +280,7 @@ This change log is essentially a duplicate of the [commits list](https://github.
 * Diff: Fix line comment [+] sign.
 * Readme: draw attention to tag line. See [pull #363](https://github.com/StylishThemes/GitHub-Dark/pull/363).
 * Meta: Update deps, update stylelint rules for 7.0.3.
-* Grunt: Fix unicode-range block & add missing comma to main css file.
+* Grunt: Fix unicode-range block & add missing comma to main CSS file.
 
 ### Version 1.14.99 (7/26/2016)
 
@@ -484,7 +484,7 @@ This change log is essentially a duplicate of the [commits list](https://github.
 * Global:
   * Override "text-blue" style; mostly to fix [this userscript](https://github.com/Mottie/GitHub-userscripts/wiki/GitHub-image-preview).
   * Fix repository invitations; Fixes [issue #315](https://github.com/StylishThemes/GitHub-Dark/issues/315).
-* Themes: Monokai; make css strings match quotes. Fixes [GitHub-Dark-Script issue #14](StylishThemes/GitHub-Dark-Script/issues/14).
+* Themes: Monokai; make CSS strings match quotes. Fixes [GitHub-Dark-Script issue #14](StylishThemes/GitHub-Dark-Script/issues/14).
 
 ### Version 1.14.75 (5/21/2016)
 
@@ -671,7 +671,7 @@ This change log is essentially a duplicate of the [commits list](https://github.
 
 ### Version 1.14.57 (2/27/2016)
 
-* Themes: Properly add escapes to css selectors.
+* Themes: Properly add escapes to CSS selectors.
 * Demo: Fix url to Obsidian theme.
 * Frontpage: Fix repo tabs.
 
@@ -780,7 +780,7 @@ This change log is essentially a duplicate of the [commits list](https://github.
   * Fix commit refs in linked commits.
 * Organizations:
   * Fix hover in member list.
-  * Add repo issues bug icon style (icon added by [Github-show-repo-issues](https://github.com/Mottie/Github-show-repo-issues).
+  * Add repo issues bug icon style (icon added by [github-show-repo-issues](https://github.com/Mottie/Github-show-repo-issues).
 * Gist: Fix logo color.
 * Script: Add GHD Script class for styling (icon active matching base color).
 
@@ -1131,7 +1131,7 @@ This change log is essentially a duplicate of the [commits list](https://github.
 
 * Build:
   * Add perfectionist to build to allow reformatting of selectors (use `grunt clean` to reformat).
-  * Reformat css to fit 80 columns. Fixes [issue #239](https://github.com/StylishThemes/GitHub-Dark/issues/239).
+  * Reformat CSS to fit 80 columns. Fixes [issue #239](https://github.com/StylishThemes/GitHub-Dark/issues/239).
 * Update the timeline line hack.
 * Pull requests: fix a white border in teh checks box.
 * Discussions: Fix a multicolored header.
@@ -1725,9 +1725,9 @@ This change log is essentially a duplicate of the [commits list](https://github.
 
 * Themes
   * Added missing style to all theme files. Fixes [issue #195](https://github.com/StylishThemes/GitHub-Dark/issues/195).
-  * Added grunt theme build to minify css & made comments permanent.
+  * Added grunt theme build to minify CSS & made comments permanent.
   * Added 15 (dark only) themes from https://github.com/idleberg/base16-pygments.
-* Repo: Modify .editorconfig to set a root & only apply to css.
+* Repo: Modify .editorconfig to set a root & only apply to CSS.
 
 ### Version 1.10.5 (11/6/2014)
 
@@ -1776,7 +1776,7 @@ This change log is essentially a duplicate of the [commits list](https://github.
   * See [issue #166](https://github.com/StylishThemes/GitHub-Dark/issues/166).
 * Fixed progress barf
 * Commits: Remove inline comment border
-* Base color: change `background` to `background-color` to correctly minify the css ([ref](https://github.com/jakubpawlowicz/clean-css/issues/369))
+* Base color: change `background` to `background-color` to correctly minify the CSS ([ref](https://github.com/jakubpawlowicz/clean-css/issues/369))
 * User page: Restore stat count color
 * Issue search: Various fixes.
 
@@ -2595,7 +2595,7 @@ This change log is essentially a duplicate of the [commits list](https://github.
   * Checkbox styling in Firefox. Fixes [issue #99](https://github.com/StylishThemes/Github-Dark/issues/99)
   * Pull request creation box & form borders/text color
   * Issues: darken arrow border. Fixes [issue #109](https://github.com/StylishThemes/Github-Dark/issues/109)
-  * Own comment styling updated (it was removed, then replaced with different classes by Github)
+  * Own comment styling updated (it was removed, then replaced with different classes by GitHub)
   * Code backgrounds (from consolidating `pre` and `code` styling)
   * Gist editor header text, stats
   * Graph loading text color
@@ -2631,9 +2631,9 @@ This change log is essentially a duplicate of the [commits list](https://github.
 
 * Network-Members page:
   * Encode network connection images
-  * remove css invert on an already modified image
+  * remove CSS invert on an already modified image
 * Commit diff: image comparison footer styling
-* Reorganize css to put body background at the top
+* Reorganize CSS to put body background at the top
 * Apply background to raw URLs too
 * Lots of tweaks/fixes on the logged out frontpage
 * Network members: transparent background &amp; brighter guidelines
@@ -2901,7 +2901,7 @@ This change log is essentially a duplicate of the [commits list](https://github.
 * Fix keyboard mappings popup
 * Remove `pre` padding
 * Release page - fix uploaded file background
-* Clean up of css file to make it more readable (minimal horizontal scrolling when viewing the file)
+* Clean up of CSS file to make it more readable (minimal horizontal scrolling when viewing the file)
 * Fix steps in sign-in page
 * Contributor graph page styling (new classes introduced)
 * Fix bright blue merge/merged status icons
@@ -3008,13 +3008,13 @@ This change log is essentially a duplicate of the [commits list](https://github.
 
 * Themes
   * Add new themes to readme
-  * Fix inkpot theme - it had two #'s together causing css validation errors
+  * Fix inkpot theme - it had two #'s together causing CSS validation errors
 * Buttons - add style to close &amp; cancel buttons (including hover states)
 
 ### Version 1.6.1 (11/20/2013)
 
 * Fix Github Dark theme file location
-* Forgot to mention in the last update, all un-minified css files moved to the src folder within the themes folder.
+* Forgot to mention in the last update, all un-minified CSS files moved to the src folder within the themes folder.
 
 ### Version 1.6.0 (11/20/2013)
 * Tag page: Fix hover to include the icon
@@ -3360,7 +3360,7 @@ This change log is essentially a duplicate of the [commits list](https://github.
 * Made some minor adjustments to the pulse page styling.
 * Gist styling cleanup.
 * Issue page tweaks; unread issues are no longer blue (it was too distracting).
-* Searchbox result hover styling is now readable; fixes [issue #20](https://github.com/Mottie/Github-Dark/issues/20), thanks [mihawk90](https://github.com/mihawk90) for the css!
+* Searchbox result hover styling is now readable; fixes [issue #20](https://github.com/Mottie/Github-Dark/issues/20), thanks [mihawk90](https://github.com/mihawk90) for the CSS!
 * Git diff line numbers now match the addition/removable colors.
 
 ### Version 1.2.59 (4/24/2013)
@@ -3422,13 +3422,13 @@ This change log is essentially a duplicate of the [commits list](https://github.
 * Some contributor calendar tweaks - it's still not working in Firefox =(
 * Pygments themes:
   * Moved pugments themes into a new directory
-  * Modified the pygments "native" theme, renamed it as "pygments-native-mod.css" and merged it into the main css.
+  * Modified the pygments "native" theme, renamed it as "pygments-native-mod.css" and merged it into the main CSS.
 
 ### Version 1.2.49 (1/12/2013)
 
 * Added pygments "native" theme for syntax highlighting:
  * It is now compressed at the end of the github-dark.css file.
- * I've included raw native and monokai pygments css files.
+ * I've included raw native and monokai pygments CSS files.
  * I may eventually make a custom version that isn't so bright LOL.
 * Updated diff file view colors:
  * Lines that have additions or deletions are now darker.
@@ -3597,7 +3597,7 @@ This change log is essentially a duplicate of the [commits list](https://github.
 ### Version 1.2.22 (1/30/2012)
 
 * Updated styling to match changes.
-* Removed input background images in the css. HTML5 placeholder should be taking care of it now.
+* Removed input background images in the CSS. HTML5 placeholder should be taking care of it now.
 
 ### Version 1.2.21 (1/8/2012)
 
@@ -3617,7 +3617,7 @@ This change log is essentially a duplicate of the [commits list](https://github.
 ### Version 1.2.18 (11/30/2011)
 
 * Logo is clickable again - thanks Aalvarado!
-* Added [wtfpl](http://sam.zoy.org/wtfpl/) license note in the css file.
+* Added [wtfpl](http://sam.zoy.org/wtfpl/) license note in the CSS file.
 
 ### Version 1.2.17 (11/28/2011)
 

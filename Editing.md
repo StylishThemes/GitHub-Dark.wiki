@@ -20,12 +20,12 @@ A little bit more detail is provided on the [[Update]] wiki page, see steps 2 th
 ### Webkit browser
 
   * One additional editing step is necessary for webkit browsers.
-  * Because webkit does not use `@-moz-document`, you will need to remove the entire first line of css
+  * Because webkit does not use `@-moz-document`, you will need to remove the entire first line of CSS
 
     ```css
     @-moz-document regexp("^https?://((gist|guides|help|status|developer)\.)?github\.com((?!generated_pages\/preview).)*$"), domain("render.githubusercontent.com") {
     ```
 
-  * This will leave the comment at the top `/*! Github Dark Theme...`
+  * This will leave the comment at the top `/*! GitHub Dark Theme...`
   * Then remove the closing bracket `}` from the end of the file.
   * Now the style is ready to [[Install]] or be updated.
