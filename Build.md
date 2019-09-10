@@ -29,7 +29,7 @@
   * These options allow you to customize the GitHub dark build.
 * Now run `grunt` to build your custom file.
 * The file will be named as follows `github-dark-{theme}-{color}.build.css`.
-* Open the newly created file and copy &amp; paste the contents into your browser's Stylish editor.
+* Open the newly created file and copy &amp; paste the contents into your browser's Stylus editor.
 
 ### Build Options
 
