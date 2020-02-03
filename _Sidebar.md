@@ -1,6 +1,7 @@
 * [[Home]]
 * [[Custom Backgrounds|Image]]
 * [[Installation|Install]]
+* [[Change Log|Log]]
 
 -- Customizing
 
@@ -16,5 +17,4 @@
 -- Outdated Pages
 
 * [[Themes]] (Pygments)
-* [[Change Log|Log]]
 * [[Update]] (Admin Stuff)
