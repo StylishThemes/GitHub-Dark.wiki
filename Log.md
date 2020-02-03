@@ -1,4 +1,4 @@
-## Changelog Annoucement
+## Changelog Announcement
 
 While a dedicated changelog file is no longer maintained, we now support tag changelogs supported by @silverwind's [versions](https://github.com/silverwind/versions), you can access this by [viweing tags](https://github.com/StylishThemes/GitHub-Dark/releases/tag/v1.22.200) or expanding any [release commit](https://github.com/StylishThemes/GitHub-Dark/commit/e2026117df417aad93a9b8d4f97c91cccc198477).
 
