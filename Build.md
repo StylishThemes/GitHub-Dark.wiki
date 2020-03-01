@@ -1,3 +1,5 @@
+** As of 2.0.0 the custom build process is removed **
+
 ## Build a Custom Theme
 
 ### Getting Started
