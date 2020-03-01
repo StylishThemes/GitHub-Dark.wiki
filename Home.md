@@ -6,7 +6,7 @@
 
 --- Customizing
 
-* [[Using the Build Script|Build]]
+
 * [[Manual Editing|Editing]]
 
 --- Testing
@@ -17,5 +17,6 @@
 
 --- Outdated Pages
 
+* [[Using the Build Script|Build]]
 * [[Themes]] (Pygments)
 * [[Update]] (Admin Stuff)
