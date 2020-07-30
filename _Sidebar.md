@@ -1,20 +1,22 @@
 * [[Home]]
-* [[Custom Backgrounds|Image]]
 * [[Installation|Install]]
+* [[Custom Backgrounds|Image]]
 * [[Change Log|Log]]
 
 -- Customizing
 
-* [[Using the Build Script|Build]]
-* [[Manual Editing|Editing]]
-
 -- Testing
 
 * [[Emoji]] (All GitHub Emoji)
-* [[Syntax Code Samples|Highlighting]]
-* [[Tested Pages|Pages]]
 
 -- Outdated Pages
 
 * [[Themes]] (Pygments)
 * [[Update]] (Admin Stuff)
+<!-- customizing outdated pages-->
+* [[Using the Build Script|Build]]
+* [[Manual Editing|Editing]]
+
+<!-- testing outdated pages-->
+* [[Syntax Code Samples|Highlighting]]
+* [[Tested Pages|Pages]]
