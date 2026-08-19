@@ -1,22 +1,4 @@
---- For Users
-
-* [[Custom Backgrounds|Image]]
-* [[How to Install|Install]]
-* [[Change Log|Log]]
-
---- Customizing
-
-
-* [[Manual Editing|Editing]]
-
---- Testing
-
+* [[How to Install|Install]] (installation and all style options)
+* [[Custom Backgrounds|Image]] (using your own background image)
 * [[Emoji]] (Table of GitHub Emoji)
-* [[Syntax Highlighting Code Samples|Highlighting]]
-* [[GitHub-Dark Tested Pages|Pages]]
-
---- Outdated Pages
-
-* [[Using the Build Script|Build]]
-* [[Themes]] (Pygments)
-* [[Update]] (Admin Stuff)
+* [[Change Log|Log]]

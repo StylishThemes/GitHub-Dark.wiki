@@ -1,47 +1,56 @@
 ## Custom Images
 
+### Setting it up
+
+In the style's configuration (Stylus &rarr; gear icon):
+
+1. Set **Background** to `Custom`.
+2. Set **Custom Background** to a complete CSS `background-image` value, i.e. the URL wrapped in `url(...)`:
+
+   ```css
+   url(https://github.com/user-attachments/assets/00000000-0000-0000-0000-000000000000)
+   ```
+
+   A bare URL or a bare base64 string will **not** work, the `url(...)` wrapper is required.
+
 ### Content Security Policy
 
-GitHub introduced a [Content Security Policy](https://github.com/blog/1477-content-security-policy) feature which is now causing issues when trying to include a custom image, especially in Chrome.
+GitHub sends a [Content Security Policy](https://developer.mozilla.org/docs/Web/HTTP/Guides/CSP) header which restricts where images may be loaded from. Images hosted anywhere else are silently dropped, including `github.io` pages, image hosts like Imgur or Flickr, and your own server.
 
-> Refused to load the image 'https://stylishthemes.github.io/GitHub-Dark/images/backgrounds/bg-tile1.png' because it violates the following Content Security Policy directive: "img-src 'self' data: assets-cdn.github.com identicons.github.com www.google-analytics.com collector.githubapp.com *.githubusercontent.com *.gravatar.com *.wp.com".
+Hosts that work:
 
-Sometimes, that image hosted on the gh-pages loads, most times it does not.
+* `data:` URIs
+* `github.com` itself, which includes uploaded attachments
+* any `*.githubusercontent.com` host, which includes `raw.githubusercontent.com`
 
-Images hosted at other sites (e.g. Flickr, Photobucket) are not applied.
+### Methods that work
 
-### Adding a Custom Image
+1. **Upload the image to GitHub**
+   * Drag & drop the image into any comment box, for example a new issue in your own repository. There is no need to submit the comment.
+   * Wait for the upload to finish, then copy the URL out of the resulting markdown:
 
-Here are some solutions that have been found to work
+     ```md
+     ![bg](https://github.com/user-attachments/assets/00000000-0000-0000-0000-000000000000)
+     ```
 
-1. Point to an attached image
-  * **Best solution!** GitHub responded that this is a valid solution so that makes this the best & easiest method.
-  * Drag & drop your image into any issue comment textarea and the image will be uploaded to the GitHub cloud.
-  * Copy the URL in the resulting markdown into the image URL.
-  * Here is an example: I uploaded an image and when it finished processing, it provided me with this markdown:
+   * Use it as `url(https://github.com/user-attachments/assets/00000000-0000-0000-0000-000000000000)`.
 
-    ```md
-    ![bg-fabric1](https://cloud.githubusercontent.com/assets/136959/4104676/3c935fd4-3194-11e4-9346-44d3fad0d65d.png)
-    ```
+2. **Commit the image to a public repository** and use its `raw.githubusercontent.com` URL:
 
-    extract out the above url and use it as your image.
+   ```css
+   url(https://raw.githubusercontent.com/user/repo/branch/image.png)
+   ```
 
-  * <del>This may not be is the best method to use since it's kind of cheating, but if you attach an image to an issue, it will be loaded to the GitHub cloud</del>.
+3. **Inline the image as a data URI**
+   * Optimize it first with a tool like [tinyPNG](https://tinypng.com/), then base64-encode it with a tool like [base64-image.de](https://www.base64-image.de/).
+   * Use the full data URI, wrapped:
 
-2. Inline your image
-  * Convert your image into a [data-uri](https://css-tricks.com/data-uris/) - First use [tinyPNG](https://tinypng.com/) to optimize the file, then use a site like [this one](https://www.base64-image.de/) to convert the image into a data-uri (base64 encode).
-  * This is great if the image is small, but please be aware that Stylish does have a size limit which this style is very quickly approaching (see [contributing.md](https://github.com/StylishThemes/GitHub-Dark/blob/master/CONTRIBUTING.md) for more details).
-  * When using [userstyles.org](https://userstyles.org/styles/37035/) to update the style, select "Upload your own" image. This automatically converts your image into a base64 encode and adds it to the style. Using this method does not appear to cause a problem with the size limitation.
+     ```css
+     url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUg...)
+     ```
 
-3. Point to an image hosted at GitHub... it appears that only images hosted at `raw.githubusercontent.com` will work
+   * Keep it small, the entire data URI is stored inside the style.
 
-### The Future
+### Tiling and placement
 
-@silverwind has opened an issue to hopefully allow pointing to images hosted at `github.io` so we can more easily point to gh-pages hosted images ([ref](https://github.com/StylishThemes/GitHub-Dark/issues/166)).
-
-I have contacted GitHub about this problem, hopefully we can find a solution.
-
-**Update**
-
-* Option 1 above, using GitHub's cloud, is a valid solution.
-* GitHub *will not* include `github.io` on their list.
+**Background image type** switches between a tiled image and one scaled to the window, **Background image attachment** switches between scrolling with the page and staying fixed.
